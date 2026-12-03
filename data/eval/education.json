@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "education.classroom.001",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school day starts at 7:30 a.m. and ends at 4:15 p.m.",
+    "kin": "",
+    "kin_draft": "Umunsi w'ishuri utangira 7h30 ukarangira saa yine n'iminota 15."
+  },
+  {
+    "id": "education.classroom.002",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Pupils must wear the school uniform and closed shoes every day.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri bagomba kwambara imyenda yishuri hamwe ninkweto zifunze buri munsi."
+  },
+  {
+    "id": "education.classroom.003",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Bring your exercise book, a pen, a pencil and a ruler to every lesson.",
+    "kin": "",
+    "kin_draft": "Zana igitabo cyawe cy'imyitozo, ikaramu, ikaramu n'umuyobozi kuri buri somo."
+  },
+  {
+    "id": "education.classroom.004",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Raise your hand and wait until the teacher calls your name before you speak.",
+    "kin": "",
+    "kin_draft": "Zamura ukuboko kwawe utegereze kugeza igihe umwarimu ahamagaye izina ryawe mbere yo kuvuga."
+  },
+  {
+    "id": "education.classroom.005",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Homework must be completed and handed in at the beginning of the next lesson.",
+    "kin": "",
+    "kin_draft": "Umukoro ugomba kurangira ugatangwa mugitangira isomo ritaha."
+  },
+  {
+    "id": "education.classroom.006",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "If a pupil is absent, a parent or guardian should send a written note to the class teacher.",
+    "kin": "",
+    "kin_draft": "Niba umunyeshuri adahari, umubyeyi cyangwa umurezi bagomba kohereza inyandiko yanditse mwarimu wishuri."
+  },
+  {
+    "id": "education.classroom.007",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The library is open from Monday to Friday, and books may be borrowed for one week.",
+    "kin": "",
+    "kin_draft": "Isomero rirakinguye kuva kuwa mbere kugeza kuwa gatanu, kandi ibitabo birashobora kugurizwa icyumweru."
+  },
+  {
+    "id": "education.classroom.008",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Return library books on time, or you will not be allowed to borrow another book.",
+    "kin": "",
+    "kin_draft": "Subiza ibitabo by'isomero ku gihe, cyangwa ntuzemererwa kuguza ikindi gitabo."
+  },
+  {
+    "id": "education.classroom.009",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Keep the classroom clean and put litter in the bin.",
+    "kin": "",
+    "kin_draft": "Komeza isuku y'ishuri hanyuma ushyire imyanda muri bin."
+  },
+  {
+    "id": "education.classroom.010",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Do not run in the corridors between lessons.",
+    "kin": "",
+    "kin_draft": "Ntukirukire muri koridoro hagati yamasomo."
+  },
+  {
+    "id": "education.classroom.011",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Pupils eat lunch at school between 12:30 and 1:15 p.m.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri barya saa sita ku ishuri hagati ya 12h30 na 1h15."
+  },
+  {
+    "id": "education.classroom.012",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Drinking water is available from the tap beside the school kitchen.",
+    "kin": "",
+    "kin_draft": "Amazi yo kunywa araboneka kuri robine kuruhande rwigikoni cyishuri."
+  },
+  {
+    "id": "education.classroom.013",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Tell a teacher immediately if you feel unwell during the school day.",
+    "kin": "",
+    "kin_draft": "Bwira mwarimu ako kanya niba wumva utameze neza kumunsi wishuri."
+  },
+  {
+    "id": "education.classroom.014",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Parents are invited to the class meeting on the first Saturday of the term.",
+    "kin": "",
+    "kin_draft": "Ababyeyi baratumiwe mumateraniro yishuri kuwa gatandatu wambere wa manda."
+  },
+  {
+    "id": "education.classroom.015",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Report cards are given to parents at the end of each term.",
+    "kin": "",
+    "kin_draft": "Ikarita ya raporo ihabwa ababyeyi nyuma ya buri gihembwe."
+  },
+  {
+    "id": "education.classroom.016",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A parent or guardian must sign the report card and return it within one week.",
+    "kin": "",
+    "kin_draft": "Umubyeyi cyangwa umurezi agomba gushyira umukono ku ikarita ya raporo akayisubiza mu cyumweru kimwe."
+  },
+  {
+    "id": "education.classroom.017",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "School clubs meet on Wednesday afternoon after lessons.",
+    "kin": "",
+    "kin_draft": "Amakipe yishuri araterana kuwa gatatu nyuma ya saa sita nyuma yamasomo."
+  },
+  {
+    "id": "education.classroom.018",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Sports lessons take place every Friday afternoon on the school field.",
+    "kin": "",
+    "kin_draft": "Amasomo ya siporo aba buri wa gatanu nyuma ya saa sita ku kibuga cy'ishuri."
+  },
+  {
+    "id": "education.classroom.019",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Pupils who arrive after 8:00 a.m. must report to the head teacher's office.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri bahageze nyuma ya 8h00 za mugitondo bagomba gutanga raporo kubiro by'abarimu."
+  },
+  {
+    "id": "education.classroom.020",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Mobile phones must be switched off and kept in school bags during lessons.",
+    "kin": "",
+    "kin_draft": "Terefone zigendanwa zigomba kuzimwa no kubikwa mu mifuka yishuri mugihe cyamasomo."
+  },
+  {
+    "id": "education.classroom.021",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Bullying is not allowed, and a pupil who sees it should tell a teacher they trust.",
+    "kin": "",
+    "kin_draft": "Gutotezwa ntibyemewe, kandi umunyeshuri ubibona agomba kubwira mwarimu bizeye."
+  },
+  {
+    "id": "education.classroom.022",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school will close early this Friday because the teachers have a staff meeting.",
+    "kin": "",
+    "kin_draft": "Ishuri rizafunga kare kuri uyu wa gatanu kuko abarimu bafite inama y'abakozi."
+  },
+  {
+    "id": "education.classroom.023",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Each class uses the science laboratory once a week.",
+    "kin": "",
+    "kin_draft": "Buri cyiciro gikoresha laboratoire ya siyansi rimwe mu cyumweru."
+  },
+  {
+    "id": "education.classroom.024",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Practical work in the laboratory is allowed only with the teacher's permission.",
+    "kin": "",
+    "kin_draft": "Imirimo ifatika muri laboratoire yemerewe gusa uruhushya rwa mwarimu."
+  },
+  {
+    "id": "education.classroom.025",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Pre-primary children must be collected by a parent or by a guardian named in the school register.",
+    "kin": "",
+    "kin_draft": "Abana babanziriza primaire bagomba gukusanywa numubyeyi cyangwa umurezi witwa igitabo cyishuri."
+  },
+  {
+    "id": "education.classroom.026",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school garden is used for agriculture lessons, and every class looks after one plot.",
+    "kin": "",
+    "kin_draft": "Ubusitani bwishuri bukoreshwa mumasomo yubuhinzi, kandi buri cyiciro kireba ikibanza kimwe."
+  },
+  {
+    "id": "education.classroom.027",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The class teacher will contact you if your child's attendance falls below 90 percent.",
+    "kin": "",
+    "kin_draft": "Umwarimu wishuri azaguhamagara niba umwana wawe yitabiriye munsi ya 90%."
+  },
+  {
+    "id": "education.classroom.028",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Support lessons for pupils who need extra help are held on Tuesday and Thursday.",
+    "kin": "",
+    "kin_draft": "Amasomo yo gutera inkunga abanyeshuri bakeneye ubufasha bwinyongera akorwa kuwa kabiri no kuwa kane."
+  },
+  {
+    "id": "education.classroom.029",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Please write your child's name on their uniform, books and water bottle.",
+    "kin": "",
+    "kin_draft": "Nyamuneka andika izina ry'umwana wawe kumyambaro yabo, ibitabo n'amacupa y'amazi."
+  },
+  {
+    "id": "education.classroom.030",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The head teacher meets parents on Thursday mornings.",
+    "kin": "",
+    "kin_draft": "Umwarimu mukuru ahura nababyeyi mugitondo cyo kuwa kane."
+  },
+  {
+    "id": "education.classroom.031",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Mathematics lessons this term cover fractions, and pupils should bring a ruler and a squared notebook.",
+    "kin": "",
+    "kin_draft": "Amasomo y'imibare iri jambo rikubiyemo ibice, kandi abanyeshuri bagomba kuzana umutegetsi n'ikaye ya kare."
+  },
+  {
+    "id": "education.classroom.032",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "English reading is practised aloud in groups, and each pupil reads at least one page every lesson.",
+    "kin": "",
+    "kin_draft": "Gusoma Icyongereza bikorwa mu ijwi riranguruye mu matsinda, kandi buri munyeshuri asoma byibuze urupapuro rumwe buri somo."
+  },
+  {
+    "id": "education.classroom.033",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Kinyarwanda composition is written in complete sentences, and the teacher marks spelling as well as the idea.",
+    "kin": "",
+    "kin_draft": "Ibihimbano bya Kinyarwanda byanditswe mu nteruro yuzuye, kandi mwarimu agaragaza imyandikire kimwe nigitekerezo."
+  },
+  {
+    "id": "education.classroom.034",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Science lessons use materials from the school garden when the topic is plants or soil.",
+    "kin": "",
+    "kin_draft": "Amasomo ya siyansi akoresha ibikoresho biva mu busitani bwishuri iyo ngingo ari ibimera cyangwa ubutaka."
+  },
+  {
+    "id": "education.classroom.035",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Social studies this month looks at the map of Rwanda, and pupils learn the names of the provinces and their districts.",
+    "kin": "",
+    "kin_draft": "Inyigisho mbonezamubano muri uku kwezi zireba ikarita yu Rwanda, kandi abanyeshuri biga amazina yintara nakarere kabo."
+  },
+  {
+    "id": "education.classroom.036",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Members of the entrepreneurship club keep a simple record of money in and money out for the class project.",
+    "kin": "",
+    "kin_draft": "Abagize club yo kwihangira imirimo babika inyandiko yoroshye yama faranga namafaranga kumushinga w'ishuri."
+  },
+  {
+    "id": "education.classroom.037",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The ICT room is booked by the teacher, and pupils do not eat or drink next to the computers.",
+    "kin": "",
+    "kin_draft": "Icyumba cya ICT cyanditswe na mwarimu, kandi abanyeshuri ntibarya cyangwa banywa iruhande rwa mudasobwa."
+  },
+  {
+    "id": "education.classroom.038",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Save your work on the school computer before you log out, and do not change another pupil's file.",
+    "kin": "",
+    "kin_draft": "Bika akazi kawe kuri mudasobwa yishuri mbere yuko usohoka, kandi ntuhindure dosiye yundi munyeshuri."
+  },
+  {
+    "id": "education.classroom.039",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Physical-education clothes are brought from home on Friday, and pupils change back into uniform before they leave.",
+    "kin": "",
+    "kin_draft": "Ku wa gatanu, imyenda-myitozo ngororamubiri izanwa mu rugo, abanyeshuri bigahinduka imyenda mbere yuko bagenda."
+  },
+  {
+    "id": "education.classroom.040",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The teacher on duty stands at the gate in the morning and notes the names of pupils who arrive late.",
+    "kin": "",
+    "kin_draft": "Umwarimu uri ku kazi ahagarara ku irembo mu gitondo, yandika amazina y'abanyeshuri bahagera bitinze."
+  },
+  {
+    "id": "education.classroom.041",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Assembly starts at 7:40 a.m., and class prefects report absences to the teacher on duty.",
+    "kin": "",
+    "kin_draft": "Inteko itangira 7h40, kandi abaperefe b'ishuri bavuga ko mwarimu adahari."
+  },
+  {
+    "id": "education.classroom.042",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The class prefect collects homework books and places them on the teacher's table before the lesson begins.",
+    "kin": "",
+    "kin_draft": "Perefe w'ishuri akusanya ibitabo byo mu rugo akabishyira kumeza ya mwarimu mbere yuko isomo ritangira."
+  },
+  {
+    "id": "education.classroom.043",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Pupils sweep the classroom in turns at the end of the day, and the roster is on the wall.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri bakubura icyumba cy'ishuri basimburana umunsi urangiye, kandi urutonde ruri kurukuta."
+  },
+  {
+    "id": "education.classroom.044",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Desks are arranged so that every pupil can see the board, and the tallest pupils do not always sit at the back.",
+    "kin": "",
+    "kin_draft": "Ameza arateguwe kugirango buri munyeshuri abone ikibaho, kandi abanyeshuri barebare ntibahora bicara inyuma."
+  },
+  {
+    "id": "education.classroom.045",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "If you cannot see the board clearly, tell the teacher so that you can sit closer or be referred for an eye check.",
+    "kin": "",
+    "kin_draft": "Niba udashobora kubona neza ikibaho, bwira mwarimu kugirango wicare hafi cyangwa woherezwe kugenzura amaso."
+  },
+  {
+    "id": "education.classroom.046",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A left-handed pupil may sit at the end of a bench so that there is room to write.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri wibumoso arashobora kwicara kumpera yintebe kugirango habeho umwanya wo kwandika."
+  },
+  {
+    "id": "education.classroom.047",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school provides sanitary pads in the girls' room, and a girl may leave class to use that room without a long explanation.",
+    "kin": "",
+    "kin_draft": "Ishuri ritanga isuku mucyumba cyabakobwa, kandi umukobwa arashobora kuva mwishuri kugirango akoreshe icyo cyumba nta bisobanuro birebire."
+  },
+  {
+    "id": "education.classroom.048",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Boys and girls both take part in class discussion, and the teacher calls on them in turn.",
+    "kin": "",
+    "kin_draft": "Abahungu n'abakobwa bombi bitabira ibiganiro byamasomo, mwarimu arabahamagara nabo."
+  },
+  {
+    "id": "education.classroom.049",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A pupil who uses a wheelchair enters through the side door, where the step has been removed.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri ukoresha igare ryibimuga yinjira mu muryango wuruhande, aho intambwe yakuweho."
+  },
+  {
+    "id": "education.classroom.050",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A pupil who is learning more slowly receives the same topic with shorter tasks.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri wiga buhoro buhoro yakira ingingo imwe nimirimo migufi."
+  },
+  {
+    "id": "education.classroom.051",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The teacher writes the aim of the lesson on the board at the start and checks it again before the class ends.",
+    "kin": "",
+    "kin_draft": "Umwarimu yanditse intego y'isomo ku kibaho atangira akongera akagenzura mbere yuko isomo rirangira."
+  },
+  {
+    "id": "education.classroom.052",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Group work is done in threes, and every member speaks before the group reports to the class.",
+    "kin": "",
+    "kin_draft": "Imirimo yo mu matsinda ikorwa muri batatu, kandi buri munyamuryango avuga mbere yuko itsinda ritanga raporo ku ishuri."
+  },
+  {
+    "id": "education.classroom.053",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Noise in the corridor disturbs other classes, so pupils wait quietly when they change rooms.",
+    "kin": "",
+    "kin_draft": "Urusaku muri koridoro ruhagarika andi masomo, bityo abanyeshuri bagategereza bucece iyo bahinduye ibyumba."
+  },
+  {
+    "id": "education.classroom.054",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Laboratory coats hang on the hooks, and a pupil who damages equipment reports it the same day.",
+    "kin": "",
+    "kin_draft": "Ikoti rya laboratoire yimanitse ku nkoni, kandi umunyeshuri wangiza ibikoresho arabitangaza umunsi umwe."
+  },
+  {
+    "id": "education.classroom.055",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Chemicals in the laboratory are handled by the teacher, and pupils touch only the items the teacher has set out.",
+    "kin": "",
+    "kin_draft": "Imiti muri laboratoire ikorwa na mwarimu, kandi abanyeshuri bakora ku bintu gusa mwarimu yashyizeho."
+  },
+  {
+    "id": "education.classroom.056",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "After a practical, glasses and tools are washed and returned to the tray labelled for that class.",
+    "kin": "",
+    "kin_draft": "Nyuma yingirakamaro, ibirahuri nibikoresho byogejwe hanyuma bisubizwa kumurongo wanditseho iryo shuri."
+  },
+  {
+    "id": "education.classroom.057",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The library lesson teaches pupils how to find a book by the subject label on the shelf.",
+    "kin": "",
+    "kin_draft": "Isomo ry'isomero ryigisha abanyeshuri uburyo bwo kubona igitabo ukoresheje ikirango ku isanduku."
+  },
+  {
+    "id": "education.classroom.058",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Storybooks may be taken home on Thursday and returned the following Thursday.",
+    "kin": "",
+    "kin_draft": "Ibitabo byinkuru birashobora kujyanwa murugo kuwa kane hanyuma bigasubizwa kuwa kane ukurikira."
+  },
+  {
+    "id": "education.classroom.059",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A torn page is reported to the librarian, and pupils do not repair books with thick tape.",
+    "kin": "",
+    "kin_draft": "Urupapuro rwacitse rumenyeshwa isomero, kandi abanyeshuri ntibasana ibitabo hamwe na kaseti."
+  },
+  {
+    "id": "education.classroom.060",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school choir rehearses on Monday after lessons, and members bring the song sheet from last week.",
+    "kin": "",
+    "kin_draft": "Korali yishuri yitoza kuwa mbere nyuma yamasomo, kandi abanyamuryango bazana urupapuro rwindirimbo kuva icyumweru gishize."
+  },
+  {
+    "id": "education.classroom.061",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The debate team meets on Thursday, and the motion for this week is posted on the noticeboard.",
+    "kin": "",
+    "kin_draft": "Itsinda ry'impaka riterana ku wa kane, kandi icyifuzo cy'iki cyumweru gishyirwa ku cyapa."
+  },
+  {
+    "id": "education.classroom.062",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Boarding pupils eat supper at 6:30 p.m. and are in their dormitories by 9:00 p.m.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri biga barya ifunguro rya nimugoroba saa kumi n'ebyiri n'igice. kandi bari muri dortoir zabo saa cyenda zijoro."
+  },
+  {
+    "id": "education.classroom.063",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Lights in the dormitory go out at 9:30 p.m., and revision after that time is done in the prep room.",
+    "kin": "",
+    "kin_draft": "Amatara muri dortoir azimya saa cyenda nigice, hanyuma gusubiramo nyuma yicyo gihe bikorerwa mucyumba cyo kwitegura."
+  },
+  {
+    "id": "education.classroom.064",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Boarders leave money and phones with the housemaster, and valuables left in the dormitory are the pupil's own risk.",
+    "kin": "",
+    "kin_draft": "Abacumbitsi basiga amafaranga na terefone hamwe na nyirurugo, kandi ibintu by'agaciro bisigaye muri dortoir ni umunyeshuri wenyine."
+  },
+  {
+    "id": "education.classroom.065",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A boarder who is ill at night tells the prefect, who calls the teacher on duty.",
+    "kin": "",
+    "kin_draft": "Umucumbitsi urwaye nijoro abwira perefe, uhamagara mwarimu ku kazi."
+  },
+  {
+    "id": "education.classroom.066",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Visiting day for boarders is the last Sunday of the month, and visitors sign in at the gate.",
+    "kin": "",
+    "kin_draft": "Umunsi wo gusura abinjira ni ku cyumweru cyanyuma cyukwezi, kandi abashyitsi binjira ku irembo."
+  },
+  {
+    "id": "education.classroom.067",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Day pupils do not stay on the compound after 5:00 p.m. unless they are in a supervised club.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri kumunsi ntibaguma kumurongo nyuma ya saa kumi nimwe zumugoroba. keretse niba bari muri club ikurikiranwa."
+  },
+  {
+    "id": "education.classroom.068",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The feeding programme serves a meal at midday, and pupils wash their hands before they enter the dining area.",
+    "kin": "",
+    "kin_draft": "Gahunda yo kugaburira itanga ifunguro rya sasita, kandi abanyeshuri bakaraba intoki mbere yuko binjira."
+  },
+  {
+    "id": "education.classroom.069",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Plates are returned to the collection point, and food is not thrown on the ground.",
+    "kin": "",
+    "kin_draft": "Isahani isubizwa aho yakusanyirijwe, kandi ibiryo ntibijugunywa hasi."
+  },
+  {
+    "id": "education.classroom.070",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A pupil with a food allergy gives a note from home to the cook at the start of the term.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri ufite allergie yibyo kurya atanga inyandiko kuva murugo kugeza guteka igihembwe gitangiye."
+  },
+  {
+    "id": "education.classroom.071",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The menu for the week is posted outside the kitchen on Monday morning.",
+    "kin": "",
+    "kin_draft": "Ibikubiyemo byicyumweru bimanikwa hanze yigikoni mugitondo cyo kuwa mbere."
+  },
+  {
+    "id": "education.classroom.072",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Teachers mark the attendance register in the first lesson and again after lunch.",
+    "kin": "",
+    "kin_draft": "Abarimu bashira akamenyetso k'abitabira isomo rya mbere na nyuma ya sasita."
+  },
+  {
+    "id": "education.classroom.073",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A pupil who leaves school during the day needs a gate pass signed by the head of discipline.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri uvuye ku ishuri ku manywa akenera urupapuro rwashyizweho umukono n’umuyobozi ushinzwe imyitwarire."
+  },
+  {
+    "id": "education.classroom.074",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A parent who wishes to collect a child early speaks to the head teacher or the deputy, not only to the guard.",
+    "kin": "",
+    "kin_draft": "Umubyeyi wifuza gukusanya umwana hakiri kare avugana numwarimu mukuru cyangwa umwungirije, ntabwo avugana numuzamu gusa."
+  },
+  {
+    "id": "education.classroom.075",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The lost-property box is opened every Friday, and items without a name are kept for one month.",
+    "kin": "",
+    "kin_draft": "Agasanduku-imitungo yatakaye irakingurwa buri wa gatanu, kandi ibintu bitagira izina bibikwa ukwezi."
+  },
+  {
+    "id": "education.classroom.076",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "School rules are read aloud at the start of each term, and a copy is given to every new family.",
+    "kin": "",
+    "kin_draft": "Amategeko y'ishuri asomwa mu ijwi riranguruye buri gihembwe, kandi kopi ihabwa buri muryango mushya."
+  },
+  {
+    "id": "education.classroom.077",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A pupil who breaks a window reports it, and the school decides whether a contribution toward the repair is required.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri umena idirishya arabimenyesha, kandi ishuri rihitamo niba umusanzu wo gusana ukenewe."
+  },
+  {
+    "id": "education.classroom.078",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A fight on the way home is treated as a school matter when it involves pupils in uniform.",
+    "kin": "",
+    "kin_draft": "Intambara munzira imuhira ifatwa nkikibazo cyishuri iyo irimo abanyeshuri bambaye imyenda imwe."
+  },
+  {
+    "id": "education.classroom.079",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The teacher will contact a parent if a pupil is repeatedly without books or a pen.",
+    "kin": "",
+    "kin_draft": "Umwarimu azabaza umubyeyi niba umunyeshuri inshuro nyinshi adafite ibitabo cyangwa ikaramu."
+  },
+  {
+    "id": "education.classroom.080",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Exercise books are covered, and the subject and the pupil's name are written on the front.",
+    "kin": "",
+    "kin_draft": "Ibitabo by'imyitozo birapfukiranwa, kandi isomo n'izina ry'umunyeshuri byanditswe imbere."
+  },
+  {
+    "id": "education.classroom.081",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The timetable changes on Wednesday because the teachers have a training session in the afternoon.",
+    "kin": "",
+    "kin_draft": "Ingengabihe ihinduka kuwa gatatu kuko abarimu bafite imyitozo nyuma ya saa sita."
+  },
+  {
+    "id": "education.classroom.082",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Revision packs for the holiday are given out on the last day and brought back on the first day of next term.",
+    "kin": "",
+    "kin_draft": "Ibipapuro byo gusubiramo ibiruhuko bitangwa kumunsi wanyuma bikagarurwa kumunsi wambere wa manda itaha."
+  },
+  {
+    "id": "education.classroom.083",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Each class looks after the trees it plants on the day marked in the school calendar.",
+    "kin": "",
+    "kin_draft": "Buri cyiciro kireba ibiti byateye kumunsi wagenwe kuri kalendari yishuri."
+  },
+  {
+    "id": "education.classroom.084",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The environmental club separates paper and plastic, and the bins are labelled in Kinyarwanda and in English.",
+    "kin": "",
+    "kin_draft": "Club yibidukikije itandukanya impapuro na plastike, kandi bino yanditseho Kinyarwanda no mucyongereza."
+  },
+  {
+    "id": "education.classroom.085",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A visitor to a classroom waits at the door until the teacher invites them in.",
+    "kin": "",
+    "kin_draft": "Umushyitsi mwishuri ategereza umuryango kugeza mwarimu abatumiye."
+  },
+  {
+    "id": "education.classroom.086",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Student teachers introduce themselves to the class and follow the lesson plan agreed with the class teacher.",
+    "kin": "",
+    "kin_draft": "Abigisha b'abanyeshuri bimenyekanisha mu ishuri kandi bagakurikiza gahunda y'isomo bumvikanyeho na mwarimu w'ishuri."
+  },
+  {
+    "id": "education.classroom.087",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The pupils' suggestion box is opened once a month by the head of discipline and two prefects.",
+    "kin": "",
+    "kin_draft": "Agasanduku k'ibitekerezo by'abanyeshuri gafungurwa rimwe mu kwezi n'umuyobozi ushinzwe imyitwarire na ba perefe babiri."
+  },
+  {
+    "id": "education.classroom.088",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Prefect meetings are held on Friday morning before assembly.",
+    "kin": "",
+    "kin_draft": "Inama za perefe ziba kuwa gatanu mugitondo mbere yinteko."
+  },
+  {
+    "id": "education.classroom.089",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school bell starts and ends a lesson, and pupils do not leave before the teacher dismisses them.",
+    "kin": "",
+    "kin_draft": "Inzogera y'ishuri iratangira ikarangiza isomo, kandi abanyeshuri ntibagenda mbere yuko mwarimu abirukana."
+  },
+  {
+    "id": "education.classroom.090",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "During a fire drill, pupils leave by the route posted in the classroom and gather on the field to be counted.",
+    "kin": "",
+    "kin_draft": "Mugihe c'imyitozo yo kuzimya umuriro, abanyeshuri bava munzira yashyizwe mwishuri bateranira kumurima kugirango babare."
+  },
+  {
+    "id": "education.classroom.091",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The first-aid box is in the staff room, and a teacher treats a small cut before a pupil returns to class.",
+    "kin": "",
+    "kin_draft": "Agasanduku k'ubutabazi kari mucyumba cy'abakozi, kandi mwarimu avura agace gato mbere yuko umunyeshuri asubira mu ishuri."
+  },
+  {
+    "id": "education.classroom.092",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "A serious injury is reported to the head teacher, and the parent is called immediately.",
+    "kin": "",
+    "kin_draft": "Imvune ikomeye ivugwa mwarimu mukuru, kandi umubyeyi arahamagarwa ako kanya."
+  },
+  {
+    "id": "education.classroom.093",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The school does not send a sick pupil home alone.",
+    "kin": "",
+    "kin_draft": "Ishuri ntabwo ryohereza umunyeshuri urwaye wenyine."
+  },
+  {
+    "id": "education.classroom.094",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "On a rainy morning, assembly is held in the hall and classes enter in the order the teacher on duty announces.",
+    "kin": "",
+    "kin_draft": "Mugitondo cyimvura, iteraniro rikorwa muri salle kandi amasomo yinjira muburyo mwarimu uri kukazi abitangaza."
+  },
+  {
+    "id": "education.classroom.095",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Mud is wiped off shoes at the entrance so that the classroom floor stays safe.",
+    "kin": "",
+    "kin_draft": "Icyondo cyahanaguweho inkweto ku bwinjiriro kugira ngo icyumba cy'ishuri kigumane umutekano."
+  },
+  {
+    "id": "education.classroom.096",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The teacher returns the marked tests today and explains the two questions that most pupils missed.",
+    "kin": "",
+    "kin_draft": "Uyu mwarimu asubiza ibizamini byagaragaye uyu munsi kandi asobanura ibibazo bibiri abanyeshuri benshi babuze."
+  },
+  {
+    "id": "education.classroom.097",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Pupils copy the corrected working into their notebooks, not only the final answer.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri bakoporora bakosowe bakorera mu ikaye yabo, ntabwo ari igisubizo cyanyuma."
+  },
+  {
+    "id": "education.classroom.098",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Homework that needs a phone or a computer has another option for pupils who do not have one at home.",
+    "kin": "",
+    "kin_draft": "Umukoro ukenera terefone cyangwa mudasobwa ufite ubundi buryo kubanyeshuri badafite murugo."
+  },
+  {
+    "id": "education.classroom.099",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "The class will walk to the sector library on Tuesday in uniform and in pairs.",
+    "kin": "",
+    "kin_draft": "Amasomo azagenda mumasomero yumurenge kuwa kabiri yambaye imyenda ibiri."
+  },
+  {
+    "id": "education.classroom.100",
+    "domain": "education",
+    "topic": "classroom",
+    "en": "Bring a bottle of water for the library visit, and leave snacks at home because food is not allowed in the reading room.",
+    "kin": "",
+    "kin_draft": "Zana icupa ryamazi kugirango usure isomero, hanyuma usige ibiryo murugo kuko ibiryo bitemewe mubyumba byo gusoma."
+  },
+  {
+    "id": "education.assessment.001",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Continuous assessment counts towards the mark at the end of the term.",
+    "kin": "",
+    "kin_draft": "Isuzuma rihoraho ribara ku kimenyetso kirangiye."
+  },
+  {
+    "id": "education.assessment.002",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The Primary 6 national examination is organised by the National Examination and School Inspection Authority.",
+    "kin": "",
+    "kin_draft": "Ikizamini cyibanze cya 6 cyigihugu gitegurwa nubuyobozi bwigihugu bushinzwe ibizamini nubugenzuzi bwishuri."
+  },
+  {
+    "id": "education.assessment.003",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Candidates must bring their examination card and a pen to every paper.",
+    "kin": "",
+    "kin_draft": "Abakandida bagomba kuzana ikarita yabo y'ibizamini n'ikaramu kuri buri mpapuro."
+  },
+  {
+    "id": "education.assessment.004",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Arrive at the examination centre at least thirty minutes before the paper begins.",
+    "kin": "",
+    "kin_draft": "Mugere ku kigo cyibizamini byibura iminota mirongo itatu mbere yuko impapuro zitangira."
+  },
+  {
+    "id": "education.assessment.005",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "You may not enter the examination room after the paper has started.",
+    "kin": "",
+    "kin_draft": "Ntushobora kwinjira mucyumba cyibizamini nyuma yimpapuro."
+  },
+  {
+    "id": "education.assessment.006",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Mobile phones and written notes are not allowed in the examination room.",
+    "kin": "",
+    "kin_draft": "Terefone zigendanwa hamwe ninyandiko zanditse ntibyemewe mucyumba cyibizamini."
+  },
+  {
+    "id": "education.assessment.007",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Write your candidate number on every page of the answer booklet.",
+    "kin": "",
+    "kin_draft": "Andika nomero yawe yumukandida kuri page yose yigitabo."
+  },
+  {
+    "id": "education.assessment.008",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Do not write your name on the answer booklet.",
+    "kin": "",
+    "kin_draft": "Ntukandike izina ryawe ku gatabo k'ibisubizo."
+  },
+  {
+    "id": "education.assessment.009",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Read all the questions before you start to write.",
+    "kin": "",
+    "kin_draft": "Soma ibibazo byose mbere yuko utangira kwandika."
+  },
+  {
+    "id": "education.assessment.010",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "If you finish early, check your answers and remain seated until the papers are collected.",
+    "kin": "",
+    "kin_draft": "Niba urangije kare, reba ibisubizo byawe kandi ugume wicaye kugeza impapuro zegeranijwe."
+  },
+  {
+    "id": "education.assessment.011",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Talking to another candidate during the examination will lead to disqualification.",
+    "kin": "",
+    "kin_draft": "Kuganira nundi mukandida mugihe cyibizamini bizatuma umuntu atemerwa."
+  },
+  {
+    "id": "education.assessment.012",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Raise your hand if you need extra paper or if a page of the question paper is missing.",
+    "kin": "",
+    "kin_draft": "Zamura ukuboko niba ukeneye impapuro zinyongera cyangwa niba urupapuro rwibibazo rwabuze."
+  },
+  {
+    "id": "education.assessment.013",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "National examination results are published on the NESA website and sent to schools.",
+    "kin": "",
+    "kin_draft": "Ibisubizo by'ibizamini by'igihugu bitangazwa kurubuga rwa NESA kandi byoherezwa mumashuri."
+  },
+  {
+    "id": "education.assessment.014",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A candidate who misses a paper because of illness must submit a medical certificate.",
+    "kin": "",
+    "kin_draft": "Umukandida wabuze impapuro kubera uburwayi agomba gutanga icyemezo cyubuvuzi."
+  },
+  {
+    "id": "education.assessment.015",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Mock examinations are held during the last two weeks of the second term.",
+    "kin": "",
+    "kin_draft": "Ibizamini by'agashinyaguro bikorwa mu byumweru bibiri bishize bya manda ya kabiri."
+  },
+  {
+    "id": "education.assessment.016",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The pass mark for this subject is 50 percent.",
+    "kin": "",
+    "kin_draft": "Ikimenyetso cyatsinze kuriyi ngingo ni 50 ku ijana."
+  },
+  {
+    "id": "education.assessment.017",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Teachers must enter assessment marks in the school mark book within three days of the test.",
+    "kin": "",
+    "kin_draft": "Abarimu bagomba kwandika amanota yo gusuzuma mugitabo cyishuri mugihe cyiminsi itatu ikizamini."
+  },
+  {
+    "id": "education.assessment.018",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Parents may ask the class teacher to explain how the term mark was calculated.",
+    "kin": "",
+    "kin_draft": "Ababyeyi barashobora gusaba umwarimu wishuri gusobanura uburyo ijambo ikimenyetso ryabazwe."
+  },
+  {
+    "id": "education.assessment.019",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Candidates in Senior 3 and Senior 6 sit national examinations at the end of the school year.",
+    "kin": "",
+    "kin_draft": "Abakandida muri Senior 3 na Senior 6 bakora ibizamini byigihugu umwaka urangiye."
+  },
+  {
+    "id": "education.assessment.020",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The national examination timetable will be posted on the school noticeboard.",
+    "kin": "",
+    "kin_draft": "Ingengabihe y'ibizamini by'igihugu izashyirwa ku cyapa cy'ishuri."
+  },
+  {
+    "id": "education.assessment.021",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Invigilators check the identity of every candidate before the paper starts.",
+    "kin": "",
+    "kin_draft": "Abatumirwa bagenzura umwirondoro wa buri mukandida mbere yuko impapuro zitangira."
+  },
+  {
+    "id": "education.assessment.022",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Answer booklets must not be taken out of the examination room.",
+    "kin": "",
+    "kin_draft": "Agatabo gashubije ntigomba gukurwa mucyumba cy’ibizamini."
+  },
+  {
+    "id": "education.assessment.023",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A candidate with a disability may apply in advance for extra time or another approved arrangement.",
+    "kin": "",
+    "kin_draft": "Umukandida ufite ubumuga arashobora gusaba mbere yigihe cyinyongera cyangwa indi gahunda yemewe."
+  },
+  {
+    "id": "education.assessment.024",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Practical examinations in science are held one week before the written papers.",
+    "kin": "",
+    "kin_draft": "Ibizamini bifatika mubumenyi bikorwa icyumweru kimwe mbere yimpapuro zanditse."
+  },
+  {
+    "id": "education.assessment.025",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The oral examination for languages lasts about ten minutes for each candidate.",
+    "kin": "",
+    "kin_draft": "Ikizamini cyo munwa cyindimi kimara iminota icumi kuri buri mukandida."
+  },
+  {
+    "id": "education.assessment.026",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Copying from another candidate will be reported to the examination authority.",
+    "kin": "",
+    "kin_draft": "Kwandukura undi mukandida bizamenyeshwa urwego rushinzwe ibizamini."
+  },
+  {
+    "id": "education.assessment.027",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Schools must keep examination papers sealed until the invigilator opens them in front of the candidates.",
+    "kin": "",
+    "kin_draft": "Amashuri agomba kubika impapuro zipimisha zifunze kugeza igihe invigilator ibakinguye imbere yabakandida."
+  },
+  {
+    "id": "education.assessment.028",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A request for a remark must be submitted within the period announced with the results.",
+    "kin": "",
+    "kin_draft": "Gusaba ibisobanuro bigomba gutangwa mugihe cyatangajwe nibisubizo."
+  },
+  {
+    "id": "education.assessment.029",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Placement into the next level uses both continuous assessment and the national examination.",
+    "kin": "",
+    "kin_draft": "Gushyira murwego rukurikira bikoresha isuzuma rihoraho hamwe n'ikizamini cyigihugu."
+  },
+  {
+    "id": "education.assessment.030",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Revise a little every week rather than only on the night before the examination.",
+    "kin": "",
+    "kin_draft": "Ongera uhindure bike buri cyumweru aho kuba mwijoro ryabanjirije ikizamini."
+  },
+  {
+    "id": "education.assessment.031",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Each subject has three continuous-assessment tasks this term: a class test, a piece of homework, and a practical or an oral.",
+    "kin": "",
+    "kin_draft": "Buri somo rifite imirimo itatu ikomeza-isuzuma iri jambo: ikizamini cyishuri, igice cyumukoro, hamwe nibikorwa cyangwa umunwa."
+  },
+  {
+    "id": "education.assessment.032",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The class test lasts forty minutes, and pupils write in blue or black ink.",
+    "kin": "",
+    "kin_draft": "Ikizamini cyamasomo kimara iminota mirongo ine, kandi abanyeshuri bandika muri wino yubururu cyangwa umukara."
+  },
+  {
+    "id": "education.assessment.033",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Correcting fluid is not used, and a mistake is crossed out with a single line.",
+    "kin": "",
+    "kin_draft": "Gukosora amazi ntabwo akoreshwa, kandi ikosa ryambukiranya umurongo umwe."
+  },
+  {
+    "id": "education.assessment.034",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "On a school test, pupils write their full name and class, which they do not do on a national paper.",
+    "kin": "",
+    "kin_draft": "Ku kizamini cy'ishuri, abanyeshuri bandika izina ryabo hamwe nishuri ryabo, ibyo ntibabikora kurupapuro rwigihugu."
+  },
+  {
+    "id": "education.assessment.035",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The teacher reads the instructions aloud once before the test begins.",
+    "kin": "",
+    "kin_draft": "Umwarimu asoma amabwiriza n'ijwi rirenga rimwe mbere yuko ikizamini gitangira."
+  },
+  {
+    "id": "education.assessment.036",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A pupil who arrives late for a school test may sit it only if less than a third of the time has passed.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri ugeze atinze ikizamini cyishuri arashobora kuyicara ari mugihe kitarenze kimwe cya gatatu cyigihe cyashize."
+  },
+  {
+    "id": "education.assessment.037",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The teacher keeps spare pens, and borrowing from another pupil during a test is not allowed.",
+    "kin": "",
+    "kin_draft": "Umwarimu abika amakaramu asigaranye, kandi kuguza undi munyeshuri mugihe cy'ikizamini ntibyemewe."
+  },
+  {
+    "id": "education.assessment.038",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "You may answer the questions in any order and return to an earlier question if time remains.",
+    "kin": "",
+    "kin_draft": "Urashobora gusubiza ibibazo murutonde urwo arirwo rwose hanyuma ukagaruka kubibazo byabanje niba igihe gisigaye."
+  },
+  {
+    "id": "education.assessment.039",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Show the working in mathematics, because a correct method can earn marks even when the final number is wrong.",
+    "kin": "",
+    "kin_draft": "Erekana gukora mumibare, kuko uburyo bwiza bushobora kubona amanota nubwo umubare wanyuma wibeshye."
+  },
+  {
+    "id": "education.assessment.040",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Diagrams are drawn in pencil, and labels are written in ink.",
+    "kin": "",
+    "kin_draft": "Igishushanyo cyashushanijwe mu ikaramu, kandi ibirango byanditse muri wino."
+  },
+  {
+    "id": "education.assessment.041",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A multiple-choice answer is a single clear letter, and two letters for one question score zero.",
+    "kin": "",
+    "kin_draft": "Igisubizo cyinshi-guhitamo ni inyuguti imwe isobanutse, ninyuguti ebyiri kubibazo bimwe amanota zeru."
+  },
+  {
+    "id": "education.assessment.042",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The teacher collects the question papers as well as the answer sheets.",
+    "kin": "",
+    "kin_draft": "Umwarimu akusanya impapuro zibibazo kimwe nimpapuro zisubiza."
+  },
+  {
+    "id": "education.assessment.043",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Marked scripts are returned within one week, and the teacher signs the mark sheet.",
+    "kin": "",
+    "kin_draft": "Inyandiko zanditse zisubizwa mugihe cyicyumweru kimwe, kandi mwarimu asinya urupapuro."
+  },
+  {
+    "id": "education.assessment.044",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A pupil who thinks the marks were added up wrongly asks the teacher within two days of receiving the script.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri utekereza ko amanota yongeweho nabi abaza mwarimu muminsi ibiri yakiriye inyandiko."
+  },
+  {
+    "id": "education.assessment.045",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The term mark combines continuous assessment and the end-of-term examination in the proportions given in the school assessment guide.",
+    "kin": "",
+    "kin_draft": "Ijambo ikimenyetso rihuza isuzuma rihoraho hamwe n'ikizamini gisoza igihembwe ku kigereranyo cyatanzwe mu gitabo cyo gusuzuma ishuri."
+  },
+  {
+    "id": "education.assessment.046",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The report card shows how the mark was built up, not only the final percentage.",
+    "kin": "",
+    "kin_draft": "Ikarita ya raporo yerekana uburyo ikimenyetso cyubatswe, ntabwo ari ijanisha rya nyuma gusa."
+  },
+  {
+    "id": "education.assessment.047",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A comment on the report card says what the pupil can do and names one thing to improve.",
+    "kin": "",
+    "kin_draft": "Igitekerezo ku ikarita ya raporo kivuga icyo umunyeshuri ashobora gukora akavuga ikintu kimwe cyo kunoza."
+  },
+  {
+    "id": "education.assessment.048",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Class rank is shown only when the school has chosen to show it, and it is explained at the parent meeting.",
+    "kin": "",
+    "kin_draft": "Urwego rwicyiciro rwerekanwa gusa mugihe ishuri ryahisemo kubigaragaza, kandi bigasobanurwa munama yababyeyi."
+  },
+  {
+    "id": "education.assessment.049",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A pupil below the pass mark in three or more subjects is discussed by the class council.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri uri munsi y amanota atatu cyangwa menshi araganirwaho ninama yishuri."
+  },
+  {
+    "id": "education.assessment.050",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The class council may recommend extra lessons, a change of seat, or a meeting with the parents.",
+    "kin": "",
+    "kin_draft": "Inama yishuri irashobora gusaba amasomo yinyongera, guhindura imyanya, cyangwa inama nababyeyi."
+  },
+  {
+    "id": "education.assessment.051",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Promotion to the next grade follows the national rules and the evidence in the pupil's record.",
+    "kin": "",
+    "kin_draft": "Kuzamurwa mu cyiciro gikurikira bikurikiza amategeko yigihugu nibimenyetso byanditse."
+  },
+  {
+    "id": "education.assessment.052",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A pupil who is not promoted receives a written explanation that the parent can discuss with the head teacher.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri utazamuwe mu ntera yakira ibisobanuro byanditse umubyeyi ashobora kuganira na mwarimu mukuru."
+  },
+  {
+    "id": "education.assessment.053",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Placement into a subject combination in upper secondary uses the national examination result and the school's guidance.",
+    "kin": "",
+    "kin_draft": "Gushyira mumasomo ahuriweho mumashuri yisumbuye akoresha ibisubizo byikizamini cyigihugu hamwe nubuyobozi bwishuri."
+  },
+  {
+    "id": "education.assessment.054",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Science combinations require the marks stated in the placement circular for that year.",
+    "kin": "",
+    "kin_draft": "Siyanse ikomatanya isaba amanota yavuzwe muruziga rwumwaka."
+  },
+  {
+    "id": "education.assessment.055",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "TVET trainees are assessed on a practical task as well as a written paper, and the practical brief is given on the day.",
+    "kin": "",
+    "kin_draft": "Abahuguwe kuri TVET basuzumwa kumirimo ifatika kimwe nimpapuro zanditse, kandi ngufi ngufi itangwa kumunsi."
+  },
+  {
+    "id": "education.assessment.056",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Workshop assessment checks safety, the quality of the finished piece, and the time taken.",
+    "kin": "",
+    "kin_draft": "Isuzuma ryamahugurwa rigenzura umutekano, ubwiza bwigice cyarangiye, nigihe cyafashwe."
+  },
+  {
+    "id": "education.assessment.057",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A trainee who misses a practical because the workshop was closed is given another date.",
+    "kin": "",
+    "kin_draft": "Umutoza wabuze ibikorwa bifatika kuko amahugurwa yarafunzwe ahabwa indi tariki."
+  },
+  {
+    "id": "education.assessment.058",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "An entrepreneurship portfolio includes the business plan, the cash record, and a short reflection.",
+    "kin": "",
+    "kin_draft": "Gahunda yo kwihangira imirimo ikubiyemo gahunda yubucuruzi, amafaranga yerekana amafaranga, hamwe no gutekereza kugufi."
+  },
+  {
+    "id": "education.assessment.059",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The teacher dates and signs each portfolio piece when it is handed in.",
+    "kin": "",
+    "kin_draft": "Umwarimu amatariki kandi asinya buri gice cya portfolio mugihe yatanzwe."
+  },
+  {
+    "id": "education.assessment.060",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "An oral mark in a language records pronunciation, vocabulary, and the ability to answer a question.",
+    "kin": "",
+    "kin_draft": "Ikimenyetso mu kanwa cyandika imvugo, amagambo, nubushobozi bwo gusubiza ikibazo."
+  },
+  {
+    "id": "education.assessment.061",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The oral prompt is the same for every candidate in that session, and prompts are not shown in advance.",
+    "kin": "",
+    "kin_draft": "Amagambo yo mu kanwa ni kimwe kuri buri mukandida muri icyo cyiciro, kandi ibisobanuro ntibigaragara mbere."
+  },
+  {
+    "id": "education.assessment.062",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Candidates waiting for an oral stay in a separate room so that they cannot hear the pupil being examined.",
+    "kin": "",
+    "kin_draft": "Abakandida bategereje kumanwa mucyumba cyihariye kugirango badashobora kumva umunyeshuri basuzumwa."
+  },
+  {
+    "id": "education.assessment.063",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Invigilators arrive thirty minutes early and check that the desks are spaced as required.",
+    "kin": "",
+    "kin_draft": "Abatumirwa bahagera iminota mirongo itatu hakiri kare hanyuma barebe ko ameza ari umwanya nkuko bisabwa."
+  },
+  {
+    "id": "education.assessment.064",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A clock must be visible to every candidate, and the invigilator writes the start and finish times on the board.",
+    "kin": "",
+    "kin_draft": "Isaha igomba kugaragara kuri buri mukandida, kandi invigilator yandika itangiriro nigihe cyo kurangiza ku kibaho."
+  },
+  {
+    "id": "education.assessment.065",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Toilet visits during a paper are one candidate at a time, with a second adult when the rules require it.",
+    "kin": "",
+    "kin_draft": "Gusura umusarani mugihe cyimpapuro ni umukandida umwe icyarimwe, hamwe numuntu mukuru wa kabiri mugihe amategeko abisaba."
+  },
+  {
+    "id": "education.assessment.066",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "If a candidate becomes ill during a paper, the time and what happened are written in the invigilator's report.",
+    "kin": "",
+    "kin_draft": "Niba umukandida arwaye mugihe cyimpapuro, igihe nibyabaye byanditswe muri raporo ya invigilator."
+  },
+  {
+    "id": "education.assessment.067",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "That report is returned with the scripts in the sealed envelope.",
+    "kin": "",
+    "kin_draft": "Iyo raporo isubizwa hamwe ninyandiko ziri mu ibahasha ifunze."
+  },
+  {
+    "id": "education.assessment.068",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Scripts are not marked inside the examination room.",
+    "kin": "",
+    "kin_draft": "Inyandiko ntizanditswe imbere mucyumba cy'ibizamini."
+  },
+  {
+    "id": "education.assessment.069",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A teacher does not invigilate a national paper in a subject they teach when the centre has enough other staff.",
+    "kin": "",
+    "kin_draft": "Umwarimu ntabwo ashishikarizwa impapuro zigihugu mumasomo bigisha mugihe ikigo gifite abandi bakozi bahagije."
+  },
+  {
+    "id": "education.assessment.070",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The head of centre keeps the question papers locked, and two members of staff are present when the packet is opened.",
+    "kin": "",
+    "kin_draft": "Umuyobozi w'ikigo agumisha impapuro z'ibibazo, kandi abakozi babiri bahari iyo paki ifunguye."
+  },
+  {
+    "id": "education.assessment.071",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A damaged or misprinted paper is replaced from the spare copies, and the damaged copy goes back in the envelope.",
+    "kin": "",
+    "kin_draft": "Impapuro zangiritse cyangwa zanditse nabi zisimburwa muri kopi zisigara, kandi kopi yangiritse isubira mu ibahasha."
+  },
+  {
+    "id": "education.assessment.072",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Candidates sign the attendance list, and an absent candidate is marked absent rather than left blank.",
+    "kin": "",
+    "kin_draft": "Abakandida basinya urutonde rwabitabira, kandi umukandida udahari agaragazwa ko adahari aho gusigara ari ubusa."
+  },
+  {
+    "id": "education.assessment.073",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The school sends the attendance list to the examination authority in the way the circular describes.",
+    "kin": "",
+    "kin_draft": "Ishuri ryohereza urutonde rwabitabira kurwego rwibizamini muburyo uruziga rusobanura."
+  },
+  {
+    "id": "education.assessment.074",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A results slip is given to the candidate or to a parent, and one pupil does not collect another pupil's slip.",
+    "kin": "",
+    "kin_draft": "Inyandiko y'ibisubizo ihabwa umukandida cyangwa umubyeyi, kandi umunyeshuri umwe ntabwo akusanya urupapuro rw'undi munyeshuri."
+  },
+  {
+    "id": "education.assessment.075",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A lost results slip is replaced after a written request and an identity check.",
+    "kin": "",
+    "kin_draft": "Igisubizo cyatakaye gisimburwa nyuma yicyifuzo cyanditse no kugenzura indangamuntu."
+  },
+  {
+    "id": "education.assessment.076",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The examination timetable is displayed at least two weeks before the first paper.",
+    "kin": "",
+    "kin_draft": "Ingengabihe yikizamini yerekanwa byibura ibyumweru bibiri mbere yimpapuro za mbere."
+  },
+  {
+    "id": "education.assessment.077",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A clash between two papers is reported to the head of centre as soon as the timetable is published.",
+    "kin": "",
+    "kin_draft": "Amakimbirane hagati yimpapuro ebyiri abimenyeshwa umuyobozi w'ikigo akimara gutangazwa."
+  },
+  {
+    "id": "education.assessment.078",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A candidate with two papers in one session follows the special timing issued for clashes.",
+    "kin": "",
+    "kin_draft": "Umukandida ufite impapuro ebyiri mugice kimwe akurikiza igihe cyihariye cyatanzwe kugirango amakimbirane."
+  },
+  {
+    "id": "education.assessment.079",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A calculator, when one is allowed, is silent and has no cover with notes, and the invigilator checks it.",
+    "kin": "",
+    "kin_draft": "Kubara, iyo umuntu yemerewe, araceceka kandi nta gipfukisho afite inoti, kandi invigilator irabigenzura."
+  },
+  {
+    "id": "education.assessment.080",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Mathematical tables, when they are allowed, are provided by the centre, and candidates do not bring annotated copies of their own.",
+    "kin": "",
+    "kin_draft": "Imbonerahamwe y'imibare, iyo yemerewe, itangwa n'ikigo, kandi abakandida ntibazana kopi zisobanuwe zabo bwite."
+  },
+  {
+    "id": "education.assessment.081",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Rough work stays in the answer booklet and is crossed out, and loose paper does not leave the room.",
+    "kin": "",
+    "kin_draft": "Akazi katoroshye kaguma mu gatabo gashubije kandi kararenganye, kandi impapuro zidafunze ntisohoka mucyumba."
+  },
+  {
+    "id": "education.assessment.082",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "An extra booklet is attached to the first one, and the candidate number is written on each.",
+    "kin": "",
+    "kin_draft": "Agatabo kiyongereye ku mugereka wa mbere, kandi nimero y'abakandida yanditswe kuri buri."
+  },
+  {
+    "id": "education.assessment.083",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Five minutes before the end, the invigilator announces the time that remains.",
+    "kin": "",
+    "kin_draft": "Iminota itanu mbere yuko imperuka irangira, invigilator itangaza igihe gisigaye."
+  },
+  {
+    "id": "education.assessment.084",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Candidates stop writing when they are told that time is over, and they put their pens down.",
+    "kin": "",
+    "kin_draft": "Abakandida bareka kwandika iyo babwiwe ko igihe kirangiye, bagashyira amakaramu hasi."
+  },
+  {
+    "id": "education.assessment.085",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A candidate who continues to write after that instruction is reported.",
+    "kin": "",
+    "kin_draft": "Umukandida ukomeje kwandika nyuma yaya mabwiriza aratangazwa."
+  },
+  {
+    "id": "education.assessment.086",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The school keeps copies of continuous-assessment tasks for the period the inspectorate requires.",
+    "kin": "",
+    "kin_draft": "Ishuri ribika kopi yimirimo ikomeza-isuzuma mugihe ubugenzuzi busaba."
+  },
+  {
+    "id": "education.assessment.087",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "An inspector may ask to see marked scripts, the mark book, and a sample of exercise books.",
+    "kin": "",
+    "kin_draft": "Umugenzuzi arashobora gusaba kubona inyandiko zanditswemo, igitabo cyerekana ibimenyetso, hamwe nicyitegererezo cyibitabo byimyitozo."
+  },
+  {
+    "id": "education.assessment.088",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Marks in the electronic system match the mark book, and the deputy checks a sample each month.",
+    "kin": "",
+    "kin_draft": "Ibimenyetso muri sisitemu ya elegitoronike bihuye nigitabo cyikimenyetso, kandi umudepite agenzura icyitegererezo buri kwezi."
+  },
+  {
+    "id": "education.assessment.089",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A teacher who will be away on the day of a test leaves the paper and the marking guide with the director of studies.",
+    "kin": "",
+    "kin_draft": "Umwarimu uzaba adahari kumunsi wikizamini asiga impapuro nuyobora ikimenyetso hamwe numuyobozi wubushakashatsi."
+  },
+  {
+    "id": "education.assessment.090",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The marking guide is not shown to pupils before the test.",
+    "kin": "",
+    "kin_draft": "Ikimenyetso cyo kuyobora nticyerekanwa kubanyeshuri mbere yikizamini."
+  },
+  {
+    "id": "education.assessment.091",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "After marking, the teacher goes through the guide with the class so that pupils can see how the marks were awarded.",
+    "kin": "",
+    "kin_draft": "Nyuma yo gushyira akamenyetso, mwarimu anyura mubuyobozi hamwe nishuri kugirango abanyeshuri babone uko amanota yatanzwe."
+  },
+  {
+    "id": "education.assessment.092",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Peer marking is used only for practice, and the official term mark is given by the teacher.",
+    "kin": "",
+    "kin_draft": "Urungano rwurungano rukoreshwa mumyitozo gusa, kandi ikimenyetso cyemewe cyatanzwe na mwarimu."
+  },
+  {
+    "id": "education.assessment.093",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A district test is sat on the date the district sets, and the school does not open the pack early.",
+    "kin": "",
+    "kin_draft": "Ikizamini cyakarere cyicaye kumunsi akarere kashyizeho, kandi ishuri ntirifungura hakiri kare."
+  },
+  {
+    "id": "education.assessment.094",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Results of a district test are used to plan support, and they are not the only evidence for promotion.",
+    "kin": "",
+    "kin_draft": "Ibisubizo by'ikizamini cy'akarere bikoreshwa mugutegura inkunga, kandi ntabwo aribimenyetso byonyine byo kuzamurwa mu ntera."
+  },
+  {
+    "id": "education.assessment.095",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A candidate with a broken arm tells the head of centre before the session so that a scribe or extra time can be arranged if the rules allow.",
+    "kin": "",
+    "kin_draft": "Umukandida ufite ukuboko kuvunitse abwira umuyobozi w'ikigo mbere yisomo kugirango umwanditsi cyangwa igihe cyinyongera gishobora gutegurwa niba amategeko abemerera."
+  },
+  {
+    "id": "education.assessment.096",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "A scribe writes only what the candidate says, and an invigilator remains in the room.",
+    "kin": "",
+    "kin_draft": "Umwanditsi yanditse gusa ibyo umukandida avuga, kandi invigilator iguma mucyumba."
+  },
+  {
+    "id": "education.assessment.097",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Extra time is a set fraction of the paper's length, and it is noted on the script.",
+    "kin": "",
+    "kin_draft": "Igihe cyinyongera nigice cyagenwe cyuburebure bwimpapuro, kandi byanditse kumyandikire."
+  },
+  {
+    "id": "education.assessment.098",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "The school submits requests for access arrangements before the deadline on the examination circular.",
+    "kin": "",
+    "kin_draft": "Ishuri ritanga ibyifuzo byo kwinjira mbere yigihe ntarengwa cyibizamini."
+  },
+  {
+    "id": "education.assessment.099",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Practice examinations follow the same rules as the national papers so that candidates learn the routine.",
+    "kin": "",
+    "kin_draft": "Ibizamini by'imyitozo bikurikiza amategeko amwe n'impapuro z'igihugu kugirango abakandida bige gahunda."
+  },
+  {
+    "id": "education.assessment.100",
+    "domain": "education",
+    "topic": "assessment",
+    "en": "Each pupil keeps a list of topics missed in the mock, and the teacher uses that list in the revision lessons.",
+    "kin": "",
+    "kin_draft": "Buri munyeshuri abika urutonde rwibintu byabuze mugushinyagurira, kandi mwarimu akoresha urwo rutonde mumasomo yo gusubiramo."
+  },
+  {
+    "id": "education.policy.001",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Public basic education covers twelve years, from the first year of primary school through upper secondary.",
+    "kin": "",
+    "kin_draft": "Uburezi bwibanze rusange bukubiyemo imyaka cumi n'ibiri, guhera mumwaka wa mbere w'amashuri abanza kugeza mu yisumbuye."
+  },
+  {
+    "id": "education.policy.002",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A pupil in a public basic-education school should not be sent home because a school fee has not been paid.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri mwishuri rusange-ryibanze-ntagomba koherezwa murugo kuko amafaranga yishuri atarishyuwe."
+  },
+  {
+    "id": "education.policy.003",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Schools must follow the language-of-instruction policy issued by the Ministry of Education.",
+    "kin": "",
+    "kin_draft": "Amashuri agomba gukurikiza politiki yindimi-yigisha yatanzwe na minisiteri yuburezi."
+  },
+  {
+    "id": "education.policy.004",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Every child of school age has the right to enrol at a school near their home.",
+    "kin": "",
+    "kin_draft": "Umwana wese wimyaka yishuri afite uburenganzira bwo kwiyandikisha mwishuri hafi yurugo rwabo."
+  },
+  {
+    "id": "education.policy.005",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A girl who becomes pregnant should be supported to continue her education.",
+    "kin": "",
+    "kin_draft": "Umukobwa utwite agomba gushyigikirwa kugirango akomeze amashuri."
+  },
+  {
+    "id": "education.policy.006",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Corporal punishment is not permitted in schools.",
+    "kin": "",
+    "kin_draft": "Igihano cyo ku mubiri nticyemewe mu mashuri."
+  },
+  {
+    "id": "education.policy.007",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The competence-based curriculum asks pupils to use what they learn, not only to memorise it.",
+    "kin": "",
+    "kin_draft": "Gahunda ishingiye ku bushobozi isaba abanyeshuri gukoresha ibyo biga, atari gufata mu mutwe gusa."
+  },
+  {
+    "id": "education.policy.008",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Public schools receive a capitation grant to buy teaching and learning materials.",
+    "kin": "",
+    "kin_draft": "Amashuri ya leta ahabwa inkunga yo kugura ibikoresho byo kwigisha no kwiga."
+  },
+  {
+    "id": "education.policy.009",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The school feeding programme provides a meal to pupils in eligible public schools.",
+    "kin": "",
+    "kin_draft": "Gahunda yo kugaburira ishuri itanga ifunguro kubanyeshuri biga mumashuri ya leta yujuje ibyangombwa."
+  },
+  {
+    "id": "education.policy.010",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Children with disabilities should learn with other pupils when that arrangement meets their needs.",
+    "kin": "",
+    "kin_draft": "Abana bafite ubumuga bagomba kwigira hamwe nabandi banyeshuri mugihe iyo gahunda ihuye nibyifuzo byabo."
+  },
+  {
+    "id": "education.policy.011",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Technical and vocational education prepares learners for work and for further training.",
+    "kin": "",
+    "kin_draft": "Kwigisha tekinike n'imyuga bitegura abiga akazi no guhugura."
+  },
+  {
+    "id": "education.policy.012",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Pre-primary education prepares young children to start primary school.",
+    "kin": "",
+    "kin_draft": "Amashuri abanza ategura abana bato gutangira amashuri abanza."
+  },
+  {
+    "id": "education.policy.013",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A teacher in a public school must hold the qualification required for the level they teach.",
+    "kin": "",
+    "kin_draft": "Umwarimu mwishuri rusange agomba kuba afite impamyabumenyi isabwa kurwego bigisha."
+  },
+  {
+    "id": "education.policy.014",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The sector education officer supports head teachers and checks school performance.",
+    "kin": "",
+    "kin_draft": "Ushinzwe uburezi mu murenge ashyigikira abarimu bakuru kandi agenzura imikorere yishuri."
+  },
+  {
+    "id": "education.policy.015",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Every school must keep an accurate register of enrolment and of daily attendance.",
+    "kin": "",
+    "kin_draft": "Buri shuri rigomba kubika igitabo cyabigenewe cyo kwiyandikisha no kwitabira buri munsi."
+  },
+  {
+    "id": "education.policy.016",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A pupil may transfer to another public school when that school confirms a place is available.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri arashobora kwimukira mu rindi shuri rya leta mugihe iryo shuri ryemeje ko ahari."
+  },
+  {
+    "id": "education.policy.017",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Learning materials for public schools should also be usable by pupils with low vision.",
+    "kin": "",
+    "kin_draft": "Ibikoresho byo kwiga kumashuri ya leta nabyo bigomba gukoreshwa nabanyeshuri bafite icyerekezo gito."
+  },
+  {
+    "id": "education.policy.018",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Parents and guardians are expected to follow their children's learning and to attend school meetings.",
+    "kin": "",
+    "kin_draft": "Ababyeyi n'abarezi bategerejweho gukurikira imyigire y'abana babo no kwitabira inama z'ishuri."
+  },
+  {
+    "id": "education.policy.019",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Schools should use information technology in lessons where equipment and power are available.",
+    "kin": "",
+    "kin_draft": "Amashuri agomba gukoresha ikoranabuhanga ryamakuru mumasomo aho ibikoresho nimbaraga bihari."
+  },
+  {
+    "id": "education.policy.020",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A school may teach in two shifts when there are not enough classrooms for every enrolled pupil.",
+    "kin": "",
+    "kin_draft": "Ishuri rishobora kwigisha mu byiciro bibiri mugihe nta byumba by’ishuri bihagije kuri buri munyeshuri wiyandikishije."
+  },
+  {
+    "id": "education.policy.021",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The district education office assigns teachers to schools in the district.",
+    "kin": "",
+    "kin_draft": "Ibiro bishinzwe uburezi mu karere biha abarimu amashuri yo mu karere."
+  },
+  {
+    "id": "education.policy.022",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Every teacher is required to take part in continuous professional development.",
+    "kin": "",
+    "kin_draft": "Buri mwarimu asabwa kugira uruhare mukuzamura iterambere ryumwuga."
+  },
+  {
+    "id": "education.policy.023",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Safe schools provide classrooms, toilets separated for girls and boys, and clean drinking water.",
+    "kin": "",
+    "kin_draft": "Amashuri afite umutekano atanga ibyumba by’ishuri, ubwiherero butandukanijwe n’abakobwa n’abahungu, n’amazi meza yo kunywa."
+  },
+  {
+    "id": "education.policy.024",
+    "domain": "education",
+    "topic": "policy",
+    "en": "National examinations certify what pupils have learned and guide placement into the next level.",
+    "kin": "",
+    "kin_draft": "Ibizamini byigihugu byemeza ibyo abanyeshuri bize kandi bikayobora gushyira mubyiciro bikurikira."
+  },
+  {
+    "id": "education.policy.025",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Local education authorities should follow up when a school reports a sharp fall in attendance.",
+    "kin": "",
+    "kin_draft": "Abayobozi bashinzwe uburezi mu nzego z'ibanze bagomba gukurikirana mugihe ishuri ryatangaje ko abanyeshuri bitabiriye."
+  },
+  {
+    "id": "education.policy.026",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Adult literacy classes are offered for people who did not complete basic education.",
+    "kin": "",
+    "kin_draft": "Amasomo yo gusoma no kwandika akuze atangwa kubantu batarangije amashuri yibanze."
+  },
+  {
+    "id": "education.policy.027",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Early childhood development centres must follow the approved curriculum and staffing rules.",
+    "kin": "",
+    "kin_draft": "Ibigo byiterambere byabana bato bigomba gukurikiza integanyanyigisho zemewe n amategeko agenga abakozi."
+  },
+  {
+    "id": "education.policy.028",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The head teacher manages the school day to day and is responsible for the safety of pupils.",
+    "kin": "",
+    "kin_draft": "Umwarimu mukuru ayobora ishuri umunsi kumunsi kandi ashinzwe umutekano wabanyeshuri."
+  },
+  {
+    "id": "education.policy.029",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Enrolment and attendance figures reported by schools are used to plan classrooms, teachers and materials.",
+    "kin": "",
+    "kin_draft": "Imibare yo kwiyandikisha no kwitabira yatangajwe n’ishuri ikoreshwa mugutegura ibyumba by’ishuri, abarimu nibikoresho."
+  },
+  {
+    "id": "education.policy.030",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Support from parents, faith-based organisations and private partners remains under the oversight of the education authority.",
+    "kin": "",
+    "kin_draft": "Inkunga itangwa n'ababyeyi, imiryango ishingiye ku kwizera hamwe n'abafatanyabikorwa bigenga iracyagenzurwa n'ubuyobozi bushinzwe uburezi."
+  },
+  {
+    "id": "education.policy.031",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The school calendar published by the Ministry of Education sets the opening day, the holidays, and the examination period.",
+    "kin": "",
+    "kin_draft": "Kalendari yishuri yatangajwe na minisiteri yuburezi ishyiraho umunsi wo gufungura, ibiruhuko, nigihe cyibizamini."
+  },
+  {
+    "id": "education.policy.032",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A school that must close for an emergency informs the district education office the same day.",
+    "kin": "",
+    "kin_draft": "Ishuri rigomba gufunga byihutirwa rimenyesha ibiro byuburezi byakarere umunsi umwe."
+  },
+  {
+    "id": "education.policy.033",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Public schools do not charge an entrance fee that stops a child from enrolling.",
+    "kin": "",
+    "kin_draft": "Amashuri ya leta ntabwo yishyuza amafaranga yo kwinjira abuza umwana kwiyandikisha."
+  },
+  {
+    "id": "education.policy.034",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A voluntary contribution is explained to parents in advance, and a child is not punished because a family cannot pay.",
+    "kin": "",
+    "kin_draft": "Umusanzu ku bushake wasobanuriwe ababyeyi hakiri kare, kandi umwana ntahanwa kuko umuryango udashobora kwishyura."
+  },
+  {
+    "id": "education.policy.035",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The capitation grant is spent only on items the grant guideline allows, and the head teacher keeps the receipts.",
+    "kin": "",
+    "kin_draft": "Inkunga ya capitation ikoreshwa gusa kubintu umurongo ngenderwaho utanga, kandi umuyobozi mukuru agumana inyemezabwishyu."
+  },
+  {
+    "id": "education.policy.036",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The school finance committee, which includes parents, reviews grant spending each term.",
+    "kin": "",
+    "kin_draft": "Komite ishinzwe imari yishuri, irimo ababyeyi, isuzuma amafaranga yatanzwe buri gihembwe."
+  },
+  {
+    "id": "education.policy.037",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Textbooks bought with public funds are stamped as school property and lent to pupils for the year.",
+    "kin": "",
+    "kin_draft": "Ibitabo byaguzwe n'amafaranga ya leta byashyizweho kashe nk'umutungo w'ishuri kandi biguriza abanyeshuri umwaka."
+  },
+  {
+    "id": "education.policy.038",
+    "domain": "education",
+    "topic": "policy",
+    "en": "When a textbook is lost, the school considers the family's means before it insists on a replacement.",
+    "kin": "",
+    "kin_draft": "Iyo igitabo cyatakaye, ishuri rireba uburyo bwumuryango mbere yo gutsimbarara kubasimburwa."
+  },
+  {
+    "id": "education.policy.039",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Public schools teach the competence-based curriculum approved for that level.",
+    "kin": "",
+    "kin_draft": "Amashuri ya leta yigisha ubushobozi bushingiye ku nteganyanyigisho zemewe kuri urwo rwego."
+  },
+  {
+    "id": "education.policy.040",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Teachers follow the syllabus for the year and record the competences they have covered.",
+    "kin": "",
+    "kin_draft": "Abarimu bakurikiza gahunda yumwaka bakandika ubushobozi batanze."
+  },
+  {
+    "id": "education.policy.041",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The director of studies checks schemes of work at the start of each term.",
+    "kin": "",
+    "kin_draft": "Umuyobozi wubushakashatsi agenzura gahunda zakazi mugitangira buri gihembwe."
+  },
+  {
+    "id": "education.policy.042",
+    "domain": "education",
+    "topic": "policy",
+    "en": "When an inspector visits, the school shows lesson plans, the class register, and the assessment records.",
+    "kin": "",
+    "kin_draft": "Iyo umugenzuzi asuye, ishuri ryerekana gahunda yamasomo, igitabo cyamasomo, hamwe nibisobanuro."
+  },
+  {
+    "id": "education.policy.043",
+    "domain": "education",
+    "topic": "policy",
+    "en": "An inspection report states what the school does well and what must improve, and the head teacher writes a response.",
+    "kin": "",
+    "kin_draft": "Raporo y'ubugenzuzi ivuga ibyo ishuri rikora neza nibigomba kunozwa, kandi mwarimu mukuru yanditse igisubizo."
+  },
+  {
+    "id": "education.policy.044",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A school with a weak inspection result receives support from the sector education officer, not only a warning.",
+    "kin": "",
+    "kin_draft": "Ishuri rifite ibisubizo byubugenzuzi ridakira ryatewe inkunga nushinzwe uburezi mu mirenge, ntabwo ari umuburo gusa."
+  },
+  {
+    "id": "education.policy.045",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Private schools that enter pupils for national examinations are registered and follow the national curriculum for those examinations.",
+    "kin": "",
+    "kin_draft": "Amashuri yigenga yinjira mubanyeshuri gukora ibizamini byigihugu yanditswe kandi akurikiza integanyanyigisho yigihugu kuri ibyo bizamini."
+  },
+  {
+    "id": "education.policy.046",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A private school displays its registration status and its fee schedule where parents can read them.",
+    "kin": "",
+    "kin_draft": "Ishuri ryigenga ryerekana uko ryiyandikishije na gahunda yo kwishyura aho ababyeyi bashobora kubisoma."
+  },
+  {
+    "id": "education.policy.047",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Where a public school offers boarding, the boarding fee is separate from free tuition in basic education.",
+    "kin": "",
+    "kin_draft": "Iyo ishuri rya leta ritanga icumbi, amafaranga yo gucumbika atandukanye nishuri ryubusa mumashuri abanza."
+  },
+  {
+    "id": "education.policy.048",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Scholarship places are awarded on the published criteria, including examination results and the family's situation.",
+    "kin": "",
+    "kin_draft": "Ahantu ho gutanga buruse hatangwa kubipimo byatangajwe, harimo ibisubizo by'ibizamini ndetse n'umuryango."
+  },
+  {
+    "id": "education.policy.049",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A family that disagrees with a scholarship decision may ask the issuing office to review the documents it submitted.",
+    "kin": "",
+    "kin_draft": "Umuryango utemeranya nicyemezo cya buruse urashobora gusaba ibiro byatanze gusuzuma inyandiko yatanze."
+  },
+  {
+    "id": "education.policy.050",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Teachers in public schools are recruited through the published process.",
+    "kin": "",
+    "kin_draft": "Abarimu bo mumashuri ya leta bashakishwa binyuze mubikorwa byatangajwe."
+  },
+  {
+    "id": "education.policy.051",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A newly posted teacher reports with the posting letter and is introduced to the classes they will teach.",
+    "kin": "",
+    "kin_draft": "Umwarimu mushya washyizwe ahagaragara atanga ibaruwa yohereza kandi amenyeshwa amasomo bazigisha."
+  },
+  {
+    "id": "education.policy.052",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The district watches the number of pupils per teacher so that very large classes can be split when posts are available.",
+    "kin": "",
+    "kin_draft": "Akarere kareba umubare wabanyeshuri kuri buri mwarimu kugirango amasomo manini cyane agabanwe mugihe imyanya iboneka."
+  },
+  {
+    "id": "education.policy.053",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Over-age pupils are enrolled, and the school plans catch-up work so that they can follow the lessons.",
+    "kin": "",
+    "kin_draft": "Abanyeshuri barengeje imyaka bariyandikishije, kandi ishuri rirateganya gufata akazi kugirango bashobore gukurikira amasomo."
+  },
+  {
+    "id": "education.policy.054",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Catch-up after a long absence starts with reading, writing, and number, because later subjects depend on those skills.",
+    "kin": "",
+    "kin_draft": "Gufata nyuma yigihe kinini cyo kubura bitangirana no gusoma, kwandika, numubare, kuko amasomo nyuma biterwa nubuhanga."
+  },
+  {
+    "id": "education.policy.055",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A learner who dropped out may return, and the school considers both age and what the learner already knows.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri wataye ishuri ashobora kugaruka, kandi ishuri ryita kumyaka ndetse nicyo umunyeshuri asanzwe azi."
+  },
+  {
+    "id": "education.policy.056",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Pregnant learners and young mothers may sit examinations and return to class on a timetable agreed with the school.",
+    "kin": "",
+    "kin_draft": "Abiga batwite na ba nyina bakiri bato barashobora gukora ibizamini bagasubira mu ishuri ku gihe cyagenwe n'ishuri."
+  },
+  {
+    "id": "education.policy.057",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Supplies for menstrual hygiene, and a private toilet, are part of keeping girls in school.",
+    "kin": "",
+    "kin_draft": "Ibikoresho by'isuku y'imihango, n'ubwiherero bwigenga, ni bimwe mu bituma abakobwa biga ku ishuri."
+  },
+  {
+    "id": "education.policy.058",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The school reports suspected abuse to the authorities named in the child-protection guidance and does not investigate such a case on its own.",
+    "kin": "",
+    "kin_draft": "Iri shuri rivuga ko bakekwaho guhohotera abayobozi bavuzwe mu buyobozi bwo kurengera abana kandi ntirukora iperereza ryonyine."
+  },
+  {
+    "id": "education.policy.059",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Disciplinary measures replace corporal punishment, and they are the measures explained in the school rules.",
+    "kin": "",
+    "kin_draft": "Ingamba zo guhana zisimbuza ibihano byumubiri, kandi nizo ngamba zasobanuwe mumategeko yishuri."
+  },
+  {
+    "id": "education.policy.060",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A suspension is decided by the head teacher, written down, and limited to the period the rules allow.",
+    "kin": "",
+    "kin_draft": "Guhagarikwa byemejwe numwarimu mukuru, byanditswe, kandi bigarukira kumwanya amategeko yemerera."
+  },
+  {
+    "id": "education.policy.061",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Exclusion from a public school follows the education regulations, including a chance for the parent to be heard.",
+    "kin": "",
+    "kin_draft": "Kwirukanwa mu ishuri rya Leta bikurikiza amabwiriza y’uburezi, harimo amahirwe yo kumva ababyeyi."
+  },
+  {
+    "id": "education.policy.062",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The parent committee meets at least once a term and may advise on feeding, safety, and the school environment.",
+    "kin": "",
+    "kin_draft": "Komite y'ababyeyi iterana byibura rimwe manda kandi irashobora gutanga inama kubijyanye no kugaburira, umutekano, hamwe nishuri."
+  },
+  {
+    "id": "education.policy.063",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Parent-committee members are not paid a salary, and they do not collect fees the school is not allowed to charge.",
+    "kin": "",
+    "kin_draft": "Abagize komite y'ababyeyi ntibahembwa umushahara, kandi ntibakusanya amafaranga ishuri ntiyemerewe kwishyuza."
+  },
+  {
+    "id": "education.policy.064",
+    "domain": "education",
+    "topic": "policy",
+    "en": "School land and buildings are public property and are not rented for a private purpose without the required permission.",
+    "kin": "",
+    "kin_draft": "Ubutaka bwishuri ninyubako ni umutungo rusange kandi ntibikodeshwa kugiti cyawe nta ruhushya rusabwa."
+  },
+  {
+    "id": "education.policy.065",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A new classroom follows the standard plans so that the room has light, ventilation, and a safe roof.",
+    "kin": "",
+    "kin_draft": "Icyumba gishya cy'ishuri gikurikiza gahunda zisanzwe kugirango icyumba kigire urumuri, guhumeka, hamwe nigisenge cyiza."
+  },
+  {
+    "id": "education.policy.066",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A school without electricity may still teach the ICT competence with printed activities and with a visit to a centre that has computers.",
+    "kin": "",
+    "kin_draft": "Ishuri ridafite amashanyarazi rirashobora kwigisha ubushobozi bwa ICT hamwe nibikorwa byacapwe no gusura ikigo gifite mudasobwa."
+  },
+  {
+    "id": "education.policy.067",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Devices provided to a school are listed on an asset register and used for learning.",
+    "kin": "",
+    "kin_draft": "Ibikoresho bihabwa ishuri byanditswe kurutonde rwumutungo kandi bikoreshwa mukwiga."
+  },
+  {
+    "id": "education.policy.068",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Teachers use digital content approved for schools in preference to unreviewed files downloaded on their own.",
+    "kin": "",
+    "kin_draft": "Abarimu bakoresha ibikoresho bya digitale byemewe kumashuri bakunda amadosiye atasuzumwe yakuwe wenyine."
+  },
+  {
+    "id": "education.policy.069",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Teachers may explain a difficult point in Kinyarwanda and then continue the lesson in the language of instruction.",
+    "kin": "",
+    "kin_draft": "Abigisha barashobora gusobanura ingingo igoye muri Kinyarwanda hanyuma bagakomeza isomo mururimi rwinyigisho."
+  },
+  {
+    "id": "education.policy.070",
+    "domain": "education",
+    "topic": "policy",
+    "en": "An assessment task uses the language in which the subject is taught, except when the subject itself is a language.",
+    "kin": "",
+    "kin_draft": "Igikorwa cyo gusuzuma gikoresha imvugo yigishirizwamo, usibye iyo isomo ubwaryo ari ururimi."
+  },
+  {
+    "id": "education.policy.071",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Report-card comments are written so that a parent can follow them, and the school explains them at the meeting if a parent asks.",
+    "kin": "",
+    "kin_draft": "Raporo-ikarita ibitekerezo byanditse kugirango umubyeyi abashe kubakurikira, kandi ishuri ribasobanurira munama niba umubyeyi abajije."
+  },
+  {
+    "id": "education.policy.072",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Pre-primary classes keep to the group size and the play-based approach in the early-childhood curriculum.",
+    "kin": "",
+    "kin_draft": "Amashuri abanza abanza kugumana ingano yitsinda hamwe nuburyo bwo gukina bushingiye kuri gahunda yo gutangira-bwana."
+  },
+  {
+    "id": "education.policy.073",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Caregivers in pre-primary classes have the training described in the early-childhood standards.",
+    "kin": "",
+    "kin_draft": "Abarezi b'abana babanziriza-primaire bafite amahugurwa yasobanuwe mubuto-bwana."
+  },
+  {
+    "id": "education.policy.074",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A child who is not yet ready for primary school may spend another year in pre-primary, and the decision is discussed with the parents.",
+    "kin": "",
+    "kin_draft": "Umwana utariteguye amashuri abanza arashobora kumara undi mwaka muri pre-primaire, kandi icyemezo kiganirwaho nababyeyi."
+  },
+  {
+    "id": "education.policy.075",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A special educational need is recorded on the pupil's file, and the support is reviewed each term.",
+    "kin": "",
+    "kin_draft": "Ibikenewe bidasanzwe byuburezi byanditswe kuri dosiye yumunyeshuri, kandi inkunga isubirwamo buri gihembwe."
+  },
+  {
+    "id": "education.policy.076",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Specialist teachers visit schools that have a pupil with a hearing or a visual impairment, on the circuit the district arranges.",
+    "kin": "",
+    "kin_draft": "Abarimu b'inzobere basura amashuri afite umunyeshuri ufite ubumuga bwo kutumva cyangwa kutabona, kumuzunguruko akarere gategura."
+  },
+  {
+    "id": "education.policy.077",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Braille or sign-language materials are requested through the district education office when a pupil needs them.",
+    "kin": "",
+    "kin_draft": "Braille cyangwa ibikoresho byururimi rwamarenga birasabwa binyuze mubiro byuburezi byakarere mugihe umunyeshuri abikeneye."
+  },
+  {
+    "id": "education.policy.078",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Access arrangements for an examination are requested early, with the evidence the examination authority asks for.",
+    "kin": "",
+    "kin_draft": "Gahunda yo kwinjira mu kizamini isabwa hakiri kare, hamwe nibimenyetso ubuyobozi bushinzwe ibizamini busaba."
+  },
+  {
+    "id": "education.policy.079",
+    "domain": "education",
+    "topic": "policy",
+    "en": "TVET programmes follow trades that employers in the area need, and workshops are updated when the curriculum changes.",
+    "kin": "",
+    "kin_draft": "Porogaramu ya TVET ikurikira imyuga abakoresha mukarere bakeneye, kandi amahugurwa aravugururwa mugihe integanyanyigisho zahindutse."
+  },
+  {
+    "id": "education.policy.080",
+    "domain": "education",
+    "topic": "policy",
+    "en": "An industrial attachment is agreed in writing with the employer, including supervision and safety.",
+    "kin": "",
+    "kin_draft": "Umugereka winganda wemeranijwe mu nyandiko n'umukoresha, harimo kugenzura n'umutekano."
+  },
+  {
+    "id": "education.policy.081",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A trainee on attachment is still a learner, and the school visits the workplace during the attachment.",
+    "kin": "",
+    "kin_draft": "Uwahuguwe kumugereka aracyiga, kandi ishuri risura aho bakorera mugihe cyo kumugereka."
+  },
+  {
+    "id": "education.policy.082",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Adult literacy classes use hours that allow people who work in the daytime to attend.",
+    "kin": "",
+    "kin_draft": "Amasomo yo gusoma no kwandika akuze akoresha amasaha yemerera abantu bakora kumanywa kwitabira."
+  },
+  {
+    "id": "education.policy.083",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Literacy instructors report attendance and learners' progress to the sector office.",
+    "kin": "",
+    "kin_draft": "Abigisha gusoma no kwandika bavuga ko bitabiriye hamwe niterambere ryabiga ku biro byumurenge."
+  },
+  {
+    "id": "education.policy.084",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The statistical return is submitted by the date the district sets, and the figures match the class registers.",
+    "kin": "",
+    "kin_draft": "Ibarurishamibare ritangwa kumunsi itariki akarere kashyizeho, kandi imibare ihuye niyandikwa ryibyiciro."
+  },
+  {
+    "id": "education.policy.085",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Inflated enrolment is a serious breach because grants, teacher posts, and feeding supplies depend on those figures.",
+    "kin": "",
+    "kin_draft": "Kwiyongera kwinshi ni ukurenga gukomeye kuko inkunga, imyanya yabarimu, nibikoresho byo kugaburira biterwa niyi mibare."
+  },
+  {
+    "id": "education.policy.086",
+    "domain": "education",
+    "topic": "policy",
+    "en": "School-feeding stock is stored off the floor in a locked room, and the cook records what is used each day.",
+    "kin": "",
+    "kin_draft": "Ibigega byo kugaburira ishuri bibikwa hasi mucyumba gifunze, kandi umutetsi yanditse ibyakoreshejwe buri munsi."
+  },
+  {
+    "id": "education.policy.087",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A gap between the ration received and the meals served is reported to the head teacher the same week.",
+    "kin": "",
+    "kin_draft": "Ikinyuranyo hagati yimpano yakiriwe nifunguro ryatanzwe bimenyeshwa mwarimu mukuru icyumweru kimwe."
+  },
+  {
+    "id": "education.policy.088",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Each year the district audits a sample of schools on grants, feeding, and teacher attendance.",
+    "kin": "",
+    "kin_draft": "Buri mwaka akarere kagenzura icyitegererezo cyamashuri kumpano, kugaburira, no kwitabira abarimu."
+  },
+  {
+    "id": "education.policy.089",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Teacher absence is recorded, and leave is requested rather than arranged only with a colleague.",
+    "kin": "",
+    "kin_draft": "Kubura kw'abarimu byanditswe, kandi ikiruhuko kirasabwa aho gutegurwa gusa na mugenzi wawe."
+  },
+  {
+    "id": "education.policy.090",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Lessons missed because a teacher is away are covered or made up according to the school plan.",
+    "kin": "",
+    "kin_draft": "Amasomo yabuze kuko mwarimu ari kure arapfukirana cyangwa agizwe na gahunda yishuri."
+  },
+  {
+    "id": "education.policy.091",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Attendance at professional-development sessions is recorded and forms part of the teacher's annual review.",
+    "kin": "",
+    "kin_draft": "Kwitabira amasomo-yiterambere ryumwuga byanditswe kandi bigize igice cyo gusuzuma buri mwaka mwarimu."
+  },
+  {
+    "id": "education.policy.092",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A teacher who completes an approved upgrading course informs the district so that the personnel file can be updated.",
+    "kin": "",
+    "kin_draft": "Umwarimu urangije amasomo yo kuzamura yemewe amenyesha akarere kugirango dosiye yabakozi ishobore kuvugururwa."
+  },
+  {
+    "id": "education.policy.093",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A head teacher is appraised on learning, safety, financial records, and the support given to teachers.",
+    "kin": "",
+    "kin_draft": "Umwarimu mukuru ashimirwa kwiga, umutekano, inyandiko zumutungo, ninkunga ihabwa abarimu."
+  },
+  {
+    "id": "education.policy.094",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A new head teacher is shown the financial procedures and the child-protection procedures by the sector education officer.",
+    "kin": "",
+    "kin_draft": "Umwarimu mushya yeretswe uburyo bwimari nuburyo bwo kurengera abana nushinzwe uburezi mumirenge."
+  },
+  {
+    "id": "education.policy.095",
+    "domain": "education",
+    "topic": "policy",
+    "en": "The teachers' code of conduct forbids a sexual relationship with a pupil.",
+    "kin": "",
+    "kin_draft": "Imyitwarire y'abarimu ibuza guhuza igitsina n'umunyeshuri."
+  },
+  {
+    "id": "education.policy.096",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A complaint about a teacher goes to the head teacher, and a complaint about the head teacher goes to the sector education office.",
+    "kin": "",
+    "kin_draft": "Ikirego kijyanye numwarimu kijya mwarimu mukuru, naho ikirego kijyanye numwarimu mukuru kijya mubiro byuburezi byumurenge."
+  },
+  {
+    "id": "education.policy.097",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A pupil or a member of staff who reports a concern in good faith is not punished for making the report.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri cyangwa umwe mu bakozi batangaza ko bafite impungenge nta buryarya, ntahanwa kubera gukora raporo."
+  },
+  {
+    "id": "education.policy.098",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Schools in border areas enrol children the district has been told to enrol, including refugee children.",
+    "kin": "",
+    "kin_draft": "Amashuri yo mu turere duhana imbibi yandikisha abana akarere kasabwe kwiyandikisha, harimo n’impunzi."
+  },
+  {
+    "id": "education.policy.099",
+    "domain": "education",
+    "topic": "policy",
+    "en": "A refugee learner is placed using any school records they have or, if they have none, a short check of reading and number.",
+    "kin": "",
+    "kin_draft": "Umunyeshuri wimpunzi ashyirwa hakoreshejwe inyandiko zose zishuri bafite cyangwa, niba ntayo, cheque ngufi yo gusoma numubare."
+  },
+  {
+    "id": "education.policy.100",
+    "domain": "education",
+    "topic": "policy",
+    "en": "Entry to higher education depends on the national secondary result and on the admission rules the institution publishes before applications open.",
+    "kin": "",
+    "kin_draft": "Kwinjira mumashuri makuru biterwa nibisubizo byigihugu byisumbuye hamwe namategeko yo kwinjira ikigo gitangaza mbere yuko ibyifuzo bifungura."
+  }
+]

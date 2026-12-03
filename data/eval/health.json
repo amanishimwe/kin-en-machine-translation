@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "health.patient_info.001",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Take one tablet twice a day after meals for seven days.",
+    "kin": "",
+    "kin_draft": "Fata ibinini rimwe kumunsi nyuma yo kurya iminsi irindwi."
+  },
+  {
+    "id": "health.patient_info.002",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Do not stop taking the antibiotics even if you start to feel better.",
+    "kin": "",
+    "kin_draft": "Ntukareke gufata antibiyotike nubwo watangira kumva umerewe neza."
+  },
+  {
+    "id": "health.patient_info.003",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "This medicine may make you feel sleepy, so do not drive after taking it.",
+    "kin": "",
+    "kin_draft": "Uyu muti urashobora gutuma usinzira, ntugatware nyuma yo kuyifata."
+  },
+  {
+    "id": "health.patient_info.004",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Keep all medicines out of the reach of children.",
+    "kin": "",
+    "kin_draft": "Komeza imiti yose itagera kubana."
+  },
+  {
+    "id": "health.patient_info.005",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your blood pressure is higher than normal, so we will check it again next week.",
+    "kin": "",
+    "kin_draft": "Umuvuduko wamaraso wawe urenze ibisanzwe, bityo tuzongera kubisuzuma mucyumweru gitaha."
+  },
+  {
+    "id": "health.patient_info.006",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Drink plenty of clean water and rest at home for three days.",
+    "kin": "",
+    "kin_draft": "Kunywa amazi menshi hanyuma uruhuke murugo iminsi itatu."
+  },
+  {
+    "id": "health.patient_info.007",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "If the fever lasts more than two days, come back to the health centre.",
+    "kin": "",
+    "kin_draft": "Niba umuriro umaze iminsi irenga ibiri, garuka ku kigo nderabuzima."
+  },
+  {
+    "id": "health.patient_info.008",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "You have malaria, and the treatment will take three days.",
+    "kin": "",
+    "kin_draft": "Ufite malariya, kandi kuvura bizatwara iminsi itatu."
+  },
+  {
+    "id": "health.patient_info.009",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Diabetes is a long-term condition, but it can be controlled with medicine, diet and exercise.",
+    "kin": "",
+    "kin_draft": "Diyabete ni indwara ndende, ariko irashobora kugenzurwa nubuvuzi, indyo na siporo."
+  },
+  {
+    "id": "health.patient_info.010",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Avoid sugary drinks and eat more vegetables, beans and whole grains.",
+    "kin": "",
+    "kin_draft": "Irinde ibinyobwa birimo isukari kandi urye imboga nyinshi, ibishyimbo nintete zose."
+  },
+  {
+    "id": "health.patient_info.011",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your test results are normal.",
+    "kin": "",
+    "kin_draft": "Ibisubizo byikizamini byawe nibisanzwe."
+  },
+  {
+    "id": "health.patient_info.012",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The doctor will explain the results of your blood test at your next visit.",
+    "kin": "",
+    "kin_draft": "Muganga azagusobanurira ibyavuye mu gupima amaraso mu ruzinduko ruzakurikiraho."
+  },
+  {
+    "id": "health.patient_info.013",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Pregnant women should attend at least four antenatal care visits.",
+    "kin": "",
+    "kin_draft": "Abagore batwite bagomba kwitabira byibuze gusurwa mbere yo kubyara."
+  },
+  {
+    "id": "health.patient_info.014",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Breastfeed your baby only, with no other food or water, for the first six months.",
+    "kin": "",
+    "kin_draft": "Konsa umwana wawe gusa, nta bindi biryo cyangwa amazi, mumezi atandatu yambere."
+  },
+  {
+    "id": "health.patient_info.015",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Wash your hands with soap before feeding your baby.",
+    "kin": "",
+    "kin_draft": "Karaba intoki ukoresheje isabune mbere yo kugaburira umwana wawe."
+  },
+  {
+    "id": "health.patient_info.016",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Signs of dehydration include a dry mouth, passing little urine and feeling dizzy.",
+    "kin": "",
+    "kin_draft": "Ibimenyetso byo kubura umwuma harimo umunwa wumye, kunyura inkari nke no kumva uzunguye."
+  },
+  {
+    "id": "health.patient_info.017",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Mix one packet of ORS in one litre of clean water and give it in small sips.",
+    "kin": "",
+    "kin_draft": "Kuvanga agapaki kamwe ka ORS muri litiro imwe y'amazi meza hanyuma ukayatanga mukanya gato."
+  },
+  {
+    "id": "health.patient_info.018",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Use a condom every time to protect yourself from HIV and other sexually transmitted infections.",
+    "kin": "",
+    "kin_draft": "Koresha agakingirizo igihe cyose kugirango wirinde virusi itera sida nizindi ndwara zandurira mu mibonano mpuzabitsina."
+  },
+  {
+    "id": "health.patient_info.019",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Taking your ARVs every day at the same time keeps the virus under control.",
+    "kin": "",
+    "kin_draft": "Gufata ARV zawe buri munsi icyarimwe bituma virusi igenzura."
+  },
+  {
+    "id": "health.patient_info.020",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Tell the nurse if you are allergic to any medicine.",
+    "kin": "",
+    "kin_draft": "Bwira umuforomo niba ufite allergic kumiti iyo ari yo yose."
+  },
+  {
+    "id": "health.patient_info.021",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "You may feel some pain where the injection was given for one or two days.",
+    "kin": "",
+    "kin_draft": "Urashobora kumva ububabare aho inshinge zatanzwe kumunsi umwe cyangwa ibiri."
+  },
+  {
+    "id": "health.patient_info.022",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Tuberculosis can be cured if you complete the full six months of treatment.",
+    "kin": "",
+    "kin_draft": "Igituntu kirashobora gukira mugihe urangije amezi atandatu yuzuye yo kwivuza."
+  },
+  {
+    "id": "health.patient_info.023",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "A cough that lasts more than two weeks should be checked at a health facility.",
+    "kin": "",
+    "kin_draft": "Inkorora imara ibyumweru birenga ibiri igomba kugenzurwa ku kigo nderabuzima."
+  },
+  {
+    "id": "health.patient_info.024",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your child's weight is below the normal range for her age.",
+    "kin": "",
+    "kin_draft": "Ibiro byumwana wawe biri munsi yurwego rusanzwe kumyaka ye."
+  },
+  {
+    "id": "health.patient_info.025",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Give your child a balanced diet that includes eggs, milk, fruit and vegetables.",
+    "kin": "",
+    "kin_draft": "Uhe umwana wawe indyo yuzuye irimo amagi, amata, imbuto n'imboga."
+  },
+  {
+    "id": "health.patient_info.026",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Do not give aspirin to children under sixteen years old.",
+    "kin": "",
+    "kin_draft": "Ntugatange aspirine kubana bari munsi yimyaka cumi n'itandatu."
+  },
+  {
+    "id": "health.patient_info.027",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "After the operation, keep the wound clean and dry.",
+    "kin": "",
+    "kin_draft": "Nyuma yo kubagwa, komeza igikomere kandi cyumye."
+  },
+  {
+    "id": "health.patient_info.028",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Change the bandage every two days, or sooner if it becomes wet.",
+    "kin": "",
+    "kin_draft": "Hindura bande buri minsi ibiri, cyangwa vuba niba ihindutse."
+  },
+  {
+    "id": "health.patient_info.029",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Come back immediately if you notice heavy bleeding, severe pain or a high fever.",
+    "kin": "",
+    "kin_draft": "Garuka ako kanya niba ubonye amaraso menshi, ububabare bukabije cyangwa umuriro mwinshi."
+  },
+  {
+    "id": "health.patient_info.030",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "High blood pressure often has no symptoms, so have it checked regularly.",
+    "kin": "",
+    "kin_draft": "Umuvuduko ukabije wamaraso akenshi nta bimenyetso ugira, wagenzuye buri gihe."
+  },
+  {
+    "id": "health.patient_info.031",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Mental health problems are common and can be treated.",
+    "kin": "",
+    "kin_draft": "Ibibazo by'ubuzima bwo mu mutwe birasanzwe kandi birashobora kuvurwa."
+  },
+  {
+    "id": "health.patient_info.032",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "If you feel sad or hopeless for more than two weeks, talk to a health worker.",
+    "kin": "",
+    "kin_draft": "Niba wumva ubabaye cyangwa udafite ibyumweru birenga bibiri, vugana numukozi wubuzima."
+  },
+  {
+    "id": "health.patient_info.033",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Family planning methods are available free of charge at your health centre.",
+    "kin": "",
+    "kin_draft": "Uburyo bwo kuboneza urubyaro buraboneka kubuntu kubigo nderabuzima."
+  },
+  {
+    "id": "health.patient_info.034",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The implant protects against pregnancy for up to three years.",
+    "kin": "",
+    "kin_draft": "Guterwa birinda gutwita kugeza kumyaka itatu."
+  },
+  {
+    "id": "health.patient_info.035",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Smoking increases the risk of lung disease and heart attacks.",
+    "kin": "",
+    "kin_draft": "Kunywa itabi byongera ibyago byo kurwara ibihaha no gutera umutima."
+  },
+  {
+    "id": "health.patient_info.036",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The nurse will show you how to use the inhaler before you leave the consultation room.",
+    "kin": "",
+    "kin_draft": "Umuforomokazi azakwereka uburyo wakoresha impemu mbere yuko uva mucyumba cyo kugisha inama."
+  },
+  {
+    "id": "health.patient_info.037",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Take the iron tablets once a day with food, and continue them until the bottle is finished.",
+    "kin": "",
+    "kin_draft": "Fata ibinini byicyuma rimwe kumunsi hamwe nibiryo, hanyuma ubikomeze kugeza icupa rirangiye."
+  },
+  {
+    "id": "health.patient_info.038",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "This cough syrup is for your child, and the dose depends on the weight written on the packet.",
+    "kin": "",
+    "kin_draft": "Iyi suporo ya inkorora ni iy'umwana wawe, kandi igipimo giterwa n'uburemere bwanditse kuri paki."
+  },
+  {
+    "id": "health.patient_info.039",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "If the rash spreads or your face swells, stop the medicine and return to the health centre today.",
+    "kin": "",
+    "kin_draft": "Niba igisebe gikwirakwiriye cyangwa mu maso hawe habyimbye, hagarika imiti hanyuma usubire ku kigo nderabuzima uyu munsi."
+  },
+  {
+    "id": "health.patient_info.040",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your wound was cleaned and dressed, and you should come back in two days to have it checked.",
+    "kin": "",
+    "kin_draft": "Igikomere cyawe cyarasukuwe kandi cyambaye, kandi ugomba kugaruka muminsi ibiri kugirango kigenzurwe."
+  },
+  {
+    "id": "health.patient_info.041",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The malaria test was positive, so start the tablets this evening and finish every dose.",
+    "kin": "",
+    "kin_draft": "Ikizamini cya malariya cyari cyiza, tangira rero ibinini uyu mugoroba urangize igipimo cyose."
+  },
+  {
+    "id": "health.patient_info.042",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "A negative malaria test means we will look for another cause of the fever.",
+    "kin": "",
+    "kin_draft": "Kwipimisha nabi malariya bivuze ko tuzashakisha indi mpamvu itera umuriro."
+  },
+  {
+    "id": "health.patient_info.043",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Keep the arm that received the injection still for a few minutes, and press the cotton in place.",
+    "kin": "",
+    "kin_draft": "Komeza ukuboko kwakiriye inshinge muminota mike, hanyuma ukande ipamba."
+  },
+  {
+    "id": "health.patient_info.044",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "You are dehydrated, so drink oral rehydration solution after every loose stool until the diarrhoea stops.",
+    "kin": "",
+    "kin_draft": "Ufite umwuma, bityo unywe igisubizo cyo mu kanwa nyuma yumwanya wose kugeza igihe impiswi ihagaze."
+  },
+  {
+    "id": "health.patient_info.045",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Breast milk is enough for your baby, and you do not need to add water or porridge yet.",
+    "kin": "",
+    "kin_draft": "Amata yonsa arahagije kumwana wawe, kandi ntukeneye kongeramo amazi cyangwa igikoma."
+  },
+  {
+    "id": "health.patient_info.046",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Come for the next antenatal visit in four weeks, and bring your antenatal card with you.",
+    "kin": "",
+    "kin_draft": "Uzaze gusura ubutaha mbere y'ibyumweru bine, hanyuma uzane ikarita yawe yo kubyara."
+  },
+  {
+    "id": "health.patient_info.047",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The ultrasound shows that the pregnancy is progressing, and the midwife will explain the next steps.",
+    "kin": "",
+    "kin_draft": "Ultrasound yerekana ko gutwita bigenda bitera imbere, kandi umubyaza azasobanura intambwe ikurikira."
+  },
+  {
+    "id": "health.patient_info.048",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "If you have a severe headache, blurred vision, or swelling of the feet, come back the same day.",
+    "kin": "",
+    "kin_draft": "Niba ufite umutwe ukabije, kutabona neza, cyangwa kubyimba ibirenge, garuka umunsi umwe."
+  },
+  {
+    "id": "health.patient_info.049",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your blood sugar is high this morning, so we will adjust the dose and check it again tomorrow.",
+    "kin": "",
+    "kin_draft": "Isukari yo mu maraso yawe ni myinshi muri iki gitondo, bityo tuzahindura igipimo hanyuma tuyigenzure ejo."
+  },
+  {
+    "id": "health.patient_info.050",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Inject the insulin at the same time each day, and rotate the place where you inject.",
+    "kin": "",
+    "kin_draft": "Injira insuline icyarimwe buri munsi, hanyuma uzenguruke aho utera."
+  },
+  {
+    "id": "health.patient_info.051",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Weigh yourself once a week and write the number in the booklet the nurse gave you.",
+    "kin": "",
+    "kin_draft": "Gupima rimwe mu cyumweru wandike umubare mu gatabo umuforomo yaguhaye."
+  },
+  {
+    "id": "health.patient_info.052",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The blood pressure tablets are taken every morning, even on days when you feel well.",
+    "kin": "",
+    "kin_draft": "Ibinini byumuvuduko wamaraso bifatwa buri gitondo, ndetse no muminsi wumva umerewe neza."
+  },
+  {
+    "id": "health.patient_info.053",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Reduce the salt in your food, and use herbs or lemon instead of adding a stock cube to every meal.",
+    "kin": "",
+    "kin_draft": "Mugabanye umunyu mubiryo byawe, kandi ukoreshe ibyatsi cyangwa indimu aho kongeramo cube yibigega kuri buri funguro."
+  },
+  {
+    "id": "health.patient_info.054",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your child has an ear infection, and the drops go into the painful ear twice a day for five days.",
+    "kin": "",
+    "kin_draft": "Umwana wawe arwaye ugutwi, kandi ibitonyanga bijya mumatwi ababara kabiri kumunsi iminsi itanu."
+  },
+  {
+    "id": "health.patient_info.055",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Do not put anything in the ear except the drops the clinician prescribed.",
+    "kin": "",
+    "kin_draft": "Ntugashyire ikintu mumatwi usibye ibitonyanga umuganga yabigenewe."
+  },
+  {
+    "id": "health.patient_info.056",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The eye ointment is applied inside the lower eyelid at night for seven days.",
+    "kin": "",
+    "kin_draft": "Amavuta yijisho ashyirwa imbere yijisho ryo hepfo nijoro muminsi irindwi."
+  },
+  {
+    "id": "health.patient_info.057",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Wash your hands before you touch the eye, and do not share the ointment with anyone else.",
+    "kin": "",
+    "kin_draft": "Karaba intoki mbere yuko ukora ku jisho, kandi ntugasangire amavuta undi muntu."
+  },
+  {
+    "id": "health.patient_info.058",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your tooth needs to be removed, and you should not eat until the numbness has worn off.",
+    "kin": "",
+    "kin_draft": "Amenyo yawe agomba gukurwaho, kandi ntugomba kurya kugeza igihe ubunebwe bumaze gushira."
+  },
+  {
+    "id": "health.patient_info.059",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Rinse your mouth with clean water after meals, and avoid very hot drinks today.",
+    "kin": "",
+    "kin_draft": "Koza umunwa n'amazi meza nyuma yo kurya, kandi wirinde ibinyobwa bishyushye cyane uyumunsi."
+  },
+  {
+    "id": "health.patient_info.060",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The cast on your arm must stay dry, and come back immediately if your fingers become cold or blue.",
+    "kin": "",
+    "kin_draft": "Abakinnyi ku kuboko kwawe bagomba kuguma bakamye, hanyuma bakagaruka ako kanya niba intoki zawe zabaye ubukonje cyangwa ubururu."
+  },
+  {
+    "id": "health.patient_info.061",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Walk with the crutches as the physiotherapist showed you, and put weight on the injured leg only when you are told to.",
+    "kin": "",
+    "kin_draft": "Genda ufite inkoni nkuko physiotherapiste yabikweretse, hanyuma ushyire uburemere kumaguru yakomeretse mugihe ubibwiwe."
+  },
+  {
+    "id": "health.patient_info.062",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The stitches will be removed at the health centre in ten days.",
+    "kin": "",
+    "kin_draft": "Ubudozi buzakurwa ku kigo nderabuzima mu minsi icumi."
+  },
+  {
+    "id": "health.patient_info.063",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "A mild fever after this vaccine is common, and you can give paracetamol if the child is uncomfortable.",
+    "kin": "",
+    "kin_draft": "Umuriro woroheje nyuma yuru rukingo urasanzwe, kandi urashobora gutanga parasetamol mugihe umwana atamerewe neza."
+  },
+  {
+    "id": "health.patient_info.064",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Return at once if the child has a fit, is difficult to wake, or refuses to drink.",
+    "kin": "",
+    "kin_draft": "Garuka icyarimwe niba umwana afite ibikwiye, biragoye kubyuka, cyangwa yanze kunywa."
+  },
+  {
+    "id": "health.patient_info.065",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The growth chart shows that your child is gaining weight, so continue the same feeding pattern.",
+    "kin": "",
+    "kin_draft": "Imbonerahamwe yo gukura yerekana ko umwana wawe arimo kwiyongera, komeza rero uburyo bumwe bwo kugaburira."
+  },
+  {
+    "id": "health.patient_info.066",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Give the child an extra meal each day during recovery, in addition to breast milk.",
+    "kin": "",
+    "kin_draft": "Uhe umwana ifunguro ryinyongera buri munsi mugihe cyo gukira, usibye amata yonsa."
+  },
+  {
+    "id": "health.patient_info.067",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The sputum test will show whether the cough is tuberculosis, and the result takes two days.",
+    "kin": "",
+    "kin_draft": "Ikizamini cya spumum kizerekana niba inkorora ari igituntu, kandi ibisubizo bifata iminsi ibiri."
+  },
+  {
+    "id": "health.patient_info.068",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "While you wait for the tuberculosis result, cover your mouth when you cough and sleep in a room with fresh air.",
+    "kin": "",
+    "kin_draft": "Mugihe utegereje ibisubizo byigituntu, funga umunwa mugihe ukorora ukaryama mucyumba gifite umwuka mwiza."
+  },
+  {
+    "id": "health.patient_info.069",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The HIV test today is a screening test, and a positive result is confirmed with a second test.",
+    "kin": "",
+    "kin_draft": "Ikizamini cya virusi itera sida uyu munsi ni ikizamini cyo gusuzuma, kandi igisubizo cyiza cyemezwa hamwe n'ikizamini cya kabiri."
+  },
+  {
+    "id": "health.patient_info.070",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "You can collect condoms from the pharmacy without an appointment.",
+    "kin": "",
+    "kin_draft": "Urashobora gukusanya agakingirizo muri farumasi utabisabye."
+  },
+  {
+    "id": "health.patient_info.071",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The family-planning injection lasts three months, and the date of the next dose is written on your card.",
+    "kin": "",
+    "kin_draft": "Urushinge rwo kuboneza urubyaro rumara amezi atatu, kandi itariki yo gukurikiraho yanditswe ku ikarita yawe."
+  },
+  {
+    "id": "health.patient_info.072",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "If your period is late after starting this method, come for a pregnancy test before the next dose.",
+    "kin": "",
+    "kin_draft": "Niba imihango yawe yatinze nyuma yo gutangira ubu buryo, uze kwipimisha inda mbere yumuti ukurikira."
+  },
+  {
+    "id": "health.patient_info.073",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The counsellor will talk with you in private about the treatment options for depression.",
+    "kin": "",
+    "kin_draft": "Umujyanama azavugana nawe wenyine wenyine uburyo bwo kuvura depression."
+  },
+  {
+    "id": "health.patient_info.074",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Take the mental-health medicine every day, and do not stop it suddenly even if you feel better.",
+    "kin": "",
+    "kin_draft": "Fata imiti yubuzima bwo mumutwe burimunsi, kandi ntuyihagarike gitunguranye nubwo wumva umerewe neza."
+  },
+  {
+    "id": "health.patient_info.075",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Sleep, regular meals, and avoiding alcohol will help the medicine work.",
+    "kin": "",
+    "kin_draft": "Gusinzira, kurya bisanzwe, no kwirinda inzoga bizafasha imiti gukora."
+  },
+  {
+    "id": "health.patient_info.076",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your child needs a dose of vitamin A today, and the next dose is in six months.",
+    "kin": "",
+    "kin_draft": "Umwana wawe akeneye urugero rwa vitamine A uyumunsi, kandi igipimo gikurikira kiri mumezi atandatu."
+  },
+  {
+    "id": "health.patient_info.077",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The deworming tablet is chewed or swallowed with water, and one dose is enough today.",
+    "kin": "",
+    "kin_draft": "Ibinini byangiza byononekaye cyangwa bimirwa n'amazi, kandi ikinini kimwe kirahagije uyumunsi."
+  },
+  {
+    "id": "health.patient_info.078",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "We will refer you to the district hospital because this condition cannot be managed fully at the health centre.",
+    "kin": "",
+    "kin_draft": "Tuzaguhereza ku bitaro by'akarere kuko iyi ndwara ntishobora gucungwa neza ku kigo nderabuzima."
+  },
+  {
+    "id": "health.patient_info.079",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Take this referral form with you, and go to the outpatient department before noon if you can.",
+    "kin": "",
+    "kin_draft": "Fata iyi fomu yoherejwe, hanyuma ujye mu ishami ry’ubuvuzi mbere ya saa sita niba ubishoboye."
+  },
+  {
+    "id": "health.patient_info.080",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The laboratory needs a stool sample in this pot, and the lid must be closed tightly.",
+    "kin": "",
+    "kin_draft": "Laboratoire ikenera icyitegererezo muri iyi nkono, kandi umupfundikizo ugomba gufungwa cyane."
+  },
+  {
+    "id": "health.patient_info.081",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Do not start the antibiotic until the clinician has seen the result of the test.",
+    "kin": "",
+    "kin_draft": "Ntutangire antibiyotike kugeza igihe umuganga abonye ibisubizo byikizamini."
+  },
+  {
+    "id": "health.patient_info.082",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Finish the zinc tablets for ten days even after the diarrhoea has stopped.",
+    "kin": "",
+    "kin_draft": "Kurangiza ibinini bya zinc muminsi icumi na nyuma yo gucibwamo."
+  },
+  {
+    "id": "health.patient_info.083",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Keep the baby warm and feed more often while the child has a cold.",
+    "kin": "",
+    "kin_draft": "Komeza umwana ushyushye kandi ugaburire kenshi mugihe umwana afite ibicurane."
+  },
+  {
+    "id": "health.patient_info.084",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "A breathing rate that is faster than normal in a young child should be assessed today.",
+    "kin": "",
+    "kin_draft": "Uyu munsi, igipimo cyo guhumeka cyihuta kuruta ibisanzwe ku mwana muto."
+  },
+  {
+    "id": "health.patient_info.085",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The clinician has written the danger signs on your card, and any one of them means you should return immediately.",
+    "kin": "",
+    "kin_draft": "Umuganga yanditse ibimenyetso byago ku ikarita yawe, kandi kimwe muri byo bivuze ko ugomba guhita ugaruka."
+  },
+  {
+    "id": "health.patient_info.086",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your partner should also be treated, or the infection is likely to come back.",
+    "kin": "",
+    "kin_draft": "Mugenzi wawe nawe agomba kuvurwa, cyangwa infection irashobora kugaruka."
+  },
+  {
+    "id": "health.patient_info.087",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Abstain from sex or use a condom until both of you have finished the treatment.",
+    "kin": "",
+    "kin_draft": "Irinde gukora imibonano mpuzabitsina cyangwa ukoreshe agakingirizo kugeza igihe mwembi mwarangije kwivuza."
+  },
+  {
+    "id": "health.patient_info.088",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The painkiller is taken after food, and you should not take more than the number of tablets written here.",
+    "kin": "",
+    "kin_draft": "Imiti igabanya ububabare ifatwa nyuma yibyo kurya, kandi ntugomba gufata ibirenze umubare wibinini byanditse hano."
+  },
+  {
+    "id": "health.patient_info.089",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Do not combine this painkiller with another product that also contains paracetamol.",
+    "kin": "",
+    "kin_draft": "Ntugahuze imiti igabanya ububabare nibindi bicuruzwa birimo parasetamol."
+  },
+  {
+    "id": "health.patient_info.090",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Store the syrup in a cool place, shake the bottle before each dose, and throw away what remains after the course.",
+    "kin": "",
+    "kin_draft": "Bika sirupe ahantu hakonje, uzunguze icupa mbere ya buri gipimo, hanyuma ujugunye ibisigaye nyuma yamasomo."
+  },
+  {
+    "id": "health.patient_info.091",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The nurse measured your temperature at 38.6 degrees, so we will check it again after the first dose.",
+    "kin": "",
+    "kin_draft": "Umuforomokazi yapimye ubushyuhe bwawe kuri dogere 38,6, bityo tuzongera kubigenzura nyuma yumuti wambere."
+  },
+  {
+    "id": "health.patient_info.092",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Drink water with each meal, and add a piece of fruit if you can afford it this week.",
+    "kin": "",
+    "kin_draft": "Kunywa amazi na buri funguro, hanyuma ongeramo igice cyimbuto niba ubishoboye muri iki cyumweru."
+  },
+  {
+    "id": "health.patient_info.093",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Your child is due for the measles vaccine at this visit, and we can give it before you leave.",
+    "kin": "",
+    "kin_draft": "Umwana wawe agomba kubera urukingo rw'iseru muri uru ruzinduko, kandi dushobora kuguha mbere yuko ugenda."
+  },
+  {
+    "id": "health.patient_info.094",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The nutrition programme will give you flour and oil this month because the child's arm measurement is in the yellow zone.",
+    "kin": "",
+    "kin_draft": "Gahunda yimirire izaguha ifu namavuta muri uku kwezi kuko gupima amaboko yumwana biri muri zone yumuhondo."
+  },
+  {
+    "id": "health.patient_info.095",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Come back to the nutrition service every two weeks until the measurement is in the green zone.",
+    "kin": "",
+    "kin_draft": "Garuka kuri serivisi yimirire buri byumweru bibiri kugeza igihe igipimo kiri muri green zone."
+  },
+  {
+    "id": "health.patient_info.096",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The midwife recommends a facility delivery, and you should go to the health centre when the contractions become regular.",
+    "kin": "",
+    "kin_draft": "Umubyaza arasaba ko hajyaho ikigo, kandi ugomba kujya ku kigo nderabuzima mugihe ububabare busanzwe."
+  },
+  {
+    "id": "health.patient_info.097",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "Prepare a bag with the antenatal card, clean cloths, and the items listed on the maternity leaflet.",
+    "kin": "",
+    "kin_draft": "Tegura igikapu kirimo ikarita yo kubyara, imyenda isukuye, hamwe nibintu biri ku rupapuro rwababyeyi."
+  },
+  {
+    "id": "health.patient_info.098",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "After delivery, the baby should be placed on your chest and breastfed within the first hour.",
+    "kin": "",
+    "kin_draft": "Nyuma yo kubyara, umwana agomba gushyirwa mu gituza kandi akonsa mu isaha ya mbere."
+  },
+  {
+    "id": "health.patient_info.099",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "The cord should be kept clean and dry, and you should not apply ash, cow dung, or other substances to it.",
+    "kin": "",
+    "kin_draft": "Umugozi ugomba guhorana isuku kandi wumye, kandi ntugomba gushyiramo ivu, amase yinka, cyangwa ibindi bintu."
+  },
+  {
+    "id": "health.patient_info.100",
+    "domain": "health",
+    "topic": "patient_info",
+    "en": "If the baby feels hot, stops feeding, or has a convulsion, go to the health centre the same day.",
+    "kin": "",
+    "kin_draft": "Niba umwana yumva ashyushye, ahagaritse kugaburira, cyangwa afite ihungabana, jya ku kigo nderabuzima umunsi umwe."
+  },
+  {
+    "id": "health.clinic_instructions.001",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please bring your Mutuelle de Santé card to every visit.",
+    "kin": "",
+    "kin_draft": "Nyamuneka uzane ikarita yawe ya Mutuelle de Santé kuri buri gusura."
+  },
+  {
+    "id": "health.clinic_instructions.002",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Do not eat or drink anything after midnight before your surgery.",
+    "kin": "",
+    "kin_draft": "Ntukarye cyangwa ngo unywe ikintu nyuma ya saa sita z'ijoro mbere yo kubagwa."
+  },
+  {
+    "id": "health.clinic_instructions.003",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The pharmacy is open from 7:00 a.m. to 5:00 p.m., Monday to Saturday.",
+    "kin": "",
+    "kin_draft": "Farumasi irakinguye guhera saa moya za mugitondo kugeza saa kumi nimwe zumugoroba, kuwa mbere kugeza kuwa gatandatu."
+  },
+  {
+    "id": "health.clinic_instructions.004",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please wait in the queue until your number is called.",
+    "kin": "",
+    "kin_draft": "Nyamuneka tegereza umurongo kugeza nimero yawe ihamagarwa."
+  },
+  {
+    "id": "health.clinic_instructions.005",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Present your referral letter at the reception desk.",
+    "kin": "",
+    "kin_draft": "Tanga ibaruwa yawe yoherejwe kumeza yakirwa."
+  },
+  {
+    "id": "health.clinic_instructions.006",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Your next appointment is on 14 March at 9:30 a.m.",
+    "kin": "",
+    "kin_draft": "Gahunda yawe itaha ni ku ya 14 Werurwe saa cyenda nigice."
+  },
+  {
+    "id": "health.clinic_instructions.007",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Children under five must be accompanied by a parent or guardian.",
+    "kin": "",
+    "kin_draft": "Abana bari munsi yimyaka itanu bagomba guherekezwa nababyeyi cyangwa umurera."
+  },
+  {
+    "id": "health.clinic_instructions.008",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Visiting hours are from 12:00 to 2:00 p.m. and from 5:00 to 7:00 p.m.",
+    "kin": "",
+    "kin_draft": "Amasaha yo gusura ni kuva 12h00 kugeza 2h00. no kuva 5h00 kugeza 7h00 z'umugoroba."
+  },
+  {
+    "id": "health.clinic_instructions.009",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Only one visitor is allowed per patient at a time.",
+    "kin": "",
+    "kin_draft": "Umushyitsi umwe gusa yemerewe umurwayi icyarimwe."
+  },
+  {
+    "id": "health.clinic_instructions.010",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please switch off your mobile phone in the consultation room.",
+    "kin": "",
+    "kin_draft": "Nyamuneka uzimye terefone yawe igendanwa mucyumba cy'inama."
+  },
+  {
+    "id": "health.clinic_instructions.011",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Collect a urine sample in this container and return it to the laboratory.",
+    "kin": "",
+    "kin_draft": "Kusanya icyitegererezo cy'inkari muri iki gikoresho hanyuma usubize muri laboratoire."
+  },
+  {
+    "id": "health.clinic_instructions.012",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "You must not eat for eight hours before the blood sugar test.",
+    "kin": "",
+    "kin_draft": "Ntugomba kurya amasaha umunani mbere yo gupima isukari mu maraso."
+  },
+  {
+    "id": "health.clinic_instructions.013",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Patients with a fever or cough should go directly to the triage area.",
+    "kin": "",
+    "kin_draft": "Abarwayi bafite umuriro cyangwa inkorora bagomba kujya mu gace ka triage."
+  },
+  {
+    "id": "health.clinic_instructions.014",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Services not covered by insurance must be paid for at the cashier.",
+    "kin": "",
+    "kin_draft": "Serivisi zitarebwa nubwishingizi zigomba kwishyurwa kuri kashi."
+  },
+  {
+    "id": "health.clinic_instructions.015",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Keep your medical booklet safe and bring it with you every time.",
+    "kin": "",
+    "kin_draft": "Komeza agatabo kawe k'ubuvuzi kandi kazane buri gihe."
+  },
+  {
+    "id": "health.clinic_instructions.016",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Children's vaccinations are given every Tuesday and Thursday.",
+    "kin": "",
+    "kin_draft": "Inkingo z'abana zitangwa buri wa kabiri no kuwa kane."
+  },
+  {
+    "id": "health.clinic_instructions.017",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If you cannot come to your appointment, call us at least one day in advance.",
+    "kin": "",
+    "kin_draft": "Niba udashobora kuza kuri gahunda yawe, hamagara byibuze umunsi umwe mbere."
+  },
+  {
+    "id": "health.clinic_instructions.018",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Emergency cases will be attended to first.",
+    "kin": "",
+    "kin_draft": "Imanza zihutirwa zizitabirwa mbere."
+  },
+  {
+    "id": "health.clinic_instructions.019",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Wear a mask while you are inside the hospital.",
+    "kin": "",
+    "kin_draft": "Wambare mask mugihe uri mubitaro."
+  },
+  {
+    "id": "health.clinic_instructions.020",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please sign this consent form before the procedure.",
+    "kin": "",
+    "kin_draft": "Nyamuneka sinyira iyi fomu yemewe mbere yuburyo bukurikizwa."
+  },
+  {
+    "id": "health.clinic_instructions.021",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The X-ray results will be ready tomorrow afternoon.",
+    "kin": "",
+    "kin_draft": "Ibisubizo bya X-ray bizaba byiteguye ejo nyuma ya saa sita."
+  },
+  {
+    "id": "health.clinic_instructions.022",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Your prescription can be refilled at any pharmacy that accepts RSSB insurance.",
+    "kin": "",
+    "kin_draft": "Ibyo wanditse birashobora kuzuzwa muri farumasi iyo ari yo yose yemera ubwishingizi bwa RSSB."
+  },
+  {
+    "id": "health.clinic_instructions.023",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Do not take any other medicine without first asking the pharmacist.",
+    "kin": "",
+    "kin_draft": "Ntugafate undi muti utabanje kubaza farumasi."
+  },
+  {
+    "id": "health.clinic_instructions.024",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Lie on the bed and remove any metal objects such as jewellery or belts.",
+    "kin": "",
+    "kin_draft": "Kuryama ku buriri ukureho ikintu cyose cyicyuma nka imitako cyangwa umukandara."
+  },
+  {
+    "id": "health.clinic_instructions.025",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The dentist is available only on Wednesdays.",
+    "kin": "",
+    "kin_draft": "Muganga w amenyo araboneka gusa kuwa gatatu."
+  },
+  {
+    "id": "health.clinic_instructions.026",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Mothers should come back with their babies six weeks after delivery.",
+    "kin": "",
+    "kin_draft": "Ababyeyi bagomba kugaruka hamwe nabana babo nyuma yibyumweru bitandatu babyaye."
+  },
+  {
+    "id": "health.clinic_instructions.027",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please show your national ID when collecting your test results.",
+    "kin": "",
+    "kin_draft": "Nyamuneka werekane indangamuntu yawe mugihe ukusanya ibisubizo byawe."
+  },
+  {
+    "id": "health.clinic_instructions.028",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "For an ambulance, dial 912.",
+    "kin": "",
+    "kin_draft": "Kuri ambulance, hamagara 912."
+  },
+  {
+    "id": "health.clinic_instructions.029",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Patients transferred to the district hospital must bring their transfer form.",
+    "kin": "",
+    "kin_draft": "Abarwayi bimuriwe mu bitaro by'akarere bagomba kuzana impapuro zaboherejwe."
+  },
+  {
+    "id": "health.clinic_instructions.030",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Store this vaccine in the refrigerator between 2 and 8 degrees Celsius.",
+    "kin": "",
+    "kin_draft": "Bika uru rukingo muri firigo hagati ya dogere selisiyusi 2 na 8."
+  },
+  {
+    "id": "health.clinic_instructions.031",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Come to the maternity ward when contractions are five minutes apart.",
+    "kin": "",
+    "kin_draft": "Uzaze mubyaro igihe kubyara bitandukanijwe niminota itanu."
+  },
+  {
+    "id": "health.clinic_instructions.032",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Community health workers will visit your home to follow up on your treatment.",
+    "kin": "",
+    "kin_draft": "Abakozi bashinzwe ubuzima bwabaturage bazasura urugo rwawe kugirango bakurikirane ubuvuzi bwawe."
+  },
+  {
+    "id": "health.clinic_instructions.033",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The health centre will be closed on 4 July for Liberation Day.",
+    "kin": "",
+    "kin_draft": "Ikigo nderabuzima kizafungwa ku ya 4 Nyakanga ku munsi wo kwibohora."
+  },
+  {
+    "id": "health.clinic_instructions.034",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please wash your hands at the entrance before entering the ward.",
+    "kin": "",
+    "kin_draft": "Nyamuneka oza intoki ku bwinjiriro mbere yo kwinjira muri salle."
+  },
+  {
+    "id": "health.clinic_instructions.035",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Ask the nurse if you do not understand how to take your medicine.",
+    "kin": "",
+    "kin_draft": "Baza umuforomo niba udasobanukiwe no gufata imiti yawe."
+  },
+  {
+    "id": "health.clinic_instructions.036",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please take a seat in the waiting area, and listen for your name.",
+    "kin": "",
+    "kin_draft": "Nyamuneka fata icyicaro aho utegereje, hanyuma wumve izina ryawe."
+  },
+  {
+    "id": "health.clinic_instructions.037",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The triage nurse will check your temperature, weight, and the reason for your visit before you see the clinician.",
+    "kin": "",
+    "kin_draft": "Umuforomokazi wa triage azagenzura ubushyuhe bwawe, uburemere, nimpamvu yo gusura mbere yuko ubona umuganga."
+  },
+  {
+    "id": "health.clinic_instructions.038",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If you are bleeding heavily, short of breath, or unconscious, tell the guard at the door so that you are seen first.",
+    "kin": "",
+    "kin_draft": "Niba urimo kuva amaraso menshi, kubura umwuka, cyangwa ubwenge, bwira umuzamu kumuryango kugirango ubanze uboneke."
+  },
+  {
+    "id": "health.clinic_instructions.039",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "New patients open a file at the records desk and receive a patient number.",
+    "kin": "",
+    "kin_draft": "Abarwayi bashya bafungura dosiye kumeza hanyuma bakakira nimero yabarwayi."
+  },
+  {
+    "id": "health.clinic_instructions.040",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Bring the patient card from your last visit so that the clinician can see your history.",
+    "kin": "",
+    "kin_draft": "Zana ikarita y'abarwayi kuva uheruka gusura kugirango umuganga abone amateka yawe."
+  },
+  {
+    "id": "health.clinic_instructions.041",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The consultation fee for patients without insurance is paid at the cashier before you enter the clinician's room.",
+    "kin": "",
+    "kin_draft": "Amafaranga yo kugisha inama abarwayi badafite ubwishingizi yishyurwa kuri kashi mbere yuko winjira mucyumba cy’ivuriro."
+  },
+  {
+    "id": "health.clinic_instructions.042",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Mutuelle de Santé covers the consultation when your household contribution for this year has been paid.",
+    "kin": "",
+    "kin_draft": "Mutuelle de Santé ikubiyemo inama mugihe umusanzu wawe murugo muri uyumwaka wishyuwe."
+  },
+  {
+    "id": "health.clinic_instructions.043",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If your Mutuelle card is at home, the receptionist can check your membership with your national ID.",
+    "kin": "",
+    "kin_draft": "Niba ikarita yawe ya Mutuelle iri murugo, uwakiriye ashobora kugenzura abanyamuryango bawe hamwe nindangamuntu yawe."
+  },
+  {
+    "id": "health.clinic_instructions.044",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Laboratory tests that are not on the essential list are paid for separately at the cashier.",
+    "kin": "",
+    "kin_draft": "Ibizamini bya laboratoire bitari kurutonde rwingenzi byishyuwe bitandukanye kuri kashi."
+  },
+  {
+    "id": "health.clinic_instructions.045",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Collect your receipt and show it at the laboratory window before you give a sample.",
+    "kin": "",
+    "kin_draft": "Kusanya inyemezabwishyu hanyuma uyereke kuri idirishya rya laboratoire mbere yo gutanga icyitegererezo."
+  },
+  {
+    "id": "health.clinic_instructions.046",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The laboratory is closed for cleaning between 12:30 and 1:00 p.m.",
+    "kin": "",
+    "kin_draft": "Laboratoire ifunze kugirango isukure hagati ya 12h30 na 1h00."
+  },
+  {
+    "id": "health.clinic_instructions.047",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Results that are marked urgent are sent to the clinician the same day.",
+    "kin": "",
+    "kin_draft": "Ibisubizo byagaragaye byihutirwa byoherezwa kwa muganga umunsi umwe."
+  },
+  {
+    "id": "health.clinic_instructions.048",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Ordinary blood-test results are ready after 3:00 p.m. on the day of the sample.",
+    "kin": "",
+    "kin_draft": "Ibisubizo bisanzwe byo gupima amaraso biriteguye nyuma ya saa tatu za mugitondo. ku munsi w'icyitegererezo."
+  },
+  {
+    "id": "health.clinic_instructions.049",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "To collect results for another person, bring their patient card and a signed note from them.",
+    "kin": "",
+    "kin_draft": "Gukusanya ibisubizo kubandi bantu, zana ikarita yabarwayi hamwe ninoti yasinywe muri bo."
+  },
+  {
+    "id": "health.clinic_instructions.050",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The pharmacy will substitute a medicine only when the prescribed product is out of stock and the clinician has agreed.",
+    "kin": "",
+    "kin_draft": "Farumasi izasimbuza imiti gusa mugihe ibicuruzwa byateganijwe bitabonetse kandi umuganga yarabyemeye."
+  },
+  {
+    "id": "health.clinic_instructions.051",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Ask the pharmacist to write the dose on the packet if you are not sure how to take it.",
+    "kin": "",
+    "kin_draft": "Saba umufarumasiye kwandika igipimo kuri paki niba utazi neza uko wabifata."
+  },
+  {
+    "id": "health.clinic_instructions.052",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Medicines that need to stay cold are handed to you with an ice pack, and you should go straight home.",
+    "kin": "",
+    "kin_draft": "Imiti ikeneye kuguma imbeho iraguhabwa ipaki, kandi ugomba guhita utaha."
+  },
+  {
+    "id": "health.clinic_instructions.053",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The antenatal clinic runs on Monday and Thursday mornings, and women are seen in the order of arrival.",
+    "kin": "",
+    "kin_draft": "Ivuriro ritwite ritangira ku wa mbere no ku wa kane mu gitondo, kandi abagore bagaragara uko bahageze."
+  },
+  {
+    "id": "health.clinic_instructions.054",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The vaccination room opens at 8:00 a.m., and cards are collected at the door.",
+    "kin": "",
+    "kin_draft": "Icyumba cyo gukingura gifungura saa munani za mugitondo, amakarita akusanyirizwa kumuryango."
+  },
+  {
+    "id": "health.clinic_instructions.055",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Children who are coughing are vaccinated in a separate area so that healthy infants are not crowded together.",
+    "kin": "",
+    "kin_draft": "Abana bakorora bakingiwe ahantu hatandukanye kugirango impinja nzima zidateranira hamwe."
+  },
+  {
+    "id": "health.clinic_instructions.056",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The chronic-care club for diabetes and high blood pressure meets on the first Wednesday of the month.",
+    "kin": "",
+    "kin_draft": "Club idakira-ya diyabete n'umuvuduko ukabije w'amaraso iterana kuwa gatatu wambere wukwezi."
+  },
+  {
+    "id": "health.clinic_instructions.057",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Bring your glucose booklet and your remaining tablets to the club so that the nurse can review them.",
+    "kin": "",
+    "kin_draft": "Zana agatabo ka glucose hamwe nibisate byawe bisigaye muri club kugirango umuforomo abisubiremo."
+  },
+  {
+    "id": "health.clinic_instructions.058",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The dental clinic sees emergencies in the morning and booked patients in the afternoon.",
+    "kin": "",
+    "kin_draft": "Ivuriro ry'amenyo ribona ibyihutirwa mugitondo kandi ryanditseho abarwayi nyuma ya saa sita."
+  },
+  {
+    "id": "health.clinic_instructions.059",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Eye examinations are held every second Friday, and you need a referral from the outpatient clinician.",
+    "kin": "",
+    "kin_draft": "Ibizamini by'amaso bikorwa buri wa gatanu wa kabiri, kandi ukeneye koherezwa kwa muganga wo hanze."
+  },
+  {
+    "id": "health.clinic_instructions.060",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The mental-health clinic is on Tuesday afternoon, and you may bring one relative into the consultation.",
+    "kin": "",
+    "kin_draft": "Ivuriro-ubuzima bwo mu mutwe ni ku wa kabiri nyuma ya saa sita, kandi ushobora kuzana umuvandimwe umwe mu nama."
+  },
+  {
+    "id": "health.clinic_instructions.061",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please do not discuss another patient's condition in the waiting area.",
+    "kin": "",
+    "kin_draft": "Nyamuneka ntuganire kumiterere yundi murwayi aho bategereje."
+  },
+  {
+    "id": "health.clinic_instructions.062",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Photographs of patients or of clinical records are not allowed inside the health centre.",
+    "kin": "",
+    "kin_draft": "Amafoto yabarwayi cyangwa inyandiko zamavuriro ntiyemewe imbere yikigo nderabuzima."
+  },
+  {
+    "id": "health.clinic_instructions.063",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If you need a medical certificate for work or for school, request it from the clinician during the consultation.",
+    "kin": "",
+    "kin_draft": "Niba ukeneye icyemezo cyubuvuzi kumurimo cyangwa kwishuri, saba kwa muganga mugihe cyo kugisha inama."
+  },
+  {
+    "id": "health.clinic_instructions.064",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Certificates are signed by the clinician on duty and stamped at the records office.",
+    "kin": "",
+    "kin_draft": "Impamyabumenyi zashyizweho umukono n’umuganga uri ku kazi kandi zashyizweho kashe ku biro byandika."
+  },
+  {
+    "id": "health.clinic_instructions.065",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "A referral to the district hospital is valid for this condition, and you should travel within the time written on the form.",
+    "kin": "",
+    "kin_draft": "Kohereza mu bitaro by'akarere bifite ishingiro kuri iki kibazo, kandi ugomba kugenda mugihe cyanditse kurupapuro."
+  },
+  {
+    "id": "health.clinic_instructions.066",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Ambulance requests from the community are made by calling 912, and the caller should describe the location clearly.",
+    "kin": "",
+    "kin_draft": "Ibyifuzo bya ambulance biva mubaturage bikorwa guhamagara 912, kandi umuhamagaye agomba gusobanura neza aho hantu."
+  },
+  {
+    "id": "health.clinic_instructions.067",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Visitors wash their hands at the station by the ward door and sign the visitor book.",
+    "kin": "",
+    "kin_draft": "Abashyitsi bakaraba intoki kuri sitasiyo yumuryango wa ward bagasinya igitabo cyabashyitsi."
+  },
+  {
+    "id": "health.clinic_instructions.068",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Flowers and food from outside are not brought into the maternity ward.",
+    "kin": "",
+    "kin_draft": "Indabyo n'ibiryo biva hanze ntabwo byinjizwa mubyaro."
+  },
+  {
+    "id": "health.clinic_instructions.069",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Mothers and newborns stay together, and the baby is not taken out of the ward without a nurse.",
+    "kin": "",
+    "kin_draft": "Ababyeyi n'abana bavutse bagumana, kandi umwana ntabwo akurwa mu cyumba adafite umuforomo."
+  },
+  {
+    "id": "health.clinic_instructions.070",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Discharge medicines are explained again at the pharmacy, and you leave with a written summary.",
+    "kin": "",
+    "kin_draft": "Gusohora imiti byongeye gusobanurwa muri farumasi, hanyuma ukagenda ufite incamake yanditse."
+  },
+  {
+    "id": "health.clinic_instructions.071",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If you were admitted, return the blankets and the patient gown before you collect your own clothes.",
+    "kin": "",
+    "kin_draft": "Niba wemerewe, subiza ibiringiti hamwe numwambaro wumurwayi mbere yo kwegeranya imyenda yawe."
+  },
+  {
+    "id": "health.clinic_instructions.072",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The health centre does not keep large sums of cash overnight, so pay the amount due when you are at the cashier.",
+    "kin": "",
+    "kin_draft": "Ikigo nderabuzima ntikibika amafaranga menshi ijoro ryose, bityo rero wishyure amafaranga agomba kwishyurwa mugihe uri kuri kashi."
+  },
+  {
+    "id": "health.clinic_instructions.073",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Complaints about a service are written in the book at reception or given to the head of the health centre.",
+    "kin": "",
+    "kin_draft": "Ibibazo byerekeranye na serivisi byanditswe mu gitabo igihe cyo kwakirwa cyangwa bigahabwa umuyobozi w'ikigo nderabuzima."
+  },
+  {
+    "id": "health.clinic_instructions.074",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The suggestion box is opened every Friday by the quality team.",
+    "kin": "",
+    "kin_draft": "Agasanduku k'ibitekerezo kafungurwa buri wa gatanu nitsinda ryiza."
+  },
+  {
+    "id": "health.clinic_instructions.075",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Outreach clinics in the villages follow the calendar posted at the sector office.",
+    "kin": "",
+    "kin_draft": "Amavuriro yogera mumidugudu akurikiza kalendari yashyizwe ku biro byumurenge."
+  },
+  {
+    "id": "health.clinic_instructions.076",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Community health workers replenish their medicine boxes at the health centre on Monday morning.",
+    "kin": "",
+    "kin_draft": "Abakozi bashinzwe ubuzima bw’abaturage buzuza udusanduku tw’imiti ku kigo nderabuzima mu gitondo cyo kuri uyu wa mbere."
+  },
+  {
+    "id": "health.clinic_instructions.077",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "A home visit after delivery is scheduled within the first three days, and the nurse will confirm the day with you.",
+    "kin": "",
+    "kin_draft": "Gusura murugo nyuma yo kubyara biteganijwe muminsi itatu yambere, kandi umuforomo azemeza umunsi hamwe nawe."
+  },
+  {
+    "id": "health.clinic_instructions.078",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Please switch your phone to silent once you enter the consultation corridor.",
+    "kin": "",
+    "kin_draft": "Nyamuneka hindura terefone yawe uceceke umaze kwinjira muri koridor."
+  },
+  {
+    "id": "health.clinic_instructions.079",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Only the patient and one caregiver may enter the clinician's room unless the clinician asks for someone else.",
+    "kin": "",
+    "kin_draft": "Gusa umurwayi numurezi umwe barashobora kwinjira mubyumba byumuganga keretse umuganga abajije undi."
+  },
+  {
+    "id": "health.clinic_instructions.080",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Children are weighed without shoes, and the scale is at the entrance of the vaccination room.",
+    "kin": "",
+    "kin_draft": "Abana bapimwa nta nkweto, kandi umunzani uri ku bwinjiriro bw'icyumba cy'inkingo."
+  },
+  {
+    "id": "health.clinic_instructions.081",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The nutrition corner screens children under five before the consultation when the visit is for growth.",
+    "kin": "",
+    "kin_draft": "Imirire yimirire yerekana abana bari munsi yimyaka itanu mbere yo kugisha inama mugihe uruzinduko rugamije gukura."
+  },
+  {
+    "id": "health.clinic_instructions.082",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If the arm circumference is red, the child is seen before the ordinary queue.",
+    "kin": "",
+    "kin_draft": "Niba umuzenguruko wamaboko utukura, umwana aboneka mbere yumurongo usanzwe."
+  },
+  {
+    "id": "health.clinic_instructions.083",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The sterilisation room is for staff only.",
+    "kin": "",
+    "kin_draft": "Icyumba cyo kuboneza urubyaro ni icy'abakozi gusa."
+  },
+  {
+    "id": "health.clinic_instructions.084",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Used needles go into the yellow sharps box, and you should tell a nurse if you see a box that is open or full.",
+    "kin": "",
+    "kin_draft": "Inshinge zikoreshwa zijya mumasanduku yumuhondo, kandi ugomba kubwira umuforomo niba ubonye agasanduku gafunguye cyangwa kuzuye."
+  },
+  {
+    "id": "health.clinic_instructions.085",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Hand gel is next to each sink, and staff will show you how to use it if you ask.",
+    "kin": "",
+    "kin_draft": "Gele y'intoki iri iruhande rwa buri cyuzi, kandi abakozi bazakwereka uko wabikoresha uramutse ubajije."
+  },
+  {
+    "id": "health.clinic_instructions.086",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The X-ray at the district hospital requires this request form, and you join the imaging queue with the form in hand.",
+    "kin": "",
+    "kin_draft": "X-ray ku bitaro by'akarere isaba iyi fomu isaba, hanyuma ugahuza umurongo w'amashusho ufite ifishi mu ntoki."
+  },
+  {
+    "id": "health.clinic_instructions.087",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Remove hairpins and necklaces before the X-ray, and tell the radiographer if you might be pregnant.",
+    "kin": "",
+    "kin_draft": "Kuraho imisatsi n'imikufi mbere ya X-ray, hanyuma ubwire radiografi niba ushobora kuba utwite."
+  },
+  {
+    "id": "health.clinic_instructions.088",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Ultrasound appointments are given at reception, and you drink water before an abdominal scan only if the form says to.",
+    "kin": "",
+    "kin_draft": "Gahunda ya Ultrasound itangwa mukwakira, kandi unywa amazi mbere yo gusikana munda gusa iyo ifishi ibivuze."
+  },
+  {
+    "id": "health.clinic_instructions.089",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The operating day for minor procedures is Wednesday, and you arrive at 7:00 a.m. without having eaten.",
+    "kin": "",
+    "kin_draft": "Umunsi wo gukora kubikorwa bito ni kuwa gatatu, ukagera saa moya za mugitondo utariye."
+  },
+  {
+    "id": "health.clinic_instructions.090",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "A responsible adult must accompany you home after a procedure that used sedation.",
+    "kin": "",
+    "kin_draft": "Umuntu mukuru ufite inshingano agomba kuguherekeza murugo nyuma yuburyo bwakoresheje sedation."
+  },
+  {
+    "id": "health.clinic_instructions.091",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The blood bank accepts donors on weekday mornings, and you need to have eaten before you donate.",
+    "kin": "",
+    "kin_draft": "Banki yamaraso yakira abaterankunga mugitondo cyicyumweru, kandi ugomba kurya mbere yuko utanga."
+  },
+  {
+    "id": "health.clinic_instructions.092",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Tell the donor nurse if you have been ill in the last week or if you are taking any medicine.",
+    "kin": "",
+    "kin_draft": "Bwira umuforomo w'abaterankunga niba warwaye mu cyumweru gishize cyangwa niba ufata imiti iyo ari yo yose."
+  },
+  {
+    "id": "health.clinic_instructions.093",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Test results from a blood donation are given in private, not at the public window.",
+    "kin": "",
+    "kin_draft": "Ibisubizo by'ibizamini bivuye mu gutanga amaraso bitangwa mwiherereye, ntabwo biri mumadirishya rusange."
+  },
+  {
+    "id": "health.clinic_instructions.094",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The health-insurance desk updates your household members when a baby is born or when someone joins the family.",
+    "kin": "",
+    "kin_draft": "Ibiro byubwishingizi bwubuzima bivugurura abagize urugo mugihe umwana yavutse cyangwa iyo umuntu yinjiye mumuryango."
+  },
+  {
+    "id": "health.clinic_instructions.095",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Bring the birth notification if you are adding a newborn to Mutuelle de Santé.",
+    "kin": "",
+    "kin_draft": "Zana imenyekanisha ry'amavuko niba wongeyeho uruhinja muri Mutuelle de Santé."
+  },
+  {
+    "id": "health.clinic_instructions.096",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Patients referred back from the hospital should come with the discharge note so that follow-up can continue here.",
+    "kin": "",
+    "kin_draft": "Abarwayi boherejwe mu bitaro bagomba kuza bafite inoti zisohoka kugirango gukurikirana bikomeze hano."
+  },
+  {
+    "id": "health.clinic_instructions.097",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Repeat prescriptions for a stable condition can be collected on the review date written in your booklet.",
+    "kin": "",
+    "kin_draft": "Subiramo ibyanditswe kugirango ibintu bihamye birashobora gukusanywa kumunsi wo gusuzuma wanditse mu gatabo kawe."
+  },
+  {
+    "id": "health.clinic_instructions.098",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "If you miss a review date, come on the next clinic day rather than waiting a full month.",
+    "kin": "",
+    "kin_draft": "Niba wabuze itariki yo gusubiramo, uze kumunsi wamavuriro ukurikira aho gutegereza ukwezi kwuzuye."
+  },
+  {
+    "id": "health.clinic_instructions.099",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "The centre closes to outpatients at 5:00 p.m., and emergencies are received at the night entrance.",
+    "kin": "",
+    "kin_draft": "Ikigo gifunga abarwayi bo hanze saa kumi nimwe zumugoroba, kandi byihutirwa byakirwa kumuryango wijoro."
+  },
+  {
+    "id": "health.clinic_instructions.100",
+    "domain": "health",
+    "topic": "clinic_instructions",
+    "en": "Night staff handle deliveries and emergencies, and routine consultations resume at 7:00 a.m.",
+    "kin": "",
+    "kin_draft": "Abakozi ba nijoro bakora ibintu byihutirwa kandi byihutirwa, kandi inama zisanzwe zirakomeza saa moya za mugitondo."
+  },
+  {
+    "id": "health.public_health.001",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Get your child vaccinated against measles and rubella at nine months and at fifteen months.",
+    "kin": "",
+    "kin_draft": "Saba umwana wawe gukingirwa indwara ya mugiga na rubella mumezi icyenda no kumezi cumi natanu."
+  },
+  {
+    "id": "health.public_health.002",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Sleep under a treated mosquito net every night to prevent malaria.",
+    "kin": "",
+    "kin_draft": "Kuryama munsi yinzitiramubu ivuwe buri joro kugirango wirinde malariya."
+  },
+  {
+    "id": "health.public_health.003",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Remove standing water around your house, because mosquitoes breed there.",
+    "kin": "",
+    "kin_draft": "Kuraho amazi ahagaze hafi yinzu yawe, kuko imibu yororoka."
+  },
+  {
+    "id": "health.public_health.004",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cholera spreads through dirty water and food, so boil your drinking water.",
+    "kin": "",
+    "kin_draft": "Kolera ikwirakwira mu mazi yanduye n'ibiryo, bityo uteke amazi yawe yo kunywa."
+  },
+  {
+    "id": "health.public_health.005",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Wash your hands with soap and water after using the toilet.",
+    "kin": "",
+    "kin_draft": "Karaba intoki n'isabune n'amazi nyuma yo gukoresha umusarani."
+  },
+  {
+    "id": "health.public_health.006",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "The Ministry of Health has launched a nationwide campaign to vaccinate girls against HPV.",
+    "kin": "",
+    "kin_draft": "Minisiteri y’ubuzima yatangije gahunda yo gukingira abakobwa HPV."
+  },
+  {
+    "id": "health.public_health.007",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "HIV testing is free and confidential at all public health facilities.",
+    "kin": "",
+    "kin_draft": "Kwipimisha virusi itera SIDA ni ubuntu kandi ni ibanga ku bigo nderabuzima rusange."
+  },
+  {
+    "id": "health.public_health.008",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Know your status: get tested for HIV today.",
+    "kin": "",
+    "kin_draft": "Menya uko uhagaze: kwipimisha virusi itera sida uyumunsi."
+  },
+  {
+    "id": "health.public_health.009",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cases of Marburg virus disease have been confirmed, and the public is urged to remain calm and follow health guidelines.",
+    "kin": "",
+    "kin_draft": "Ibibazo by’indwara ya virusi ya Marburg byemejwe, kandi abaturage barasabwa gutuza no gukurikiza amabwiriza y’ubuzima."
+  },
+  {
+    "id": "health.public_health.010",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Avoid touching the body fluids of a sick person.",
+    "kin": "",
+    "kin_draft": "Irinde gukora ku mazi yumubiri wumuntu urwaye."
+  },
+  {
+    "id": "health.public_health.011",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Anyone who has been in contact with a confirmed case should report to the nearest health facility.",
+    "kin": "",
+    "kin_draft": "Umuntu wese wahuye nurubanza rwemejwe agomba gutanga raporo kubigo nderabuzima bikwegereye."
+  },
+  {
+    "id": "health.public_health.012",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Polio vaccination will take place from 10 to 14 June for all children under five.",
+    "kin": "",
+    "kin_draft": "Urukingo rw’ibicuri ruzaba kuva ku ya 10 kugeza ku ya 14 Kamena ku bana bose bari munsi y’imyaka itanu."
+  },
+  {
+    "id": "health.public_health.013",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Exclusive breastfeeding protects babies from diarrhoea and pneumonia.",
+    "kin": "",
+    "kin_draft": "Kwonsa bidasanzwe birinda abana impiswi n'umusonga."
+  },
+  {
+    "id": "health.public_health.014",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Stunting affects a child's growth and brain development, but it can be prevented.",
+    "kin": "",
+    "kin_draft": "Kwikinisha bigira ingaruka kumikurire yumwana no gukura kwubwonko, ariko birashobora kwirindwa."
+  },
+  {
+    "id": "health.public_health.015",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Eat a variety of foods, including fruit and vegetables, every day.",
+    "kin": "",
+    "kin_draft": "Kurya ibiryo bitandukanye, harimo imbuto n'imboga, burimunsi."
+  },
+  {
+    "id": "health.public_health.016",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "At least thirty minutes of physical activity a day reduces the risk of heart disease.",
+    "kin": "",
+    "kin_draft": "Nibura iminota mirongo itatu yo gukora imyitozo ngororamubiri kumunsi bigabanya ibyago byo kurwara umutima."
+  },
+  {
+    "id": "health.public_health.017",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Alcohol abuse harms your health, your family and your community.",
+    "kin": "",
+    "kin_draft": "Kunywa inzoga byangiza ubuzima bwawe, umuryango wawe ndetse n’umuryango wawe."
+  },
+  {
+    "id": "health.public_health.018",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Drink-driving kills: do not drive after drinking alcohol.",
+    "kin": "",
+    "kin_draft": "Gutwara ibiyobyabwenge byica: ntutware nyuma yo kunywa inzoga."
+  },
+  {
+    "id": "health.public_health.019",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cover your mouth and nose with your elbow when you cough or sneeze.",
+    "kin": "",
+    "kin_draft": "Gupfuka umunwa n'amazuru ukoresheje inkokora iyo ukorora cyangwa unyeganyega."
+  },
+  {
+    "id": "health.public_health.020",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Rabies is deadly, so vaccinate your dogs and seek treatment immediately after a dog bite.",
+    "kin": "",
+    "kin_draft": "Indwara yica, nuko ukingiza imbwa zawe hanyuma ushakire ubuvuzi ako kanya imbwa irumye."
+  },
+  {
+    "id": "health.public_health.021",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Free cervical cancer screening is available for women aged 30 to 49.",
+    "kin": "",
+    "kin_draft": "Kwipimisha kanseri y'inkondo y'umura iraboneka ku bagore bafite imyaka 30 kugeza 49."
+  },
+  {
+    "id": "health.public_health.022",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Community health workers can test and treat malaria in children in your village.",
+    "kin": "",
+    "kin_draft": "Abakozi bashinzwe ubuzima bwabaturage barashobora kwipimisha no kuvura malariya mubana bawe."
+  },
+  {
+    "id": "health.public_health.023",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Join the Car Free Day mass sports on Sunday morning in Kigali.",
+    "kin": "",
+    "kin_draft": "Injira Imodoka Yumunsi Yimikino Yicyumweru mugitondo Kigali."
+  },
+  {
+    "id": "health.public_health.024",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Pregnant women should sleep under a mosquito net to protect themselves and their unborn babies.",
+    "kin": "",
+    "kin_draft": "Abagore batwite bagomba kuryama munsi yinzitiramubu kugirango birinde n'impinja zabo zitaravuka."
+  },
+  {
+    "id": "health.public_health.025",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Use a clean latrine and keep it covered.",
+    "kin": "",
+    "kin_draft": "Koresha umusarani usukuye kandi ugumane."
+  },
+  {
+    "id": "health.public_health.026",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Teenage pregnancy can be prevented through education and access to health services.",
+    "kin": "",
+    "kin_draft": "Gutwita kwingimbi birashobora kwirindwa binyuze mumashuri no kubona serivisi z'ubuzima."
+  },
+  {
+    "id": "health.public_health.027",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Do not share needles, razors or toothbrushes.",
+    "kin": "",
+    "kin_draft": "Ntugasangire inshinge, urwembe cyangwa koza amenyo."
+  },
+  {
+    "id": "health.public_health.028",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Mental health is as important as physical health.",
+    "kin": "",
+    "kin_draft": "Ubuzima bwo mu mutwe ni ngombwa nkubuzima bwumubiri."
+  },
+  {
+    "id": "health.public_health.029",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Call 114 for free information about epidemics.",
+    "kin": "",
+    "kin_draft": "Hamagara 114 kugirango ubone amakuru yubusa kubyerekeye ibyorezo."
+  },
+  {
+    "id": "health.public_health.030",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Take part in the monthly Umuganda to clean your neighbourhood and prevent disease.",
+    "kin": "",
+    "kin_draft": "Gira uruhare muri Umuganda wa buri kwezi kugirango usukure aho utuye kandi wirinde indwara."
+  },
+  {
+    "id": "health.public_health.031",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Vaccinate your child at birth, at six weeks, at ten weeks, at fourteen weeks, and at nine months, and bring the card each time.",
+    "kin": "",
+    "kin_draft": "Gukingiza umwana wawe akivuka, mu byumweru bitandatu, mu byumweru icumi, mu byumweru cumi na bine, no mu mezi icyenda, hanyuma uzane ikarita buri gihe."
+  },
+  {
+    "id": "health.public_health.032",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A child who has missed a vaccine can still catch up, so come to the next session with the card.",
+    "kin": "",
+    "kin_draft": "Umwana wabuze urukingo arashobora gufata, ngwino rero mukiganiro gikurikira ufite ikarita."
+  },
+  {
+    "id": "health.public_health.033",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Tetanus protection for pregnant women follows the doses already recorded on the antenatal card.",
+    "kin": "",
+    "kin_draft": "Kurinda Tetanusi ku bagore batwite bikurikiza dosiye zimaze kwandikwa ku ikarita yo kubyara."
+  },
+  {
+    "id": "health.public_health.034",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "The HPV vaccine is offered to girls at the age set by the immunisation programme, whether or not they are in school.",
+    "kin": "",
+    "kin_draft": "Urukingo rwa HPV rutangwa ku bakobwa ku myaka yashyizweho na gahunda yo gukingira, baba bari mu ishuri cyangwa bataba."
+  },
+  {
+    "id": "health.public_health.035",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "During a measles campaign, every child in the announced age group should be vaccinated even if they received a dose before.",
+    "kin": "",
+    "kin_draft": "Mu gihe cyo kwiyamamaza, indwara ya mugiga, buri mwana uri mu kigero cy’imyaka yatangajwe agomba gukingirwa kabone niyo yaba yarabonye ikinini mbere."
+  },
+  {
+    "id": "health.public_health.036",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Keep the vaccination card in a plastic sleeve so that the dates remain readable.",
+    "kin": "",
+    "kin_draft": "Bika ikarita yinkingo mumaboko ya plastike kugirango amatariki agume asomeka."
+  },
+  {
+    "id": "health.public_health.037",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Sleeping under a mosquito net is necessary in the dry season as well, because mosquitoes still bite at night.",
+    "kin": "",
+    "kin_draft": "Gusinzira munsi yinzitiramubu birakenewe mugihe cyizuba, kuko imibu ikomeza kuruma nijoro."
+  },
+  {
+    "id": "health.public_health.038",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Repair holes in the net with a needle and thread, and tuck the net under the mattress.",
+    "kin": "",
+    "kin_draft": "Sana umwobo murushundura nurushinge nu mugozi, hanyuma ushire urushundura munsi ya matelas."
+  },
+  {
+    "id": "health.public_health.039",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Indoor residual spraying is done by trained teams, and household members should stay outside until the walls are dry.",
+    "kin": "",
+    "kin_draft": "Gutera ibisigazwa byo mu nzu bikorwa nitsinda ryatojwe, kandi abagize urugo bagomba kuguma hanze kugeza inkuta zumye."
+  },
+  {
+    "id": "health.public_health.040",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Take the full malaria treatment from the community health worker, and go to the health centre if the child vomits the medicine or becomes drowsier.",
+    "kin": "",
+    "kin_draft": "Fata imiti yose ya malariya kubakozi bashinzwe ubuzima bwabaturage, hanyuma ujye ku kigo nderabuzima niba umwana arutse imiti cyangwa agasinzira."
+  },
+  {
+    "id": "health.public_health.041",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A fever in a child under five should be tested for malaria the same day, even during the dry months.",
+    "kin": "",
+    "kin_draft": "Umuriro ku mwana uri munsi yimyaka itanu ugomba gupimwa malariya umunsi umwe, ndetse no mumezi yumye."
+  },
+  {
+    "id": "health.public_health.042",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cover water containers, and empty tins, tyres, and flower pots that hold rainwater.",
+    "kin": "",
+    "kin_draft": "Gupfuka ibikoresho by'amazi, n'amabati arimo ubusa, amapine, n'inkono z'indabyo zifata amazi y'imvura."
+  },
+  {
+    "id": "health.public_health.043",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Boil drinking water or treat it with the product the health worker recommends, then store it in a clean covered jerrycan.",
+    "kin": "",
+    "kin_draft": "Guteka amazi yo kunywa cyangwa kuyavura nibicuruzwa umukozi wubuzima agusabye, hanyuma ubibike muri jerrycan yuzuye."
+  },
+  {
+    "id": "health.public_health.044",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Wash fruit with treated water, and cook food thoroughly before you sell it or serve it.",
+    "kin": "",
+    "kin_draft": "Karaba imbuto n'amazi yatunganijwe, hanyuma uteke ibiryo neza mbere yo kubigurisha cyangwa kubitanga."
+  },
+  {
+    "id": "health.public_health.045",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Latrines should stand a short walk from the kitchen, and the hole should be covered when it is not in use.",
+    "kin": "",
+    "kin_draft": "Umusarani ugomba guhagarara urugendo rugufi uva mugikoni, kandi umwobo ugomba gutwikirwa mugihe udakoreshejwe."
+  },
+  {
+    "id": "health.public_health.046",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Wash your hands with soap after changing a baby's nappy and before preparing food.",
+    "kin": "",
+    "kin_draft": "Karaba intoki zawe n'isabune nyuma yo guhindura umwana muto na mbere yo gutegura ibiryo."
+  },
+  {
+    "id": "health.public_health.047",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Build a simple handwashing station with a jerrycan and soap near the latrine.",
+    "kin": "",
+    "kin_draft": "Kubaka sitasiyo yoroshye yo gukaraba hamwe na jerrycan hamwe nisabune hafi yumusarani."
+  },
+  {
+    "id": "health.public_health.048",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cholera causes sudden watery diarrhoea, and the first treatment is oral rehydration while you travel to a health facility.",
+    "kin": "",
+    "kin_draft": "Cholera itera impiswi itunguranye y'amazi, kandi ubuvuzi bwa mbere ni rehidrasi yo mu kanwa mugihe ugiye mubigo nderabuzima."
+  },
+  {
+    "id": "health.public_health.049",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "During a cholera alert, drink only treated water and eat food that is hot and freshly cooked.",
+    "kin": "",
+    "kin_draft": "Mugihe cya kolera, unywe amazi yatunganijwe gusa kandi urye ibiryo bishyushye kandi bitetse bishya."
+  },
+  {
+    "id": "health.public_health.050",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Funerals during an outbreak should follow the guidance of the health authorities, and people who are ill should not prepare the food.",
+    "kin": "",
+    "kin_draft": "Gushyingura mu gihe cy'icyorezo bigomba gukurikiza ubuyobozi bw'inzego z'ubuzima, kandi abantu barwaye ntibagomba gutegura ibiryo."
+  },
+  {
+    "id": "health.public_health.051",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "If a neighbour has a high fever with bleeding or confusion, call the health centre before you touch their clothes or bedding.",
+    "kin": "",
+    "kin_draft": "Niba umuturanyi afite umuriro mwinshi ufite amaraso cyangwa urujijo, hamagara ikigo nderabuzima mbere yuko ukora ku myenda yabo cyangwa kuryama."
+  },
+  {
+    "id": "health.public_health.052",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Community health workers can treat uncomplicated malaria, diarrhoea, and pneumonia in children, and they refer danger signs the same day.",
+    "kin": "",
+    "kin_draft": "Abakozi bashinzwe ubuzima bw’abaturage barashobora kuvura malariya itoroshye, impiswi, n’umusonga ku bana, kandi bohereza ibimenyetso by’akaga umunsi umwe."
+  },
+  {
+    "id": "health.public_health.053",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A red arm-circumference reading means the child needs therapeutic food and a visit to the health centre this week.",
+    "kin": "",
+    "kin_draft": "Gusoma amaboko atukura azenguruka bivuze ko umwana akeneye ibiryo bivura no gusura ikigo nderabuzima muri iki cyumweru."
+  },
+  {
+    "id": "health.public_health.054",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Give therapeutic peanut paste only to the child it was prescribed for, and do not share the sachets with the rest of the household.",
+    "kin": "",
+    "kin_draft": "Tanga paste yumuti wa peanut gusa kumwana yari yarateganijwe, kandi ntugasangire amasakoshi nabandi murugo."
+  },
+  {
+    "id": "health.public_health.055",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Exclusive breastfeeding for six months protects the baby, and other drinks, including water and tea, are not needed before that age.",
+    "kin": "",
+    "kin_draft": "Konsa bidasanzwe amezi atandatu arinda umwana, kandi ibindi binyobwa birimo amazi nicyayi, ntibikenewe mbere yiyo myaka."
+  },
+  {
+    "id": "health.public_health.056",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "From six months, add soft foods such as mashed beans, vegetables, eggs, and fruit, and continue breastfeeding.",
+    "kin": "",
+    "kin_draft": "Kuva mu mezi atandatu, ongeramo ibiryo byoroshye nk'ibishyimbo bikaranze, imboga, amagi, n'imbuto, hanyuma ukomeze konsa."
+  },
+  {
+    "id": "health.public_health.057",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A varied plate for a schoolchild includes a staple, beans or another protein, and a vegetable or fruit.",
+    "kin": "",
+    "kin_draft": "Isahani itandukanye ku mwana w'ishuri irimo ibirungo, ibishyimbo cyangwa izindi poroteyine, n'imboga cyangwa imbuto."
+  },
+  {
+    "id": "health.public_health.058",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Too much sugar in tea and in soft drinks adds weight and damages teeth without feeding the child well.",
+    "kin": "",
+    "kin_draft": "Isukari nyinshi mu cyayi no mu binyobwa bidasembuye byongera ibiro kandi byangiza amenyo utagaburiye umwana neza."
+  },
+  {
+    "id": "health.public_health.059",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Adults should have their blood pressure checked at least once a year, even when they feel well.",
+    "kin": "",
+    "kin_draft": "Abakuze bagomba gusuzuma umuvuduko wamaraso byibuze rimwe mumwaka, nubwo bumva bamerewe neza."
+  },
+  {
+    "id": "health.public_health.060",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A blood-pressure reading that stays high needs medicine and less salt, not only rest.",
+    "kin": "",
+    "kin_draft": "Gusoma umuvuduko wamaraso ugumaho cyane bikenera imiti numunyu muke, ntabwo kuruhuka gusa."
+  },
+  {
+    "id": "health.public_health.061",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "People with diabetes should have their eyes and feet checked on the schedule the nurse writes in the booklet.",
+    "kin": "",
+    "kin_draft": "Abantu barwaye diyabete bagomba gusuzuma amaso n'ibirenge kuri gahunda umuforomo yanditse mu gatabo."
+  },
+  {
+    "id": "health.public_health.062",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Tobacco smoke in the house harms children, so stop smoking and keep the house free of smoke.",
+    "kin": "",
+    "kin_draft": "Umwotsi w'itabi mu nzu wangiza abana, reka rero kunywa itabi kandi utume inzu itagira umwotsi."
+  },
+  {
+    "id": "health.public_health.063",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cooking on an open fire inside a closed kitchen irritates the lungs, so use a cleaner stove or a chimney where you can.",
+    "kin": "",
+    "kin_draft": "Guteka ku muriro ufunguye imbere mu gikoni gifunze birakaza ibihaha, koresha rero amashyiga asukuye cyangwa chimney aho ushobora."
+  },
+  {
+    "id": "health.public_health.064",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Do not sell alcohol to anyone under eighteen.",
+    "kin": "",
+    "kin_draft": "Ntugurishe inzoga umuntu wese uri munsi yimyaka cumi n'umunani."
+  },
+  {
+    "id": "health.public_health.065",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "If you drink, do not drive a motorcycle or a car afterwards, and do not operate a machine at work.",
+    "kin": "",
+    "kin_draft": "Niba unywa, ntutware moto cyangwa imodoka nyuma, kandi ntukoreshe imashini kukazi."
+  },
+  {
+    "id": "health.public_health.066",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Wear a helmet on a motorcycle, and refuse to ride with a driver who has been drinking.",
+    "kin": "",
+    "kin_draft": "Wambare ingofero kuri moto, kandi wange kugendana numushoferi unywa."
+  },
+  {
+    "id": "health.public_health.067",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Seat children in the back of a car, and do not hold a baby on your lap in the front seat.",
+    "kin": "",
+    "kin_draft": "Wicare abana inyuma yimodoka, kandi ntugafate umwana mukibero cyawe imbere."
+  },
+  {
+    "id": "health.public_health.068",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Dog owners vaccinate their dogs against rabies every year, and a bite is washed with soap and water for fifteen minutes before you seek care.",
+    "kin": "",
+    "kin_draft": "Buri mwaka abafite imbwa bakingiza imbwa zabo indwara y’ibisazi, kandi kurumwa byogejwe nisabune namazi muminota cumi n'itanu mbere yuko ubyitaho."
+  },
+  {
+    "id": "health.public_health.069",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Do not touch a bat or a wild animal that behaves strangely, and tell the health centre.",
+    "kin": "",
+    "kin_draft": "Ntukore ku gikoni cyangwa inyamaswa yo mu gasozi yitwara mu buryo budasanzwe, hanyuma ubwire ikigo nderabuzima."
+  },
+  {
+    "id": "health.public_health.070",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Free HIV testing is available, and a person who tests positive starts treatment so that they can stay healthy and protect their partner.",
+    "kin": "",
+    "kin_draft": "Kwipimisha virusi itera sida kubuntu birahari, kandi umuntu wipimishije neza atangira kwivuza kugirango babashe kugira ubuzima bwiza no kurinda mugenzi wabo."
+  },
+  {
+    "id": "health.public_health.071",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Pregnant women are tested for HIV so that treatment can stop the virus from reaching the baby.",
+    "kin": "",
+    "kin_draft": "Abagore batwite bapimwa virusi itera sida kugirango ubuvuzi bushobore guhagarika virusi kugera ku mwana."
+  },
+  {
+    "id": "health.public_health.072",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Medical male circumcision is voluntary, and the provider explains the procedure before you decide.",
+    "kin": "",
+    "kin_draft": "Gukebwa kwa muganga kubushake nubushake, kandi uyitanga asobanura inzira mbere yuko uhitamo."
+  },
+  {
+    "id": "health.public_health.073",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Condoms are available free of charge at health facilities and from community health workers.",
+    "kin": "",
+    "kin_draft": "Udukingirizo turaboneka kubuntu kubigo nderabuzima no kubakozi bashinzwe ubuzima."
+  },
+  {
+    "id": "health.public_health.074",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Go for cervical cancer screening when you are invited, because early changes can be treated before they become cancer.",
+    "kin": "",
+    "kin_draft": "Genda kwisuzumisha kanseri y'inkondo y'umura mugihe utumiwe, kuko impinduka hakiri kare zirashobora kuvurwa mbere yuko ziba kanseri."
+  },
+  {
+    "id": "health.public_health.075",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A new lump in the breast should be examined at a health facility and not waited out at home.",
+    "kin": "",
+    "kin_draft": "Ikibyimba gishya mu ibere kigomba gusuzumwa ku kigo nderabuzima kandi ntigitegerejwe mu rugo."
+  },
+  {
+    "id": "health.public_health.076",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Every pupil should wash with soap before eating and after using the latrine.",
+    "kin": "",
+    "kin_draft": "Buri munyeshuri agomba gukaraba n'isabune mbere yo kurya na nyuma yo gukoresha umusarani."
+  },
+  {
+    "id": "health.public_health.077",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "School kitchens must keep raw meat away from cooked food and must serve meals hot.",
+    "kin": "",
+    "kin_draft": "Ibikoni byishuri bigomba kurinda inyama mbisi ibiryo bitetse kandi bigomba gutanga amafunguro ashyushye."
+  },
+  {
+    "id": "health.public_health.078",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Markets should have a latrine and a place for traders to wash their hands.",
+    "kin": "",
+    "kin_draft": "Amasoko agomba kugira umusarani n’ahantu abacuruzi bakaraba intoki."
+  },
+  {
+    "id": "health.public_health.079",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Butchers keep meat off the ground and cover it from flies.",
+    "kin": "",
+    "kin_draft": "Abicanyi babika inyama hasi bakayipfukirana isazi."
+  },
+  {
+    "id": "health.public_health.080",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Join Mutuelle de Santé before someone in the household falls ill, because treatment is costly without insurance.",
+    "kin": "",
+    "kin_draft": "Injira Mutuelle de Santé mbere yuko umuntu murugo arwara, kuko kwivuza birahenze nta bwishingizi."
+  },
+  {
+    "id": "health.public_health.081",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "The health post in your cell can treat simple illnesses and will send you on when the illness is beyond its services.",
+    "kin": "",
+    "kin_draft": "Inyandiko yubuzima muri selire yawe irashobora kuvura indwara zoroshye kandi ikohereza mugihe uburwayi burenze serivisi zabwo."
+  },
+  {
+    "id": "health.public_health.082",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Radio messages in the rainy season remind families to use nets and to clear standing water.",
+    "kin": "",
+    "kin_draft": "Ubutumwa bwa radiyo mugihe cyimvura buributsa imiryango gukoresha inshundura no gukuraho amazi ahagaze."
+  },
+  {
+    "id": "health.public_health.083",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A child with fast breathing, chest indrawing, or an inability to drink needs care today, not on the next market day.",
+    "kin": "",
+    "kin_draft": "Umwana ufite guhumeka vuba, gutuza igituza, cyangwa kutabasha kunywa akeneye kwitabwaho uyumunsi, ntabwo kumunsi wumunsi ukurikira."
+  },
+  {
+    "id": "health.public_health.084",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A newborn who is yellow in the eyes, feeds poorly, or has a fever should be taken to a facility the same day.",
+    "kin": "",
+    "kin_draft": "Umwana ukivuka ufite umuhondo mumaso, agaburira nabi, cyangwa afite umuriro agomba kujyanwa mubigo umunsi umwe."
+  },
+  {
+    "id": "health.public_health.085",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Family planning is available to adolescents in confidence, and the provider explains each method before a choice is made.",
+    "kin": "",
+    "kin_draft": "Kuboneza urubyaro birashoboka kubangavu bafite ikizere, kandi utanga ibisobanuro asobanura buri buryo mbere yo guhitamo."
+  },
+  {
+    "id": "health.public_health.086",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Men are invited to antenatal visits so that they can support the birth plan and the care of the baby.",
+    "kin": "",
+    "kin_draft": "Abagabo baratumirwa gusurwa mbere yo kubyara kugirango bashobore gushyigikira gahunda yo kubyara no kwita ku mwana."
+  },
+  {
+    "id": "health.public_health.087",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Postnatal care is due within the first week after birth for both the mother and the baby.",
+    "kin": "",
+    "kin_draft": "Kwitaho nyuma yo kubyara bitangwa mugihe cyicyumweru cya mbere nyuma yo kuvuka kubabyeyi ndetse numwana."
+  },
+  {
+    "id": "health.public_health.088",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A woman who leaks urine after childbirth should ask at the district hospital, because the injury can often be repaired.",
+    "kin": "",
+    "kin_draft": "Umugore usohora inkari nyuma yo kubyara agomba kubaza mubitaro byakarere, kuko imvune irashobora gukosorwa."
+  },
+  {
+    "id": "health.public_health.089",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Distress after a birth, an accident, or a loss is a health problem, and help is available at the health centre.",
+    "kin": "",
+    "kin_draft": "Amagorwa nyuma yo kuvuka, impanuka, cyangwa igihombo nikibazo cyubuzima, kandi ubufasha burahari kubigo nderabuzima."
+  },
+  {
+    "id": "health.public_health.090",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "If you feel you may harm yourself, go to the health centre or call the helpline published for mental health.",
+    "kin": "",
+    "kin_draft": "Niba wumva ushobora kwibabaza, jya ku kigo nderabuzima cyangwa uhamagare kuri telefone yatangajwe ku buzima bwo mu mutwe."
+  },
+  {
+    "id": "health.public_health.091",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Epilepsy is treatable, and a person who has fits should not be excluded from school or from work.",
+    "kin": "",
+    "kin_draft": "Igicuri kirashobora kuvurwa, kandi umuntu ufite ibikwiye ntagomba kuva ku ishuri cyangwa ku kazi."
+  },
+  {
+    "id": "health.public_health.092",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Hearing and vision screening in primary school finds children who need a referral.",
+    "kin": "",
+    "kin_draft": "Kwumva no kwerekwa kwerekanwa mumashuri abanza usanga abana bakeneye koherezwa."
+  },
+  {
+    "id": "health.public_health.093",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Cleaning teeth twice a day prevents much of the tooth decay seen in schoolchildren.",
+    "kin": "",
+    "kin_draft": "Kwoza amenyo kabiri kumunsi birinda kwangirika kwinyo kugaragara mubanyeshuri."
+  },
+  {
+    "id": "health.public_health.094",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Check outbreak news against updates from the Ministry of Health, not only against messages shared on social media.",
+    "kin": "",
+    "kin_draft": "Reba amakuru yanduye kurwanya ivugururwa rya minisiteri yubuzima, ntukoreshe gusa ubutumwa busangirwa ku mbuga nkoranyambaga."
+  },
+  {
+    "id": "health.public_health.095",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "During an outbreak, follow the instruction issued for your district on gatherings and travel.",
+    "kin": "",
+    "kin_draft": "Mugihe cyadutse, kurikiza amabwiriza yahawe akarere kawe mubiterane ningendo."
+  },
+  {
+    "id": "health.public_health.096",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Health workers who visit your home for contact tracing will show identification, and you do not pay them.",
+    "kin": "",
+    "kin_draft": "Abakozi bashinzwe ubuzima basuye urugo rwawe kugirango bakurikirane amakuru bazerekana umwirondoro, kandi ntubahemba."
+  },
+  {
+    "id": "health.public_health.097",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Wear a mask in a health facility when the facility asks you to, especially if you are coughing.",
+    "kin": "",
+    "kin_draft": "Wambare mask mubigo nderabuzima mugihe ikigo kigusabye, cyane cyane niba ukorora."
+  },
+  {
+    "id": "health.public_health.098",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Used masks and tissues go in a bin, and hands are washed afterwards.",
+    "kin": "",
+    "kin_draft": "Amasike yakoreshejwe hamwe nuduce bijya mu binini, kandi intoki zogejwe nyuma."
+  },
+  {
+    "id": "health.public_health.099",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "Older people need a review of their medicines at least once a year so that the doses still match their health.",
+    "kin": "",
+    "kin_draft": "Abantu bakuze bakeneye gusubiramo imiti nibura rimwe mumwaka kugirango dosiye ikomeze ubuzima bwabo."
+  },
+  {
+    "id": "health.public_health.100",
+    "domain": "health",
+    "topic": "public_health",
+    "en": "A household with a person on tuberculosis treatment should help them take every dose, because stopping early lets the disease return.",
+    "kin": "",
+    "kin_draft": "Urugo rufite umuntu wivuza igituntu rugomba kubafasha gufata ibipimo byose, kuko guhagarika hakiri kare bituma indwara igaruka."
+  }
+]

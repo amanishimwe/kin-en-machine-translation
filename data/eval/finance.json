@@ -1,0 +1,2182 @@
+[
+  {
+    "id": "finance.banking.001",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "To open a savings account, bring your national ID and a passport photo.",
+    "kin": "",
+    "kin_draft": "Gufungura konti yo kuzigama, zana indangamuntu yawe nifoto ya pasiporo."
+  },
+  {
+    "id": "finance.banking.002",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The minimum opening balance is 5,000 RWF.",
+    "kin": "",
+    "kin_draft": "Amafaranga ntarengwa yo gufungura ni 5.000 RWF."
+  },
+  {
+    "id": "finance.banking.003",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Interest is paid on savings balances above 100,000 RWF.",
+    "kin": "",
+    "kin_draft": "Inyungu yishyuwe kumafaranga asigaye hejuru ya 100.000 RWF."
+  },
+  {
+    "id": "finance.banking.004",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Your loan application has been approved.",
+    "kin": "",
+    "kin_draft": "Gusaba inguzanyo byemewe."
+  },
+  {
+    "id": "finance.banking.005",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The loan will be repaid in 24 monthly instalments.",
+    "kin": "",
+    "kin_draft": "Inguzanyo izishyurwa mubice 24 buri kwezi."
+  },
+  {
+    "id": "finance.banking.006",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The interest rate on this loan is 16 percent per year.",
+    "kin": "",
+    "kin_draft": "Igipimo cyinyungu kuriyi nguzanyo ni 16% kumwaka."
+  },
+  {
+    "id": "finance.banking.007",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A late payment fee will be charged if an instalment is not paid on time.",
+    "kin": "",
+    "kin_draft": "Amafaranga yo kwishyura yatinze azishyurwa mugihe igice kitishyuwe mugihe."
+  },
+  {
+    "id": "finance.banking.008",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Collateral is required for loans above 5 million RWF.",
+    "kin": "",
+    "kin_draft": "Ingwate irakenewe ku nguzanyo iri hejuru ya miliyoni 5 z'amafaranga y'u Rwanda."
+  },
+  {
+    "id": "finance.banking.009",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Please provide your bank statements for the last three months.",
+    "kin": "",
+    "kin_draft": "Nyamuneka tanga banki yawe mumezi atatu ashize."
+  },
+  {
+    "id": "finance.banking.010",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Your salary has been credited to your account.",
+    "kin": "",
+    "kin_draft": "Umushahara wawe washyizwe kuri konte yawe."
+  },
+  {
+    "id": "finance.banking.011",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Never share your PIN or password with anyone, including bank staff.",
+    "kin": "",
+    "kin_draft": "Ntuzigere usangira PIN cyangwa ijambo ryibanga numuntu, harimo abakozi ba banki."
+  },
+  {
+    "id": "finance.banking.012",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank will never ask you for your PIN by phone or SMS.",
+    "kin": "",
+    "kin_draft": "Banki ntizigera igusaba PIN yawe kuri terefone cyangwa SMS."
+  },
+  {
+    "id": "finance.banking.013",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Your debit card expires next month; please collect your new card from your branch.",
+    "kin": "",
+    "kin_draft": "Ikarita yawe yo kubikuza irangira ukwezi gutaha; nyamuneka gukusanya ikarita yawe nshya mumashami yawe."
+  },
+  {
+    "id": "finance.banking.014",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Report a lost or stolen card immediately by calling our 24-hour customer service line.",
+    "kin": "",
+    "kin_draft": "Menyesha ikarita yatakaye cyangwa yibwe ako kanya uhamagara umurongo wa serivisi y'abakiriya amasaha 24."
+  },
+  {
+    "id": "finance.banking.015",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Transfers to other banks are processed within one business day.",
+    "kin": "",
+    "kin_draft": "Kohereza mu yandi mabanki bitunganywa mu munsi umwe w'akazi."
+  },
+  {
+    "id": "finance.banking.016",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "You can check your balance and pay bills using our mobile app.",
+    "kin": "",
+    "kin_draft": "Urashobora kugenzura amafaranga yawe hanyuma ukishyura fagitire ukoresheje porogaramu igendanwa."
+  },
+  {
+    "id": "finance.banking.017",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A monthly account maintenance fee of 1,000 RWF applies.",
+    "kin": "",
+    "kin_draft": "Amafaranga yo kubungabunga konti ya buri kwezi angana na 1.000 RWF."
+  },
+  {
+    "id": "finance.banking.018",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Your cheque book request is being processed.",
+    "kin": "",
+    "kin_draft": "Icyifuzo cyawe cyo kugenzura igitabo kirimo gutunganywa."
+  },
+  {
+    "id": "finance.banking.019",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The branch will close at 3:00 p.m. on Saturday.",
+    "kin": "",
+    "kin_draft": "Ishami rizafunga saa tatu za mugitondo. ku wa gatandatu."
+  },
+  {
+    "id": "finance.banking.020",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "SACCOs offer savings and loans to their members in every sector.",
+    "kin": "",
+    "kin_draft": "SACCOs itanga kuzigama no kuguriza abanyamuryango bayo muri buri murenge."
+  },
+  {
+    "id": "finance.banking.021",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Open an Ejo Heza account to save for your retirement.",
+    "kin": "",
+    "kin_draft": "Fungura konte ya Ejo Heza kugirango ubike ikiruhuko cyiza."
+  },
+  {
+    "id": "finance.banking.022",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The government contributes to your Ejo Heza savings according to your Ubudehe category.",
+    "kin": "",
+    "kin_draft": "Guverinoma igira uruhare mu kuzigama kwa Ejo Heza ukurikije icyiciro cya Ubudehe."
+  },
+  {
+    "id": "finance.banking.023",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Fixed deposits earn a higher interest rate than ordinary savings accounts.",
+    "kin": "",
+    "kin_draft": "Kubitsa neza byinjiza inyungu zisumba konti zo kuzigama zisanzwe."
+  },
+  {
+    "id": "finance.banking.024",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Your outstanding loan balance is 1,250,000 RWF.",
+    "kin": "",
+    "kin_draft": "Inguzanyo yawe isigaye ni 1,250.000 RWF."
+  },
+  {
+    "id": "finance.banking.025",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "To change your phone number, visit any branch with your national ID.",
+    "kin": "",
+    "kin_draft": "Guhindura numero yawe ya terefone, sura ishami iryo ariryo ryose hamwe nindangamuntu yawe."
+  },
+  {
+    "id": "finance.banking.026",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Foreign currency can be exchanged at the bank at today's rate.",
+    "kin": "",
+    "kin_draft": "Ifaranga ry'amahanga rirashobora kuvunja kuri banki ku gipimo cy'uyu munsi."
+  },
+  {
+    "id": "finance.banking.027",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Small business owners can apply for a loan without collateral through the guarantee fund.",
+    "kin": "",
+    "kin_draft": "Abafite ubucuruzi buciriritse barashobora gusaba inguzanyo nta ngwate binyuze mu kigega cy'ingwate."
+  },
+  {
+    "id": "finance.banking.028",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Your account has been temporarily blocked for security reasons.",
+    "kin": "",
+    "kin_draft": "Konti yawe yahagaritswe by'agateganyo kubera impamvu z'umutekano."
+  },
+  {
+    "id": "finance.banking.029",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Please update your customer information to avoid any interruption of service.",
+    "kin": "",
+    "kin_draft": "Nyamuneka vugurura amakuru yumukiriya wawe kugirango wirinde guhagarika serivisi."
+  },
+  {
+    "id": "finance.banking.030",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The National Bank of Rwanda has kept the central bank rate unchanged.",
+    "kin": "",
+    "kin_draft": "Banki nkuru y’u Rwanda yatumye igipimo cya banki nkuru kidahinduka."
+  },
+  {
+    "id": "finance.banking.031",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Keep a record of your income and expenses to manage your business.",
+    "kin": "",
+    "kin_draft": "Bika inyandiko yinjiza n'amafaranga ukoresha kugirango ucunge ibikorwa byawe."
+  },
+  {
+    "id": "finance.banking.032",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Budget your money: set some aside as savings before you spend.",
+    "kin": "",
+    "kin_draft": "Bika amafaranga yawe: shyira ku ruhande nkukuzigama mbere yuko ukoresha."
+  },
+  {
+    "id": "finance.banking.033",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Insurance protects your family against unexpected costs.",
+    "kin": "",
+    "kin_draft": "Ubwishingizi burinda umuryango wawe ibiciro bitunguranye."
+  },
+  {
+    "id": "finance.banking.034",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Withdrawals above 2,000,000 RWF require advance notice.",
+    "kin": "",
+    "kin_draft": "Gukuramo amafaranga arenga 2000.000 RWF bisaba kumenyeshwa mbere."
+  },
+  {
+    "id": "finance.banking.035",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Thank you for banking with us.",
+    "kin": "",
+    "kin_draft": "Urakoze kubanki hamwe natwe."
+  },
+  {
+    "id": "finance.banking.036",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "To open a current account for a small business, bring the registration certificate, the tax identification certificate, and the national IDs of the people who will sign.",
+    "kin": "",
+    "kin_draft": "Gufungura konti iriho kubucuruzi buciriritse, uzane icyemezo cyo kwiyandikisha, icyemezo kiranga imisoro, nindangamuntu yigihugu yabantu bazasinya."
+  },
+  {
+    "id": "finance.banking.037",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A joint account can be operated by either holder or by both together, and you choose that rule when you sign the form.",
+    "kin": "",
+    "kin_draft": "Konti ihuriweho irashobora gukoreshwa nabafite cyangwa bombi hamwe, hanyuma ugahitamo iryo tegeko mugihe wasinyiye ifishi."
+  },
+  {
+    "id": "finance.banking.038",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "An account for a child is opened by a parent or guardian, and the child may operate it at the age the product allows.",
+    "kin": "",
+    "kin_draft": "Konti yumwana yafunguwe nababyeyi cyangwa umurera, kandi umwana arashobora kugikora kumyaka ibicuruzwa byemewe."
+  },
+  {
+    "id": "finance.banking.039",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank will ask for proof of address if the address on your ID is not the address you use now.",
+    "kin": "",
+    "kin_draft": "Banki izasaba ibyemezo bya aderesi niba aderesi iri ku ndangamuntu yawe atari aderesi ukoresha ubu."
+  },
+  {
+    "id": "finance.banking.040",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "An account with no customer transaction for the period in the tariff guide is treated as dormant, and you reactivate it by visiting with your ID.",
+    "kin": "",
+    "kin_draft": "Konti idafite ibikorwa byabakiriya mugihe cyo kuyobora ibiciro bifatwa nkibisinziriye, hanyuma ukongera ukabikora usuye indangamuntu yawe."
+  },
+  {
+    "id": "finance.banking.041",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A monthly statement is sent by SMS or in the app, and a printed statement is available at the branch on request.",
+    "kin": "",
+    "kin_draft": "Itangazo rya buri kwezi ryoherezwa na SMS cyangwa muri porogaramu, kandi inyandiko yanditse iraboneka ku ishami ubisabye."
+  },
+  {
+    "id": "finance.banking.042",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Check the statement for payments you do not recognise, and report them within the number of days given in the terms.",
+    "kin": "",
+    "kin_draft": "Reba itangazo ryubwishyu utazi, hanyuma ubimenyeshe muminsi yiminsi yatanzwe mumagambo."
+  },
+  {
+    "id": "finance.banking.043",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A standing order sends a fixed amount to another account on the date you choose, until you cancel it in writing.",
+    "kin": "",
+    "kin_draft": "Iteka rihagaze ryohereza amafaranga ateganijwe kurindi konte kumunsi wahisemo, kugeza igihe uhagaritse wanditse."
+  },
+  {
+    "id": "finance.banking.044",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "You can stop a standing order before the next payment date, and a payment that has already been sent is not pulled back automatically.",
+    "kin": "",
+    "kin_draft": "Urashobora guhagarika itegeko rihagaze mbere yitariki yo kwishyura itaha, kandi ubwishyu bumaze koherezwa ntibusubizwa inyuma mu buryo bwikora."
+  },
+  {
+    "id": "finance.banking.045",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "ATM withdrawals are limited to the daily amount in the tariff guide, and you may ask for a lower limit.",
+    "kin": "",
+    "kin_draft": "Gukuramo ATM bigarukira kumafaranga ya buri munsi mubuyobozi bwibiciro, kandi urashobora gusaba imipaka ntarengwa."
+  },
+  {
+    "id": "finance.banking.046",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "If the ATM keeps your card, use the number on the back of the card, and do not accept help from a stranger at the machine.",
+    "kin": "",
+    "kin_draft": "Niba ATM ibitse ikarita yawe, koresha nimero inyuma yikarita, kandi ntukemere ubufasha bwumuntu utazi kumashini."
+  },
+  {
+    "id": "finance.banking.047",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Cover the keypad when you enter your PIN, and leave if someone stands close enough to see it.",
+    "kin": "",
+    "kin_draft": "Gupfuka kanda kuri enterineti iyo winjiye muri PIN yawe, hanyuma ugende niba umuntu ahagaze hafi kugirango ayibone."
+  },
+  {
+    "id": "finance.banking.048",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A cheque is valid for the period printed on it, and a post-dated cheque is not paid before that date.",
+    "kin": "",
+    "kin_draft": "Sheki ifite agaciro mugihe cyacapwe kuri yo, kandi cheque yanyuma itishyurwa mbere yiyo tariki."
+  },
+  {
+    "id": "finance.banking.049",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank may return a cheque that is unsigned, altered without your signature beside the change, or drawn without enough funds.",
+    "kin": "",
+    "kin_draft": "Banki irashobora gusubiza sheki idashyizweho umukono, yahinduwe nta mukono wawe kuruhande rwimpinduka, cyangwa yashushanijwe nta mafaranga ahagije."
+  },
+  {
+    "id": "finance.banking.050",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A stop on a cheque must be requested before the cheque is presented, and the bank will tell you if the request arrives too late.",
+    "kin": "",
+    "kin_draft": "Guhagarara kuri cheque bigomba gusabwa mbere yuko sheki itangwa, banki ikakubwira niba icyifuzo kigeze bitinze."
+  },
+  {
+    "id": "finance.banking.051",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A loan is assessed on your income, your existing debts, and the purpose of the borrowing.",
+    "kin": "",
+    "kin_draft": "Inguzanyo isuzumwa kubyo winjiza, imyenda yawe isanzwe, n'intego yo kuguza."
+  },
+  {
+    "id": "finance.banking.052",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A decision on a complete loan application is given within the number of working days stated on the form.",
+    "kin": "",
+    "kin_draft": "Icyemezo cyo gusaba inguzanyo cyuzuye gitangwa muminsi yimirimo yavuzwe kurupapuro."
+  },
+  {
+    "id": "finance.banking.053",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "If a loan is declined, the bank states the main reason and returns original documents you asked to have back.",
+    "kin": "",
+    "kin_draft": "Niba inguzanyo yanze, banki ivuga impamvu nyamukuru kandi igasubiza inyandiko zumwimerere wasabye gusubiza."
+  },
+  {
+    "id": "finance.banking.054",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A guarantor must pay the instalments if the borrower does not, so read the guarantee before you sign it.",
+    "kin": "",
+    "kin_draft": "Umwishingizi agomba kwishyura ibyiciro niba uwagurijwe atabikoze, soma rero garanti mbere yuko uyisinya."
+  },
+  {
+    "id": "finance.banking.055",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "You may ask for a schedule that shows how much of each instalment is interest and how much reduces the balance.",
+    "kin": "",
+    "kin_draft": "Urashobora gusaba ingengabihe yerekana ingano ya buri gice ari inyungu nuburyo bugabanya impirimbanyi."
+  },
+  {
+    "id": "finance.banking.056",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Early repayment is allowed, and the bank tells you whether a fee applies to your product.",
+    "kin": "",
+    "kin_draft": "Kwishura hakiri kare biremewe, kandi banki irakubwira niba amafaranga akoreshwa kubicuruzwa byawe."
+  },
+  {
+    "id": "finance.banking.057",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "If you will miss an instalment, contact the branch before the due date to ask about a short rearrangement.",
+    "kin": "",
+    "kin_draft": "Niba uzabura igice, hamagara ishami mbere yitariki yagenwe kugirango ubaze ibyerekeranye nigihe gito."
+  },
+  {
+    "id": "finance.banking.058",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Any rearrangement is put in writing, and a verbal promise at the counter is not enough.",
+    "kin": "",
+    "kin_draft": "Ivugurura iryo ariryo ryose rishyirwa mu nyandiko, kandi amasezerano mu magambo kuri comptoire ntabwo ahagije."
+  },
+  {
+    "id": "finance.banking.059",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank reports repayment behaviour to the credit bureau named in the contract.",
+    "kin": "",
+    "kin_draft": "Banki ivuga imyitwarire yo kwishyura ku biro by’inguzanyo byavuzwe mu masezerano."
+  },
+  {
+    "id": "finance.banking.060",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "You may ask that bureau for your report and for the correction of an error in it.",
+    "kin": "",
+    "kin_draft": "Urashobora gusaba ibyo biro kuri raporo yawe no gukosora amakosa arimo."
+  },
+  {
+    "id": "finance.banking.061",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Land offered as collateral is valued by a valuer the bank accepts, and you may be asked to insure it.",
+    "kin": "",
+    "kin_draft": "Ubutaka butangwa nkingwate buhabwa agaciro numubitsi banki yemera, kandi ushobora gusabwa kuyishingira."
+  },
+  {
+    "id": "finance.banking.062",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "If the bank holds your land title, it gives you a written acknowledgement.",
+    "kin": "",
+    "kin_draft": "Niba banki ifite uburenganzira bwubutaka, iguha icyemezo cyanditse."
+  },
+  {
+    "id": "finance.banking.063",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "When the loan is fully repaid, the bank releases the collateral and gives you a clearance letter.",
+    "kin": "",
+    "kin_draft": "Iyo inguzanyo yishyuwe byuzuye, banki irekura ingwate ikaguha ibaruwa isaba."
+  },
+  {
+    "id": "finance.banking.064",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A business loan can be paid out in stages as invoices for equipment are presented.",
+    "kin": "",
+    "kin_draft": "Inguzanyo yubucuruzi irashobora kwishyurwa mubyiciro nkuko inyemezabuguzi zibikoresho zitangwa."
+  },
+  {
+    "id": "finance.banking.065",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A loan to a savings group requires the group constitution, the list of members, and the minutes that authorise the borrowing.",
+    "kin": "",
+    "kin_draft": "Inguzanyo ku itsinda ryo kuzigama isaba itegeko nshinga ryitsinda, urutonde rwabanyamuryango, niminota yemerera kuguza."
+  },
+  {
+    "id": "finance.banking.066",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Money in a group account needs two signatures for a withdrawal.",
+    "kin": "",
+    "kin_draft": "Amafaranga muri konte yitsinda akeneye imikono ibiri yo kubikuza."
+  },
+  {
+    "id": "finance.banking.067",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The certificate for a fixed deposit shows the rate and the penalty for breaking the deposit early.",
+    "kin": "",
+    "kin_draft": "Icyemezo cyo kubitsa cyagenwe cyerekana igipimo nigihano cyo kumena inguzanyo hakiri kare."
+  },
+  {
+    "id": "finance.banking.068",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Interest on savings follows the balance and the period in the product sheet, and tax is deducted when the law requires it.",
+    "kin": "",
+    "kin_draft": "Inyungu ku kuzigama ikurikira amafaranga asigaye nigihe cyo kurupapuro rwibicuruzwa, kandi umusoro uvanwa mugihe amategeko abisabye."
+  },
+  {
+    "id": "finance.banking.069",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The tariff guide lists account fees, transfer fees, and ATM fees, and a copy is posted in the branch and in the app.",
+    "kin": "",
+    "kin_draft": "Agatabo gashinzwe ibiciro byerekana amafaranga ya konti, amafaranga yo kohereza, n'amafaranga ya ATM, kandi kopi ishyirwa ku ishami no muri porogaramu."
+  },
+  {
+    "id": "finance.banking.070",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank notifies you before it increases a fee that was disclosed as variable.",
+    "kin": "",
+    "kin_draft": "Banki irakumenyesha mbere yo kongera amafaranga yagaragaye nkimpinduka."
+  },
+  {
+    "id": "finance.banking.071",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Foreign-currency accounts are offered in the currencies the branch lists, and a cash deposit in those currencies follows the rules on the source of the funds.",
+    "kin": "",
+    "kin_draft": "Konti y’amahanga-itangwa mumafaranga urutonde rwishami, kandi kubitsa amafaranga muri ayo mafranga bikurikiza amategeko ku nkomoko yinkunga."
+  },
+  {
+    "id": "finance.banking.072",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "An international transfer needs the recipient's name, account number, bank, and the code the form asks for, and a mistake can delay the money.",
+    "kin": "",
+    "kin_draft": "Ihererekanyabubasha mpuzamahanga rikeneye izina ryuwahawe, nimero ya konti, banki, hamwe na kode ifishi isaba, kandi ikosa rishobora gutinza amafaranga."
+  },
+  {
+    "id": "finance.banking.073",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The exchange rate on a transfer is the rate when the bank processes it, unless a rate was agreed in writing.",
+    "kin": "",
+    "kin_draft": "Igipimo cy’ivunjisha ku ihererekanyabubasha ni igipimo iyo banki itunganije, keretse niba igipimo cyumvikanyweho mu nyandiko."
+  },
+  {
+    "id": "finance.banking.074",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "At a registered bank agent you can deposit and withdraw, and the agent gives you a receipt for every transaction.",
+    "kin": "",
+    "kin_draft": "Ku mukozi wa banki wiyandikishije urashobora kubitsa no kubikuza, kandi umukozi aguha inyemezabwishyu kuri buri gikorwa."
+  },
+  {
+    "id": "finance.banking.075",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Count the cash before you leave the agent, because a shortage is harder to correct afterwards.",
+    "kin": "",
+    "kin_draft": "Kubara amafaranga mbere yuko uva muri agent, kuko kubura biragoye gukosora nyuma."
+  },
+  {
+    "id": "finance.banking.076",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank will not send someone to your home to collect your PIN or your card.",
+    "kin": "",
+    "kin_draft": "Banki ntabwo izohereza umuntu murugo rwawe gukusanya PIN cyangwa ikarita yawe."
+  },
+  {
+    "id": "finance.banking.077",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A member of staff who visits a business customer carries a staff card, and you may call the branch to confirm the visit.",
+    "kin": "",
+    "kin_draft": "Umwe mu bakozi basuye umukiriya wubucuruzi yitwaje ikarita y abakozi, urashobora guhamagara ishami kugirango wemeze uruzinduko."
+  },
+  {
+    "id": "finance.banking.078",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "If your signature has changed, update it at the branch and bring the ID you used to open the account.",
+    "kin": "",
+    "kin_draft": "Niba umukono wawe wahindutse, vugurura ku ishami hanyuma uzane indangamuntu wakoresheje kugirango ufungure konti."
+  },
+  {
+    "id": "finance.banking.079",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A power of attorney is accepted only in the form the bank has approved.",
+    "kin": "",
+    "kin_draft": "Ububasha bwemerwa gusa muburyo banki yemeye."
+  },
+  {
+    "id": "finance.banking.080",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "When the sole holder of an account dies, the branch freezes the account and explains which documents the family must bring.",
+    "kin": "",
+    "kin_draft": "Iyo ufite konti wenyine apfuye, ishami rihagarika konti kandi risobanura inyandiko umuryango ugomba kuzana."
+  },
+  {
+    "id": "finance.banking.081",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A complaint is acknowledged with a reference number, and the bank answers in writing within the period in the consumer-protection rules.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.082",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "If you are not satisfied with that answer, you may take the complaint to the National Bank of Rwanda through the channel it publishes.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.083",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Eligible deposits are protected up to the limit published by the deposit guarantee fund.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.084",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "That protection does not cover every investment product, and staff will tell you which products are outside the scheme.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.085",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Do not write your PIN on the card or keep it with the card.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.086",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A replacement card is issued after the lost card has been blocked, and the new card has a new number.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.087",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Online banking is activated after you have confirmed your phone number.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.088",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "Log out of the app on a shared phone, and do not store the password in the phone's notes.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.089",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A transfer that is still pending can sometimes be recalled, and a transfer the other bank has already credited cannot.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.090",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A salary-advance arrangement for an employer's staff is governed by a separate agreement with that employer.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.091",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A savings account does not have an automatic overdraft, and a payment that would take the balance below zero is declined.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.092",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A current account may have an arranged overdraft with a limit and a rate stated in the offer letter.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.093",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "An unarranged overdraft costs more, so move money in before a debit is presented if you can.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.094",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A balance certificate for a visa or a tender is addressed to the institution you name, and the fee is in the tariff guide.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.095",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The bank does not hand that certificate to a person who is not authorised on the account.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.096",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A large cash deposit may have to be reported under the rules on money laundering, and the teller may ask where the money came from.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.097",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "You may walk away rather than answer, and the bank may refuse the deposit.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.098",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A closed account receives a closing statement, and any balance left is paid to you after fees that were already due.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.099",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "A closed account number is not given to a new customer.",
+    "kin": ""
+  },
+  {
+    "id": "finance.banking.100",
+    "domain": "finance",
+    "topic": "banking",
+    "en": "The phone number you updated today will be used for transaction alerts from now on.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.001",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Dial *182# to send money, pay bills or buy airtime.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.002",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You have received 15,000 RWF from Jean Bosco Habimana (078XXXXXXX). New balance: 47,500 RWF.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.003",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You have sent 10,000 RWF to Diane Uwase. Fee: 100 RWF. New balance: 23,400 RWF.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.004",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Transaction failed: insufficient balance.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.005",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Enter your PIN to confirm the payment.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.006",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You can withdraw cash from any registered agent.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.007",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your MoMo PIN has been changed successfully.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.008",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Never share your MoMo PIN with anyone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.009",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You bought electricity worth 5,000 RWF. Token: 1234-5678-9012-3456-7890. Units: 24.5 kWh.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.010",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your payment of 3,000 RWF to merchant code 123456 was successful.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.011",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Pay with MoMo Pay and enjoy zero fees on purchases.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.012",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Sent money to the wrong number? Contact customer care immediately for help.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.013",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your reversal request has been received and is being processed.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.014",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your account has been suspended. Please visit a service centre with your ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.015",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Airtel Money: you have received 2,000 RWF.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.016",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Send money directly from your phone to any bank account.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.017",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Save money and get a small loan with MoKash.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.018",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your MoKash loan of 20,000 RWF is due on 15/03. Repay on time to increase your limit.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.019",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Agents must not charge you extra fees for withdrawals.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.020",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "To check your balance, dial *182# and select My Account.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.021",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Pay your Mutuelle de Santé contribution with mobile money.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.022",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Register your SIM card with your own national ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.023",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You have reached your monthly transaction limit.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.024",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Scan the QR code to pay.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.025",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Pay your WASAC water bill using mobile money.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.026",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Pay school fees directly through mobile money using the student's code.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.027",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Do not leave your phone unlocked when someone else is using it.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.028",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Check the recipient's name before you send money.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.029",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Received 50,000 RWF from Bank of Kigali. Ref: 8834721.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.030",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Cash-out request: 30,000 RWF. Fee: 700 RWF. Approve with your PIN.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.031",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Buy a 1 GB internet bundle for 1,000 RWF.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.032",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your airtime balance is low. Borrow airtime now and pay it back later.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.033",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Pay your RRA taxes using mobile money and quote your declaration number.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.034",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your transfer to Airtel Money was successful.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.035",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Become a MoMo agent and earn commission on every transaction.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.036",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Your session expired because the menu was left open, so dial the code again to start a new one.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.037",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The name shown for that phone number is not the name you expected, so cancel and check the number before you send.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.038",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A payment marked pending has not yet reached the other wallet, so wait before you send the same payment again.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.039",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If a payment is still pending after the time stated in the message, call customer care with the transaction ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.040",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A reversal is possible only when the recipient has not already withdrawn or spent the money, and customer care will say if it has been declined.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.041",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Do not pay an agent a fee to attempt a reversal.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.042",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If the agent does not have enough float for this withdrawal, ask for another agent or wait until float is available.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.043",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You do not pay the agent any commission beyond the fee shown on your phone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.044",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Count the notes at the counter before you approve the withdrawal with your PIN.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.045",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Approve a withdrawal only when the amount on the screen matches the cash in front of you.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.046",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A cash-in is confirmed by SMS, and a handwritten note from the agent is not proof that the wallet was credited.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.047",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If you handed over cash and no SMS arrived, stay at the shop and call customer care before you leave.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.048",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A transfer that would take the wallet over its maximum balance will fail.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.049",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A new wallet has a lower daily sending limit, and the limit rises after full registration with your national ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.050",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A wallet registered to another person's ID can be closed, and the service centre explains what happens to the balance.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.051",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A forgotten PIN is reset at a service centre when you present your national ID, and it is not reset by phone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.052",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Customer-care staff will never ask you to read out a PIN or a one-time code.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.053",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A SIM swap is done only after the checks at the operator's shop, and you should refuse a swap you did not request.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.054",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If your phone is stolen, block the SIM and the wallet before you replace the phone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.055",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Money in a wallet is not the same product as a bank deposit, and the terms explain how it is safeguarded.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.056",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Moving money from the wallet to your bank, and back again, has a fee in each direction.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.057",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A transfer to a bank account needs the account number and the bank name, and it may arrive the next business day if you send it after the cut-off.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.058",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The confirmation screen shows the merchant's name, and you cancel if that name is wrong.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.059",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A merchant refund is started by the merchant and returns to the wallet you paid from.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.060",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Keep the SMS until you have the goods, because the merchant will ask for the transaction ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.061",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "For a QR payment, enter the amount yourself when the code does not contain one.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.062",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Do not scan a code that has been stuck over another code, and ask the merchant to display the code on a phone if the sticker looks wrong.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.063",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Electricity, water, and school-fee payments use the biller code or the student code on the invoice.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.064",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A wrong student code pays another student, so read the name on the screen before you confirm.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.065",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Enter an electricity token on the meter in the order it was sent.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.066",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If the meter rejects the token, compare the meter number you paid for with the number on the meter.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.067",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Airtime bought by mistake can sometimes be reversed within a short time, and customer care will say whether that time has passed.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.068",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A data bundle starts when you confirm it, and unused data expires on the date in the bundle description.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.069",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "An airtime advance has a fee, and it is taken from the next money that enters the wallet.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.070",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "While an advance is unpaid, outgoing transfers may be blocked if the product rules take the advance first.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.071",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A savings pocket inside the wallet earns the interest shown in the menu.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.072",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "That pocket is not a fixed deposit, and the rate can change after notice in the menu or by SMS.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.073",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Money collected for a wedding or a tontine and kept on one member's wallet is treated as that member's money by the operator.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.074",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The group should agree who holds it, and that person should keep the messages as the group's record.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.075",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A transfer sent to the wrong member of the group can be reversed only by that member or by customer care.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.076",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A transfer to the other mobile-money network uses the fee shown before you confirm, which differs from an on-network fee.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.077",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The recipient on the other network gets a message from their own operator, and your message is not their proof of payment.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.078",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Where an international transfer is offered, the amount the recipient will get is shown before you confirm.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.079",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The exchange rate on that screen is the rate that applies, and it is not changed after you approve.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.080",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If the network drops and you receive no success message, check that your balance is unchanged before you try again.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.081",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If the balance has fallen and there is no success message, call customer care with the time and the amount.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.082",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Keep your phone in your hand, and do not let an agent take it into a back room to finish the transaction.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.083",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Enter the PIN yourself, and refuse to tell it to the agent.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.084",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Only a service centre can raise your limits after checking your ID, and a small shop cannot do it over the phone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.085",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A tax payment uses the reference from the tax authority, and the confirmation message is part of your record.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.086",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A health-insurance payment should show the period it covers, and you should check that the period is the one you intended.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.087",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Instalments through the wallet exist only when the merchant's offer says so, and the dates appear before you accept.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.088",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A missed instalment on a phone or a solar kit can switch the device off until you pay, as the contract explains.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.089",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "If the product sends reminders, you receive one before an automatic deduction.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.090",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Cancel an automatic deduction in the menu or at the service centre before the next date.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.091",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A message that tells you to send money to a private number to unlock a prize is not from the operator.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.092",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Genuine messages use the sender name you already know, and a strange sender name is a reason to call the published customer-care number.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.093",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Never forward a one-time password to a caller, even if the caller claims to be from the bank or from mobile money.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.094",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "Recent transactions can be viewed in the menu, and a longer statement is requested at the service centre.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.095",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "A statement is given to the wallet holder after an identity check, not to a relative who comes alone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.096",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "When a family reports a death with the documents the operator requires, the wallet is frozen.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.097",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The operator then explains who may receive the balance and which documents that person must bring.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.098",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "An agent records cash received and cash paid out, and a difference at the end of the day is for the agent to reconcile.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.099",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "You may report an agent who charges extra fees or asks for PINs, and that agent can lose their registration.",
+    "kin": ""
+  },
+  {
+    "id": "finance.mobile_money.100",
+    "domain": "finance",
+    "topic": "mobile_money",
+    "en": "The receipt for this transaction should show the amount, the fee, the agent number, and the time.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.001",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Hi, did u receive the money I sent?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.002",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Pls send me 5k for transport, I'll pay u back tomorrow.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.003",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Mama, the school fees are due on Friday.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.004",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I'm at the agent but the network is down.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.005",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Call me when you get this.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.006",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Sorry, wrong number, pls send it back.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.007",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Ok, I've sent it. Check ur balance.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.008",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Can you lend me 20,000 until the end of the month?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.009",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The tontine meeting is tomorrow at 4pm, bring your contribution.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.010",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Has the buyer paid for the potatoes yet?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.011",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I'll send the rent on Monday, my salary is late.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.012",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Thx, received!",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.013",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "How much is transport to Huye?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.014",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Pls confirm the account number before I transfer.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.015",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Your cousin needs 50k for the hospital, can we help?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.016",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Don't send to that number, it's a scammer.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.017",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I lost my phone, pls block my momo.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.018",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Meet me at the bank at 10.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.019",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "We collected 120,000 for the wedding contribution.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.020",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Pay the electricity, the token has run out.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.021",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Did u buy the fertiliser? The price went up.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.022",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Happy birthday! I sent u something small.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.023",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The loan officer said they need a copy of ur ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.024",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Withdraw 10k and keep the rest.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.025",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Network is bad here, will call later.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.026",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I'm short by 3k, can u add?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.027",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The agent charged me 500 extra, is that normal?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.028",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Payday finally! Lunch is on me.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.029",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Remind me to pay the Mutuelle this week.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.030",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "OK see u tmrw.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.031",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Bro, the agent at the market has no float. Can you receive the money on your line instead?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.032",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I sent 8,500. Did the name show as Claudine before you check the amount?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.033",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The network died halfway. If it arrived twice, send one back.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.034",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Mama needs Mutuelle paid before Friday or they will not see the baby.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.035",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Please do not send cash with the bus driver. Put it on my mobile money.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.036",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The buyer paid half. I will send the rest after I leave Kimironko.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.037",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Your electricity token arrived on my phone by mistake. I will read it out so you can write it down.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.038",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Tontine is 4,000 this week, not 3,000. We agreed last month.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.039",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I am short 2,200 for the seeds. Can you add it, and I will return it on Sunday?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.040",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Do not answer that 079 number. They asked me for a PIN.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.041",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Salary is late again. I will pay the rent on Wednesday. Please tell the landlord.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.042",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The hospital wants the deposit today. I can put 30,000 if you put 20,000.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.043",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Dad's medicine is 12,400 at the pharmacy. I am there now.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.044",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Send it to Airtel, not to MTN. I changed lines last week.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.045",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I received 15,000 from a name I do not know. Was that you?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.046",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The agent charged me 1,000 to withdraw 10,000. I am still at the shop.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.047",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Please confirm that your ID name matches the account before I leave the bank.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.048",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The SACCO meeting moved to 6 p.m. because of the rain.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.049",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I bought the cement for 42,000. Your half is 21,000 whenever you can send it.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.050",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The school trip is 3,500 for each child, and both of ours are going.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.051",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Can you keep 50,000 for me until Monday? I will send it now.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.052",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Received. I will give Mama her 7,000 tonight.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.053",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Sorry, wrong person. Please send it back. I used an old number.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.054",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The meter is still dead after the token. I am calling the power company.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.055",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The fertiliser queue is long. If you are coming, bring the paper from the cooperative.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.056",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The potatoes went for 380 a kilo. Not much, but I took the price.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.057",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The buyer wants mobile money only. He will not pay cash at the farm.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.058",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I will be at Bank of Kigali in town at 9. Come with the stamp.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.059",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "They sent the child home because the shirt is torn, not because of fees.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.060",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The private-candidate exam fee is 10,000. I can pay it on Irembo if you send the full name.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.061",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Do not share that one-time code. Hang up.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.062",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The wedding list closes on Thursday. We have 80,000 of the 150,000.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.063",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I lent Eric 5,000 from the group box. He said he will repay on Friday.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.064",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The group money is on my line now. I will show the messages at the meeting.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.065",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Transport to Musanze tomorrow is 3,200. Should I book two seats?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.066",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I am in Huye until Sunday. Send a photo of the receipt. I cannot open the email.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.067",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The landlord says the balance is 18,000, and that includes water.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.068",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The water bill was higher because of a leak. I will show you the message from the water company.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.069",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Please buy porridge flour on your way. Two kilos is enough.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.070",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The medicine for the cow was 6,000. The vet has already left.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.071",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The insurer wants a photo of the damaged roof and the policy number.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.072",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I sent the photo. Tell me if it arrived.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.073",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The night guard needs 2,000 of airtime for the site phone.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.074",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The client paid the invoice. I will move your share once it leaves pending.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.075",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "It has been pending for an hour. I will call the number on their poster.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.076",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "If my line is off, use my wife's number. The name will show as Aline Uwimana.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.077",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I changed the SIM. The old number is dead, so do not send money there.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.078",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The bus to Kigali leaves at 2. If the money is not here I will miss it.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.079",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I have arrived. I will withdraw 20,000 and leave the rest.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.080",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The ATM kept my card. I am outside the Bank of Kigali branch at Nyabugogo.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.081",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "They said to come back tomorrow with my ID. Can you send 8,000 for tonight?",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.082",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Thanks, it arrived. I will repay you from the salary, not before that.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.083",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The small advance on the phone looks expensive. I will wait.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.084",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Do not take the airtime advance. The group can cover it.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.085",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The church offering can wait. Pay the nurse first.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.086",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The clinic receipt is in my bag. I will send 11,600 to match it.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.087",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Our cousin in Rubavu needs about 15,000 for transport home from the hospital.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.088",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I can send 10,000. Ask Patrick for the rest. He said he would help.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.089",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Patrick says he already sent to the old number. Tell him to check.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.090",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "We should write these debts down. Too many people have promised to repay this month.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.091",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Market day in Nyagatare is tomorrow. If you want beans, send the money before 8 a.m.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.092",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Beans are 900 a kilo here. Last month they were 750.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.093",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I will take 20 kilos if you send 18,000. I have nothing on the line for the fare back.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.094",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "The fare is on me. Just send the money for the beans.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.095",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Received 18,000. I am buying them now.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.096",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "One sack was wet, so I left it. I will return 1,800.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.097",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "Put that 1,800 with the tontine money so we do not lose track of it.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.098",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "See you at the sector office at noon. Bring the land papers and your ID.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.099",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "They want both spouses there. Do not come alone or we will queue for nothing.",
+    "kin": ""
+  },
+  {
+    "id": "finance.sms_informal.100",
+    "domain": "finance",
+    "topic": "sms_informal",
+    "en": "I will tell Chantal to leave work early.",
+    "kin": ""
+  }
+]

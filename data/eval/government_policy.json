@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "government_policy.notices.001",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Notice to the public: the sector office will be closed on Friday, 5 June, for staff training.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.002",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "All residents are reminded that Umuganda will take place on the last Saturday of the month from 8:00 a.m. to 11:00 a.m.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.003",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The deadline for declaring and paying property tax is 31 March.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.004",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Late payment of taxes will result in penalties and interest.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.005",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The Rwanda Revenue Authority informs all taxpayers that the e-tax system will be unavailable on Sunday from 6:00 a.m. to noon for maintenance.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.006",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Registration for the national examinations is now open for private candidates.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.007",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The National Electoral Commission invites all eligible citizens to check their names on the voter register.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.008",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Voter registration closes on 20 April.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.009",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Road closure: the Kigali–Musanze road will be closed for repairs between 9:00 p.m. and 5:00 a.m. for two weeks.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.010",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Residents of high-risk zones are advised to relocate before the rainy season.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.011",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The district invites qualified candidates to apply for the position of accountant.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.012",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Interested candidates should submit their applications through the e-recruitment portal no later than 15 September.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.013",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Only shortlisted candidates will be contacted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.014",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The public is warned against fraudsters who ask for money in exchange for jobs or services.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.015",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Government services on Irembo are paid for only through official channels; never send money to individuals.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.016",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "National ID registration for 16-year-olds will begin next Monday in all sectors.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.017",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Lost national ID cards can be replaced at the nearest NIDA office or online through Irembo.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.018",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The water supply will be interrupted in Kicukiro District on Thursday because of pipe repairs.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.019",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Electricity customers are reminded to buy prepaid tokens only from authorised vendors.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.020",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A public meeting will be held at the cell office to discuss security in the village.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.021",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Parents are reminded that the new school term starts on 12 January.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.022",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "School fees must be paid before students report to school.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.023",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The census will take place from 16 to 30 August; please welcome enumerators into your home.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.024",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "All motorcycle taxi riders must wear a helmet and provide one for their passenger.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.025",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Burning waste in residential areas is prohibited.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.026",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Plastic bags are banned in Rwanda.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.027",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Building without a permit is illegal, and the building may be demolished.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.028",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Residents are encouraged to register for Mutuelle de Santé for the new fiscal year before 30 June.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.029",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The President will address the nation on Tuesday evening.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.030",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The government has declared three days of national mourning.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.031",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The national commemoration period for the Genocide against the Tutsi begins on 7 April.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.032",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The results of the national examinations will be published on the NESA website.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.033",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Civil marriage ceremonies at the sector office take place every Thursday.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.034",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The Ministry of Infrastructure informs the public that a new bus route has opened between Nyabugogo and Kabuga.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.035",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Anyone with information about this crime should contact the nearest police station or call 112.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.036",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The sector office will issue birth certificates on Wednesday morning only, because the printers are being serviced for the rest of the week.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.037",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Residents who have not collected a national identity card should come to the cell office with the registration slip.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.038",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A mobile identification team will be at the sector office from 8 to 16 May for first registration and for replacements.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.039",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Report a lost identity card before you request a replacement, so that the old card can be blocked.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.040",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The second instalment of property tax is due on 30 June, and payment is made through the published tax channels.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.041",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "If you paid against the wrong assessment number, contact the Rwanda Revenue Authority with the payment message before you pay again.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.042",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The electronic tax portal will be closed on Saturday from 8:00 p.m. until Sunday at 6:00 a.m.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.043",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Market fees for this quarter are paid at the district cashier or with the code posted at the market gate.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.044",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A trader who has not paid the market fee by the 10th of the month may be refused a stall the following week.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.045",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The district council will discuss the draft budget in an open meeting on 12 May at the district hall, starting at 9:00 a.m.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.046",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Written comments on the draft budget may be left at the sector office until 5 May.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.047",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Recruitment of primary-school teachers is open, and applications go through the electronic portal by 28 May.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.048",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "An application handed to an individual member of staff will not be accepted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.049",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Names of shortlisted candidates will be published on the district website, and no fee is charged at any stage.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.050",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Nobody on the selection panel is authorised to take money in exchange for a place on the shortlist.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.051",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Children who missed routine vaccines can receive them at the cell office on Tuesday from 9:00 a.m. to 1:00 p.m.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.052",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Bring the child's vaccination card and the mother's identification to that session.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.053",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Water will be off on Thursday from 9:00 a.m. to 4:00 p.m. in the sectors named on the list at the office, because a pipe is being replaced.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.054",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Please store drinking and cooking water before that interruption.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.055",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Power in the trading centre will be cut on Sunday between 6:00 a.m. and noon for maintenance.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.056",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Heavy trucks cannot use the road from the sector office to the health centre from 20 May, while the bridge is repaired.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.057",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Light vehicles may follow the signed diversion through the neighbouring cell.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.058",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Motorcycle riders must slow down at the works and follow the flagmen.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.059",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Waste collection moves to Friday this week because Thursday is a public holiday.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.060",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Put household waste at the collection point by 7:00 a.m., and do not leave it there the night before.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.061",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Burning rubbish, including plastic, is still prohibited, and a complaint can be made at the cell office.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.062",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Keep dogs tied or inside the compound during the rabies vaccination on 18 May.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.063",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The veterinary team will vaccinate dogs free of charge at the places the village leader announces.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.064",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Voter registration closes on the published date, and it is done at the cell office.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.065",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Bring your national identity card, and check the spelling of your name before you leave the desk.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.066",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Nomination files for candidates are received at the district office during working hours, and an incomplete file is returned.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.067",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Campaign posters may be put up only in the places the district has designated.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.068",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Loudspeakers still stop at the hour the district has set, including during the campaign.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.069",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Candidates from this sector sit national examinations at the school named on the registration slip.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.070",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The examination-centre gate opens at 7:00 a.m., and a candidate who is late follows the rule in the examination instructions.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.071",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Marriages will not be registered on the days the staff are serving at the mobile court.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.072",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Couples already booked for 14 June should come on 21 June at the same time, and they do not need a new booking.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.073",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Collection of land titles for the villages named on the notice starts on Monday, and owners bring a national identity card.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.074",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A person collecting a title for someone else brings a signed authorisation and a copy of that person's identity card.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.075",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The district land office hears boundary complaints on the first Monday of each month.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.076",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Both neighbours should attend, and each should bring any papers they hold for the parcels.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.077",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A building permit already submitted will be decided within the time written on the acknowledgement.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.078",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Work that starts before the permit is issued can be stopped by the inspector.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.079",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The one-stop centre will not take new construction files on Friday afternoon because of a training session.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.080",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Boarding scholarships are announced on the district noticeboard and on the website, and forms are available at the sector office.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.081",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The date on the scholarship notice is the deadline, even if another date is circulating on social media.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.082",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The tender for school desks is on the procurement portal, and a bid left at a personal office will not be opened.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.083",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Bid opening is public and will be held at the district hall at the time printed in the tender notice.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.084",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "People in the cells along the river should move livestock to higher ground tonight because the water is rising.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.085",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The school will be used as a temporary shelter if the river reaches the mark set by the disaster team.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.086",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Listen for the megaphone, and do not wait for a phone call if you are already in a marked risk area.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.087",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The commemoration march in this sector will pause traffic for about one hour, and the programme is posted at the cell offices.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.088",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Drivers follow the police diversion and do not enter the closed section.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.089",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "This month's community work includes clearing the drains along the main path, and residents should bring a hoe or a machete.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.090",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The village leader records attendance, and a resident who cannot come for a valid reason informs the leader beforehand.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.091",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Households are asked to bring children under five to nutrition screening at the health centre on Friday morning.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.092",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Screening is free, and children should come with the growth card.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.093",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A meeting to explain the new water tariff will be held at the cell office on Monday at 4:00 p.m.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.094",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "The tariff itself is already set by the published decision, and the meeting is only to explain it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.095",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Summonses for the mobile court are delivered by the village leader, and the person who receives one should sign for it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.096",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "A person who cannot attend should tell the court clerk before the sitting.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.097",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Complaints about services can be made on the district number printed on this notice.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.098",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "During the census, the office stays open until 6:00 p.m., and enumerators carry a badge.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.099",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "Anyone who pretends to be an enumerator and asks for money should be reported to the police on 112.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.notices.100",
+    "domain": "government_policy",
+    "topic": "notices",
+    "en": "This notice replaces the notice of 2 May on the same subject, and the dates above are the ones to follow.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.001",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "This agreement is entered into between the seller and the buyer on the date indicated below.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.002",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The tenant shall pay the rent no later than the fifth day of each month.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.003",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Either party may terminate this contract by giving thirty days' written notice.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.004",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Any dispute arising from this contract shall first be settled amicably; failing that, it shall be referred to the competent court.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.005",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The employee is entitled to eighteen working days of annual leave.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.006",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The probation period shall not exceed six months.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.007",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Every person has the right to own private property, individually or jointly with others.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.008",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The landowner must register the land with the competent authority.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.009",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A person who causes damage to another is obliged to repair it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.010",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "This law comes into force on the day of its publication in the Official Gazette of the Republic of Rwanda.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.011",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "All prior provisions contrary to this law are hereby repealed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.012",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Any person who commits the offence of corruption is liable to imprisonment of not less than five years and not more than seven years.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.013",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The applicant must provide proof of residence issued by the executive secretary of the cell.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.014",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The power of attorney must be signed in the presence of a notary.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.015",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A copy of the judgment shall be served on both parties.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.016",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The appeal must be filed within thirty days of the date on which the judgment was pronounced.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.017",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Abunzi committees are responsible for mediating disputes at cell and sector level.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.018",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The inheritance shall be shared equally among all children, without discrimination between boys and girls.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.019",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The spouses shall jointly manage the household property.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.020",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A child born outside marriage has the same rights as a child born within marriage.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.021",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The minutes of the meeting must be signed by the chairperson and the secretary.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.022",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The company shall keep its accounting records for at least ten years.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.023",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The minimum age for employment is sixteen years.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.024",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Personal data shall be processed lawfully, fairly and transparently.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.025",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Please find attached the documents requested in your letter of 3 May.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.026",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "I am writing to request a certificate of residence in order to open a bank account.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.027",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Your request has been reviewed and approved.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.028",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "We regret to inform you that your application did not meet the requirements.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.029",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Done at Kigali on 20 October.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.030",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The Executive Secretary of the Sector",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.031",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "This contract is written in English, and a Kinyarwanda copy has the same effect when both parties have signed both copies.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.032",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The buyer pays in the instalments listed in the schedule, and a late instalment allows the seller to give the notice this contract describes.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.033",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Ownership of the goods passes when the full price has been received and the goods have been handed over.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.034",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The seller states that the goods are free of any debt that would block the sale.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.035",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "If the goods are damaged before handover, the seller tells the buyer at once, and the parties agree whether to replace the goods or to end the contract.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.036",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The deposit is deducted from the price, and it is kept or returned only on the conditions written here.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.037",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A change to this contract is valid only when both parties have signed it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.038",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The remaining obligations bind the heirs of each party.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.039",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A notice under this contract is delivered by hand against a signature, or sent to the address each party has given.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.040",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "An ordinary phone message is not a valid notice unless this contract says that messages are accepted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.041",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The tenant uses the house as a family home and does not sublet it without the landlord's written consent.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.042",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The tenant reports damage within seven days, and the landlord repairs damage that the tenant did not cause by misuse.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.043",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The landlord enters for repairs at a time agreed with the tenant, except in an emergency such as a burst pipe.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.044",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "At the end of the tenancy the tenant returns the keys and leaves the house as it was at the start, apart from ordinary wear.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.045",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The inventory signed on the first day is the record of that condition.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.046",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A rent increase follows the notice period in this contract and the rules that apply to residential leases.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.047",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A receipt is given for every rent payment, and a mobile-money message is a receipt when it names the month being paid.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.048",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Wages are paid at the end of the month into the account the employee has named in writing.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.049",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Deductions from wages are limited to those the law allows and those the employee has authorised in writing.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.050",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The employee receives a written description of the job and the place of work before the first day.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.051",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Working hours are those in the internal rules, and overtime is agreed beforehand except in an emergency.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.052",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Sick leave is taken with a medical certificate when the internal rules require one.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.053",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Annual leave is requested in advance, and the employer may set the dates when the work requires it, after talking with the employee.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.054",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Either party may end this employment on a lawful reason and with the notice the labour rules require for this kind of contract.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.055",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Dismissal without notice is limited to the cases the labour rules list, and the employer writes down the facts relied on.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.056",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "When employment ends, the employee returns tools, badges, and documents that belong to the employer.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.057",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The employer issues a certificate of service showing the dates worked and the position held.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.058",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A probation report is written before probation ends, and the employee may comment on it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.059",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Workplace rules are posted where staff can read them, and a new rule is explained before it is applied.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.060",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The staff representative is given time to carry out the duties the labour rules assign to that role.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.061",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "An accident at work is entered in the register the same day and reported to the insurer within the time the policy states.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.062",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The employee follows the safety instructions, and the employer provides the protective equipment the work requires.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.063",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The employer does not deduct the cost of required protective equipment from wages.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.064",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "This power of attorney allows the named person to collect the certificate and to sign the acknowledgement, and it does not allow any sale of property.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.065",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "It ends on the date written here, or earlier if the person who gave it cancels it in writing.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.066",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A cancellation takes effect when the office that holds the file has received it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.067",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The applicant declares that the attached documents are genuine, and a false document can lead to refusal and to prosecution.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.068",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "An incomplete file is not turned away without a written note of what is missing.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.069",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The applicant has the number of days stated on that note to complete the file before it is closed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.070",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A refusal states the reason and the office where a review may be requested.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.071",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The time for that review runs from the day the applicant receives the decision.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.072",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "An appeal to a court is filed within the period set for that kind of decision, and this review does not replace the appeal unless the law says it does.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.073",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Before the Abunzi committee, the parties speak for themselves or through a representative they have chosen, and the committee records the result.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.074",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A settlement is written in a language the parties understand, and each party receives a copy.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.075",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "If there is no settlement, the committee issues a written decision that says where the matter may be taken next.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.076",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The land in this agreement is the parcel with the unique parcel identifier written here, and the seller states that the parties walked that parcel.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.077",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The seller will go with the buyer to the land office within fourteen days so that the transfer can be registered.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.078",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The party named in this agreement pays the registration costs.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.079",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A spouse who has a right in the land signs this agreement, and the notary will not accept a sale without that signature.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.080",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The notary reads the agreement aloud before anyone signs, and a party may ask for an explanation first.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.081",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Minutes of a cooperative assembly state how many members were present and whether that number is enough for the decisions taken.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.082",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A decision is valid if it was on the agenda sent out, or if every member present agrees to add it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.083",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The chairperson and the secretary sign the minutes, and a member may ask for a correction at the next meeting.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.084",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The cooperative keeps a register of members, a cash book, and its contracts for the period its rules require.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.085",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A member who leaves receives the share the rules provide, after debts owed to the cooperative have been deducted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.086",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The company appoints an accountant and shows the annual accounts to the partners as the company contract requires.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.087",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A partner who wishes to leave gives the notice the company contract requires and does not remove stock in place of a settlement.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.088",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The inheritance inventory lists the property and the debts known on the day it is made, and a missing item can be added when it is found.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.089",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Heirs sign the inventory or write their disagreement on it before the file is closed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.090",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A minor heir is represented by the person the law designates, and that person accounts for the property when the heir comes of age.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.091",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Guardianship of a child is recorded at the sector office with the documents the civil registry requires.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.092",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A change of name on a civil-status record requires the court or administrative decision that authorises it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.093",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The civil registrar gives a copy of an act to the person concerned, or to someone who brings an authorisation.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.094",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Staff do not read out civil-registry records to a caller who will not identify themselves.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.095",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "An employer who receives a medical certificate keeps it on the personnel file and does not discuss the diagnosis with colleagues who do not need it for their work.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.096",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "The notice attached to this form names the office responsible for the data and the reason the data are collected.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.097",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "You may ask that office to correct data that are wrong, and you may ask how long the file will be kept.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.098",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "A file that holds identity documents is kept locked, and copies that are no longer needed are destroyed rather than thrown into an open bin.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.099",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "Service of a court document is recorded with the date, the place, and the name of the person who received it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.legal_admin.100",
+    "domain": "government_policy",
+    "topic": "legal_admin",
+    "en": "If that person cannot be found, the server follows the method in the court rules and reports what was done.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.001",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The national budget is presented to Parliament and published so that citizens can see how public money is allocated.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.002",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Taxes collected by the Rwanda Revenue Authority pay for public services such as schools, roads and health facilities.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.003",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A citizen may request information held by a public institution, within the limits set by the access-to-information rules.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.004",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Public servants must declare their assets as required and must not use public office for private gain.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.005",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A person who reports corruption in good faith should be protected against retaliation.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.006",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A service on Irembo is official only when the fee is paid through the channel published for that service.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.007",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Local government is organised into provinces, districts, sectors, cells and villages.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.008",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The district council adopts the district development plan and oversees its implementation.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.009",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Residents take part in Umuganda, the monthly community work held on the last Saturday of the month.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.010",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Households are placed in Ubudehe categories so that social support reaches the households that need it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.011",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Mutuelle de Santé is the community-based insurance scheme used to pay for care at public health facilities.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.012",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A transfer of land is complete only after the new owner is recorded in the land registry.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.013",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A major project must be checked for its effect on land, water and nearby communities before it is approved.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.014",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Single-use plastic bags are prohibited, and businesses must pack goods in materials that are allowed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.015",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Laws and regulations are made public by publication in the Official Gazette.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.016",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Parliament debates a draft law before that law can be adopted and published.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.017",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Decentralisation places day-to-day public services at district, sector and cell level.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.018",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Public contracts above the set threshold must be advertised, and the award should be open to eligible bidders.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.019",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A bidder who disagrees with a procurement decision may submit a complaint within the time allowed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.020",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Social protection programmes give priority to households in the lower Ubudehe categories.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.021",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Under the Girinka programme, an eligible household may receive a cow and must care for it under the stated conditions.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.022",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "National identification is issued by NIDA, and a national identity card is required for many public services.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.023",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Births, marriages and deaths are registered at the sector office within the period set for each event.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.024",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The national development strategy sets targets for growth, jobs and access to basic services.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.025",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Women and men are entitled to equal opportunity in education, employment and public life.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.026",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A public institution must provide its services without discrimination by origin, religion, sex or disability.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.027",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Personal data collected by a public institution may be used only for the purpose for which it was collected.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.028",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A complaint about a public service can be filed at the institution or through the channel published on Irembo.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.029",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "When the authorities issue an alert for flooding or landslides, residents should follow the instruction to move.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.030",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Every budget agency must submit its annual plan by the date set by the Ministry of Finance.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.031",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Imihigo are the performance contracts in which a public institution states the results it will deliver that year.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.032",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A regulation takes effect on the date it states or, if it states no date, on the date of its publication in the Official Gazette.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.033",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Every public institution publishes a citizen's charter that states each service, the documents required, the fee, and the time in which the service should be completed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.034",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "When a service takes longer than the charter states, the user is entitled to an explanation and, where the charter provides it, to a complaint.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.035",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Fees are those in the published tariff, and a receipt is issued for every payment.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.036",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Staff do not ask for an informal payment to speed a file up, and a user who is asked reports it through the channel on the charter.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.037",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A one-stop centre brings related services together so that a birth, for example, does not require visits to several offices.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.038",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A person who cannot use the online form can still be served at the sector office.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.039",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Help with an online form at the sector office is free, and the officer does not keep the citizen's password.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.040",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Documents meant for the general public are published in a form that can be read on a basic phone.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.041",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "After a law is published, it is explained in plain language, and that explanation does not replace the text in the Official Gazette.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.042",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A consultation on a draft policy is announced in advance, and comments received by the deadline are recorded.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.043",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The final policy says briefly which main comments were accepted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.044",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Annual plans show how an institution's work supports the national development targets.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.045",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Performance contracts are signed at the start of the year and reviewed at the end against the targets, not only against the activities.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.046",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "An institution that misses a target explains why and states the corrective action.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.047",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The Auditor General's report is public, and each institution named in it reports how it will correct the findings.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.048",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A recommendation repeated from the previous year is treated as a priority by the institution's management.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.049",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Public money is spent for the purpose voted in the budget, and a move between budget lines follows the rules of the Ministry of Finance.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.050",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The chief budget manager is responsible for the controls in that institution.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.051",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Procurement plans are published so that suppliers can see what the institution expects to buy.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.052",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A direct purchase is used only in the cases the procurement rules allow, and the reason is written on the file.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.053",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Bids are evaluated on the criteria in the tender document, and criteria are not added after the bids have been opened.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.054",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A member of a tender committee who has a family or a financial link to a bidder steps out of that evaluation.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.055",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A public contract forbids corruption, and a proven breach can end the contract.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.056",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "For a large contract, a bidding company may be required to name its real owners under the rules for that tender.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.057",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Revenue collected by a district is entered in the district budget and reported to the council.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.058",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Money collected at cell or sector level is transferred and recorded as the financial procedure requires, and it is not held in cash longer than that procedure allows.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.059",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The council receives a quarterly report on budget execution and may question the executive committee on it.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.060",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Citizens may attend council meetings that are declared open, and the minutes of those meetings are posted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.061",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A closed session is limited to matters the law allows to be closed, such as a disciplinary case.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.062",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A village leader records a decision that affects the whole village, and a resident may ask to see a decision about a community obligation.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.063",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Lists for social support are read out or posted so that a household can challenge an omission before the list is confirmed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.064",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A challenge is decided on the published criteria for that programme.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.065",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A household's socio-economic category is reviewed when its situation has changed, using the process the local government has announced.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.066",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The household is told its category and where to complain if it considers the category wrong.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.067",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Programmes that use the categories apply the latest confirmed category.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.068",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "People with disabilities reach public offices through the measures in the building and service standards, including priority in a queue when the standard says so.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.069",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "When the material exists, information is provided in a form a person with a visual or a hearing impairment can use, if the office was asked in advance.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.070",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Sign-language interpretation at a public meeting is arranged when the organisers were notified within the time stated on the meeting notice.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.071",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Gender-based violence is handled as a crime and as a protection matter, and the person harmed is directed to investigation and health services without being told to reconcile first.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.072",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A public servant who receives such a report records it and refers it the same day along the pathway the district has adopted.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.073",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Services on that pathway do not charge the person harmed an informal fee.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.074",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The steps of a criminal case, including the transfer of a file from the police to the prosecution, are explained in language a victim can follow.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.075",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Pre-trial detention stays within the limits the law sets, and the family is told where the person is held.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.076",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Legal aid is available to people who meet the published means test, and the application is made at the office named on the legal-aid notice.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.077",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Court decisions of public interest are available under the judiciary's rules on publication.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.078",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Mediation is encouraged for civil disputes the law allows to be settled that way, and a settlement is voluntary.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.079",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A person who is stopped by the police may ask for the reason.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.080",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A complaint about police conduct is filed with the professional-standards body named on the police notice, and filing it does not require a payment.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.081",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A community safety meeting can identify local problems, and it does not replace the formal investigation of a crime.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.082",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "An environmental permit is refused or given with conditions when the assessment finds harm that cannot be reduced enough.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.083",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "The public may comment on an environmental impact assessment during the period stated in the notice.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.084",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A wetland or a forest that is protected is not allocated for building on the strength of an informal local agreement.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.085",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "District plans for a changing climate include drainage, tree cover, and housing placed away from known flood paths.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.086",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "New settlement is not authorised in a zone the disaster authority has marked as high risk, and households already there are told about the relocation plan.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.087",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "When relocation assistance is offered, it is described in writing, including what the household will receive and what it must do.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.088",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A farmer who is refused a subsidy or an insurance support payment is told which published condition was not met.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.089",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Subsidised inputs are redeemed through registered suppliers and the system the ministry has named, and a supplier who charges above the set price can be removed from the list.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.090",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Advice from a public extension officer is free to receive, and the officer does not sell the inputs they are employed to explain.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.091",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A youth employment programme publishes who may apply, how people are selected, and what training or allowance is provided.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.092",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A trainee allowance is paid for the days the rules recognise, and attendance is recorded.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.093",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Public posts are advertised, and an acting appointment that runs beyond the period the public-service rules allow is either regularised or ended.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.094",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Promotion follows the performance record and the qualification the post requires.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.095",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Outside work is declared when the rules require it, and work that conflicts with the public post is not allowed.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.096",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Official travel is authorised in advance, and expenses are claimed with receipts and at the rates in the finance instruction.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.097",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A public vehicle and public fuel are for official work, and a private journey is recorded and paid for as the instruction requires.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.098",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "Decisions, contracts, and financial records are kept for the period the archives rules set, and they are not destroyed because an office is moving.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.099",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "A request for information is answered within the period the access-to-information rules set, and a refusal names the exception it relies on.",
+    "kin": ""
+  },
+  {
+    "id": "government_policy.policy.100",
+    "domain": "government_policy",
+    "topic": "policy",
+    "en": "When the information is already published, the reply points to the specific place where the document can be found.",
+    "kin": ""
+  }
+]
