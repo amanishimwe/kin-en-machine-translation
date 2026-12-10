@@ -1,0 +1,1200 @@
+{"id": "health.patient_info.001", "hyp": "Jya ujyana akapa kabiri ku munsi nyuma y'iminsi irindwi uri burye."}
+{"id": "health.patient_info.002", "hyp": "Ntukareke gufata izo nsyo, kabone n'iyo waba utangiye kumva uguwe neza."}
+{"id": "health.patient_info.003", "hyp": "Ubwo buryo bushobora gutuma wumva umeze nk'uwataye umutwe, bityo rero, ntufate imodoka nyuma yo kuyitwara."}
+{"id": "health.patient_info.004", "hyp": "Jya wirinda imiti yose."}
+{"id": "health.patient_info.005", "hyp": "Kubera ko umuvuduko w'amaraso wawe uruta uw'ibintu bisanzwe, tuzawusuzuma mu cyumweru cyakurikiyeho."}
+{"id": "health.patient_info.006", "hyp": "Jya urya amazi meza kandi uruhuke mu rugo iminsi itatu."}
+{"id": "health.patient_info.007", "hyp": "Iyo umuriro umaze iminsi irenga ibiri, ugaruka mu mavuriro y'ubuzima."}
+{"id": "health.patient_info.008", "hyp": "Urarwaye malariya, kandi iyo ndwara izamara iminsi itatu."}
+{"id": "health.patient_info.009", "hyp": "< > < / > ni A Birebire - Ibisabwa, Na:, na."}
+{"id": "health.patient_info.010", "hyp": "Irinde kunywa inzoga nyinshi no kurya imboga nyinshi, kurya inyama n'ibindi bintu byose."}
+{"id": "health.patient_info.011", "hyp": "Ni ibisanzwe ko ibigeragezo uhura na byo biba ari ibisanzwe."}
+{"id": "health.patient_info.012", "hyp": "Muganga azasobanura ingaruka z'ikigeragezo cy'amaraso yawe mu gihe uzaba usubiye kumusura."}
+{"id": "health.patient_info.013", "hyp": "Abagore bafite ingeso yo kwangiza bagombye guterana nibura incuro enye zose."}
+{"id": "health.patient_info.014", "hyp": "Mu mezi atandatu ya mbere, abana bawe bamaze kubona ibyokurya n'amazi, ni bo bonyine bakugejejeho."}
+{"id": "health.patient_info.015", "hyp": "Jya ukaraba intoki ukoresheje isabune mbere yo kugaburira umwana wawe."}
+{"id": "health.patient_info.016", "hyp": "Mu bimenyetso bigaragaza ko umuntu yinangiye, harimo akanwa k'umurashi, kujugunya mu kanwa gake cyane, no kumva acitse intege."}
+{"id": "health.patient_info.017", "hyp": "Mu gace kamwe k'amazi meza, harimo n'uruvange rumwe rw'amazi meza, kandi ruyatanga mu tuntu duto."}
+{"id": "health.patient_info.018", "hyp": "Jya ukoresha igihe cyawe cyose kugira ngo wirinde ubwiyandarike n'izindi ndwara zandurira mu myanya ndangagitsina."}
+{"id": "health.patient_info.019", "hyp": "Ariko kandi, buri munsi ujye uba uri kumwe na bo, kandi buri munsi ubane neza n'abandi."}
+{"id": "health.patient_info.020", "hyp": "Jya ubwira uwakuvura niba hari imiti urwaye."}
+{"id": "health.patient_info.021", "hyp": "Ushobora kuba ufite ububabare runaka, aho ya mayikomu yamaze iminsi ibiri cyangwa ibiri."}
+{"id": "health.patient_info.022", "hyp": "Uramutse umaze amezi atandatu wujuje burundu imiti, ushobora gukira indwara y'ubutare."}
+{"id": "health.patient_info.023", "hyp": "Kugira ngo umuntu abone ko ibyumweru bibiri bya nyuma by'ubuzima bw'umuntu byagombye gushubikanwa mu kigo cy'ubuzima."}
+{"id": "health.patient_info.024", "hyp": "Uburere bw'umwana wawe buri munsi y'imyaka ye."}
+{"id": "health.patient_info.025", "hyp": "Jya uha umwana wawe ibyokurya bishyize mu gaciro bikubiyemo amagi, amata, imbuto n'imboga."}
+{"id": "health.patient_info.026", "hyp": "Ntugahe abana ubuzima bwiza mu gihe cy'imyaka itandatu."}
+{"id": "health.patient_info.027", "hyp": "Nyuma y'icyo gikorwa, ujye ukomeza kugira isuku kandi ucume."}
+{"id": "health.patient_info.028", "hyp": "Jya ufata igihe gihagije buri minsi ibiri, cyangwa vuba niba ucishijwe bugufi."}
+{"id": "health.patient_info.029", "hyp": "Jya uhita ugaruka uramutse ubonye indwara ikomeye, ububabare bukomeye cyangwa umuriro mwinshi."}
+{"id": "health.patient_info.030", "hyp": "Incuro nyinshi, iyo umuntu arwaye indwara ikomeye y'umutima nta bimenyetso afite, bityo ikaba igenda itahura buri gihe."}
+{"id": "health.patient_info.031", "hyp": "Indwara zo mu mutwe zogeye cyane kandi zishobora kuvurwa."}
+{"id": "health.patient_info.032", "hyp": "Niba umaze ibyumweru birenga bibiri wumva ubabaye cyangwa ufite ibyiringiro, ujye uganira n'umukozi w'inzobere mu by'ubuzima."}
+{"id": "health.patient_info.033", "hyp": "Gahunda z'umuryango zishobora kuboneka ku buntu mu gihe wita ku buzima bwawe."}
+{"id": "health.patient_info.034", "hyp": "Iryo hunda ririnda gutwita mu gihe cy'imyaka igera kuri itatu."}
+{"id": "health.patient_info.035", "hyp": "Indwara z'umutima zishobora gutera indwara z'umutima n'indwara z'umutima."}
+{"id": "health.patient_info.036", "hyp": "Uwo muforomo azakwereka uko wakoresha ishati mbere y'uko uva muri icyo cyumba."}
+{"id": "health.patient_info.037", "hyp": "Huza ibyo bisate by'icyuma umunsi umwe ufite ibyokurya, kandi ubikomeze ugeze aho birangiriye."}
+{"id": "health.patient_info.038", "hyp": "Ibyo ni byo bishishikaza umwana wawe, kandi ibipimisho biterwa n'ibipimo byanditswe kuri urwo rwego."}
+{"id": "health.patient_info.039", "hyp": "Niba uwo muti ugenda ukwirakwira cyangwa mu maso hanyu hagacuha, ujye uhagarika uwo muti maze ugaruke mu mavuriro yo muri iki gihe."}
+{"id": "health.patient_info.040", "hyp": "Mu minsi ibiri gusa, wagombaga kugaruka kugira ngo ushobore kumenya aho ikibazo cyawe kiri."}
+{"id": "health.patient_info.041", "hyp": "Icyo kigeragezo cya malariya cyari cyiza, bityo rero kikaba cyaratangiraga ibyo bisate kuri uwo mugoroba, maze bigarangiza buri kantu kose k'umubiri."}
+{"id": "health.patient_info.042", "hyp": "Icyo kigeragezo kibi cya malariya gisobanura, ni uko tuzashakisha indi mpamvu ituma umuriro uba mwinshi."}
+{"id": "health.patient_info.043", "hyp": "Jya ukora uko ushoboye umare iminota mike, maze ukoreshe ukuboko kw'umurashi mu gihe cy'iminota mike."}
+{"id": "health.patient_info.044", "hyp": "Ku bw'ibyo rero, nyuma ya buri kintu cyose cy'ubwiyandarike gishobora gutuma ucika intege, ujye unywa inzoga nyinshi."}
+{"id": "health.patient_info.045", "hyp": "Umwana wawe afite amata y'inka bihagije, kandi ntukeneye kongera amazi."}
+{"id": "health.patient_info.046", "hyp": "Mu byumweru bine bikurikiraho, uzasure umugenzi wawe mu gihe cy'ikiruhuko cy'iza bukuru, maze ujyane ikarita yawe ibyutsa irari ry'ibitsina."}
+{"id": "health.patient_info.047", "hyp": "Icyo gitabo kigaragaza neza ko inda ikura, kandi ko mu gihe cy'inzibacyuho bazasobanura intambwe zizakurikiraho."}
+{"id": "health.patient_info.048", "hyp": "Niba ufite inkovu ikomeye, ijisho rihundagaye ry'ibirenge, rigaruka kuri uwo munsi."}
+{"id": "health.patient_info.049", "hyp": "Muri iki gitondo, amaraso yawe arahanitse cyane, bityo tuzongera tuyasuzume."}
+{"id": "health.patient_info.050", "hyp": "i Ku i Igihe Buri munsi, na Kuzerutsa% O i in."}
+{"id": "health.patient_info.051", "hyp": "Isuzume rimwe mu cyumweru, maze urindikire umubare w'ako gatabo k'umuforomo."}
+{"id": "health.patient_info.052", "hyp": "Buri gitondo, amaraso aterwa n'amaraso, kabone n'iyo waba wumva umeze neza."}
+{"id": "health.patient_info.053", "hyp": "Jya urya umunyu mu byokurya byawe, kandi ujye ukoresha impigi cyangwa indimu aho kuwuka ibyokurya bya buri gihe."}
+{"id": "health.patient_info.054", "hyp": "Umwana wawe arwaye kanseri yo mu maraso, maze ibitonyanga bikamara iminsi itanu biramurakaza."}
+{"id": "health.patient_info.055", "hyp": "Ntugashyire ikintu icyo ari cyo cyose mu kanwa k'umuntu, keretse gusa icyihishe inyuma y'uwo muganga."}
+{"id": "health.patient_info.056", "hyp": "Iryo hunda rimara iminsi irindwi rishyirwa mu nda y'ijisho rihundagara."}
+{"id": "health.patient_info.057", "hyp": "Jya uhanga intoki imbere yawe, kandi ntukagirire undi muntu uwo ari we wese inama."}
+{"id": "health.patient_info.058", "hyp": "I iryinyo ryawe rigomba kuvanwaho, kandi nturye kugeza igihe rya rindi rishiriye."}
+{"id": "health.patient_info.059", "hyp": "Jya ubika akanwa kawe ukoresheje amazi meza nyuma yo kurya, kandi wirinde kunywa inzoga nyinshi muri iki gihe."}
+{"id": "health.patient_info.060", "hyp": "Kugira ngo intoki zawe zihore zikonje cyangwa zifite ibara ry'ubururu, zigomba kurarara, kandi guhita zigaruka."}
+{"id": "health.patient_info.061", "hyp": "Jya utemberana n'imbuni nk'uko umukinnyi w'iyo ndwara akugaragaza, kandi ushyire ibiro by'umukandara mu gihe wabwiwe gusa."}
+{"id": "health.patient_info.062", "hyp": "Mu minsi icumi, iyo ndwara izashira."}
+{"id": "health.patient_info.063", "hyp": "Iyo umwana afite ikibazo, ushobora gutuza mu gihe afite ikibazo."}
+{"id": "health.patient_info.064", "hyp": "Iyo umwana agarutse rimwe mu gihe afite ikimunogeye, arakanguka cyangwa akanga kunywa."}
+{"id": "health.patient_info.065", "hyp": "Iterambere rigaragaza ko umwana wawe afite ibiro, bityo nawe ukomeza kugaburirwa."}
+{"id": "health.patient_info.066", "hyp": "Jya uha umwana ibyokurya by'inyongera buri munsi mu gihe ukira, uretse no kumuha amata."}
+{"id": "health.patient_info.067", "hyp": "Ikigeragezo kiri bugaragaze niba ako gasimba gatyaye, n'ingaruka gaterwa n'iminsi ibiri."}
+{"id": "health.patient_info.068", "hyp": "Mu gihe utegereje ko izo ndabo ziyigeraho, ujye utwikira akanwa kawe mu gihe uryamye maze ukaryama mu cyumba kirimo umwuka mwiza."}
+{"id": "health.patient_info.069", "hyp": "Ikigeragezo cyo muri iki gihe cy'igerageza ni igerageza, kandi ingaruka nziza ni uko iyo umuntu ahuye n'ikigeragezo cya kabiri."}
+{"id": "health.patient_info.070", "hyp": "Kuva: i."}
+{"id": "health.patient_info.071", "hyp": "- Amezi, na i Itariki: Bya i Ibikurikira > ni ku."}
+{"id": "health.patient_info.072", "hyp": "Niba hashize igihe gito utangiye ubwo buryo, ujye ugerageza gutwara inda mbere y'uko ubura."}
+{"id": "health.patient_info.073", "hyp": "Inama yatanzwe n'uwo mwashakanye nta cyo izakumarira ku birebana n'uburyo bwo kwivuza."}
+{"id": "health.patient_info.074", "hyp": "Jya ufata imiti yo mu mutwe buri munsi, kandi ntugacike intege nubwo waba wumva umeze neza."}
+{"id": "health.patient_info.075", "hyp": "Kuruhuka, kurya buri gihe no kwirinda inzoga, bishobora gufasha uwo muti."}
+{"id": "health.patient_info.076", "hyp": "Muri iki gihe umwana wawe akeneye akazi ko kwita ku bana b'ingimbi n'abangavu, kandi mu mezi atandatu akurikiraho ni ko bigenda."}
+{"id": "health.patient_info.077", "hyp": "Akabumbano gakozwe mu ibumba gatya, gasya cyangwa kagashonga amazi, kandi muri iki gihe gatya kaba gahagije."}
+{"id": "health.patient_info.078", "hyp": "Tuzabara ku bitaro by'intara kubera ko iyo mimerere idashobora gukemuka mu buryo bwuzuye mu gihe cy'uburwayi."}
+{"id": "health.patient_info.079", "hyp": "Reka tuvuge ko uri kumwe nawe, maze tujye hanze mbere ya saa sita niba bishoboka."}
+{"id": "health.patient_info.080", "hyp": "Indanguru zigomba kuba ari urugero rwiza cyane muri iyo nkono, kandi inkovu zigomba guhongerwa."}
+{"id": "health.patient_info.081", "hyp": "Ntutegunyishe izo ngazi kugeza igihe ayo mavuriro aboneye ingaruka z'icyo kigeragezo."}
+{"id": "health.patient_info.082", "hyp": "Nyuma y'iminsi icumi ibyo bisate by'inyandiko za kera z'intoki z'Abakarisiti na nyuma y'aho birangiriye."}
+{"id": "health.patient_info.083", "hyp": "Jya ukomeza gutuma umwana agira ibyishimo kandi akagaburirwa kenshi, mu gihe umwana we akonje."}
+{"id": "health.patient_info.084", "hyp": "Muri iki gihe, umwana w'uruhinja yagombye kureba niba umuntu yahumeka vuba kurusha uko bisanzwe."}
+{"id": "health.patient_info.085", "hyp": "Uwo muganga yanditse ibimenyetso bigaragaza akaga kari ku ikarita yawe, kandi kimwe muri byo ni uko wagombye guhita ugaruka."}
+{"id": "health.patient_info.086", "hyp": "Nanone kandi, uwo mwashakanye yagombye gufatwa, cyangwa se indwara ishobora kongera kugaruka."}
+{"id": "health.patient_info.087", "hyp": "Mujye mureka imibonano mpuzabitsina cyangwa gukoresha imvugo ibyutsa irari ry'ibitsina, kugeza igihe mwembi mumariye kurangirira."}
+{"id": "health.patient_info.088", "hyp": "Iyo umuntu arwaye iyo ndwara akimara kurya, kandi ntugomba gufata ibintu byinshi by'umurimbo byanditswe aha ngaha."}
+{"id": "health.patient_info.089", "hyp": "Ntugahuruze uwo mubabaro hamwe n'ibindi bimera na byo birimo umuti."}
+{"id": "health.patient_info.090", "hyp": "Jya wishyira ahantu hatuje, ujugunye urushinge imbere ya buri sogonda maze ujugunye ibisigaye nyuma y'aho."}
+{"id": "health.patient_info.091", "hyp": "Ku Dogere, Twebwe Kugenzura Nanone Nyuma i Itangira."}
+{"id": "health.patient_info.092", "hyp": "Jya urya amazi buri gihe, kandi urusheho kugaragaza imbuto niba ushobora kuzigura muri iki cyumweru."}
+{"id": "health.patient_info.093", "hyp": "Umwana wawe na we aterwa n'uko iyo usuye umwana wawe aba ari we umusura, kandi natwe dushobora kuwumuha mbere y'uko ujyayo."}
+{"id": "health.patient_info.094", "hyp": "Porogaramu y'ibanze y'ayo mafu n'amavuta muri uko kwezi, izaguha ifu n'amavuta kubera ko ukuboko k'umwana kuzaba kuri mu karere k'umuhondo."}
+{"id": "health.patient_info.095", "hyp": "Nimusubire mu murimo w'ubuhinzi buri byumweru bibiri, kugeza igihe urugendo rubera mu karere k'icyatsi."}
+{"id": "health.patient_info.096", "hyp": "Hari umuyobozi w'ikigo cy'i Stockholm watanze inama yo kujya kwa muganga, kandi wagombye kujya mu mavuriro y'ubuzima, mu gihe amasezerano aba buri gihe."}
+{"id": "health.patient_info.097", "hyp": "Mujye mutegura ivarisi iriho ikarita, imyenda myiza, n'ibindi bintu biri kuri ako kapa."}
+{"id": "health.patient_info.098", "hyp": "Iyo umwana amaze kuvuga uko byagenze, yagombye gushyira ku isanduku yawe maze mu gihe cy'isaha ya mbere ukayisya."}
+{"id": "health.patient_info.099", "hyp": "Uwo mwenda ugomba gukomeza kurangwa n'isuku n'inyenzi, kandi ntiwagombye kuwushyira mu bikorwa."}
+{"id": "health.patient_info.100", "hyp": "Niba umwana yumva atuje, ko agomba guhita agaburira, cyangwa akaba arwaye indwara yo kwiheba, ujye wigendera uwo munsi."}
+{"id": "health.clinic_instructions.001", "hyp": "Turagutera inkunga yo kujya ujyana mu mugi wa Mutuelle de Santé ikarita buri gihe."}
+{"id": "health.clinic_instructions.002", "hyp": "Ntukarye cyangwa ngo unywe n'ikintu icyo ari cyo cyose nyuma y'ijoro mbere y'uko ubaga."}
+{"id": "health.clinic_instructions.003", "hyp": "ni Gufungura Kuva: 7: A M. M. M."}
+{"id": "health.clinic_instructions.004", "hyp": "Tegereza in i Umubare ni"}
+{"id": "health.clinic_instructions.005", "hyp": "Ibaruwa yawe igusha ku ngingo igira icyo ivuga ku meza yo kwakira abashyitsi."}
+{"id": "health.clinic_instructions.006", "hyp": "Hakurikiyeho gahunda y'iby'umwuka mu muryango ku itariki ya 14 Werurwe, saa 3: 30 za mu gitondo."}
+{"id": "health.clinic_instructions.007", "hyp": "Abana munsi y'imyaka itanu bagomba kujyana n'umubyeyi cyangwa umurinzi."}
+{"id": "health.clinic_instructions.008", "hyp": "Iyo dusuye amasaha y'ikirenga kuva ahagana mu mwaka wa 1400 kugeza ku wa saa kumi n'ebyiri za mu gitondo, kandi saa kumi n'ebyiri za mu gitondo turasura saa kumi n'ebyiri za mu gitondo."}
+{"id": "health.clinic_instructions.009", "hyp": "Umuntu umwe gusa ni we wemerewe kwihangana mu gihe runaka."}
+{"id": "health.clinic_instructions.010", "hyp": "Hindura Bidakora Akazina gato Telefone in i."}
+{"id": "health.clinic_instructions.011", "hyp": "a Urugero in iyi Na Garuka Kuri i"}
+{"id": "health.clinic_instructions.012", "hyp": "Ntukarye amasaha umunani mbere y'uko amaraso akugerageza."}
+{"id": "health.clinic_instructions.013", "hyp": "Abantu barwaye indwara y'umuriro cyangwa ikibunda, bagombye guhita bajya mu karere karimo indwara y'umwijima."}
+{"id": "health.clinic_instructions.014", "hyp": "Abantu ntibahembwa n'ubwishingizi bw'ubwishingizi bagomba kuriha amafaranga."}
+{"id": "health.clinic_instructions.015", "hyp": "Jya ushyira agatabo kawe k'ubuvuzi mu kaga, kandi ubijyane buri gihe."}
+{"id": "health.clinic_instructions.016", "hyp": "Buri wa Kabiri n'uwa kane w'abana bahabwa indulugensiya z'abana."}
+{"id": "health.clinic_instructions.017", "hyp": "Niba udashobora kugera kuri gahunda yawe, ujye uhamagara nibura umunsi umwe mbere y'igihe."}
+{"id": "health.clinic_instructions.018", "hyp": "Mu mizo ya mbere, hazabaho imanza z'akataraboneka."}
+{"id": "health.clinic_instructions.019", "hyp": "Mu gihe uri mu bitaro, ujye uhisha aho uri."}
+{"id": "health.clinic_instructions.020", "hyp": "IKIMENYETSO iyi Ifishi Mbere i"}
+{"id": "health.clinic_instructions.021", "hyp": "- ibisubizo Cyiteguye"}
+{"id": "health.clinic_instructions.022", "hyp": "Ushobora kongera kuzuza impapuro z'inzira mu mashyirahamwe ayo ari yo yose, akaba yemera ubwishingizi bw'ubwishingizi."}
+{"id": "health.clinic_instructions.023", "hyp": "Ntukavugire undi muti utabanje kubaza umuti."}
+{"id": "health.clinic_instructions.024", "hyp": "Jya uryama ku buriri maze ukureho ibintu byose by'icyuma, urugero nk'ubutare cyangwa imikandara."}
+{"id": "health.clinic_instructions.025", "hyp": "Utwo dukoko tuboneka ku wa Gatatu gusa."}
+{"id": "health.clinic_instructions.026", "hyp": "Ababyeyi b'abagore bagombye kugarukana n'abana babo mu byumweru bitandatu nyuma y'aho baviriye mu rugo."}
+{"id": "health.clinic_instructions.027", "hyp": "Herekana% S Igihugu: Ryari: Igerageza ibisubizo."}
+{"id": "health.clinic_instructions.028", "hyp": "Ku bw'ibyo, ujye ubigereranya na 912."}
+{"id": "health.clinic_instructions.029", "hyp": "Abantu bagiye mu bitaro byo mu ntara bagomba kuba barimukiyemo."}
+{"id": "health.clinic_instructions.030", "hyp": "iyi in i hagati 2. Na 8 Dogere"}
+{"id": "health.clinic_instructions.031", "hyp": "Mu gihe abantu baba bafite iminota itanu, ni bwo baza ku kibuga cy'indege cyo mu bwoko bwa viologie."}
+{"id": "health.clinic_instructions.032", "hyp": "Abakozi bafite ibibazo by'uburwayi bazagusura iwawe kugira ngo bakomeze kuvurwa."}
+{"id": "health.clinic_instructions.033", "hyp": "Ubuzima bwo kuri interineti buzafungwa ku itariki ya 4 Nyakanga."}
+{"id": "health.clinic_instructions.034", "hyp": "Mbere yo kwinjira mu kigo, jya ukaraba intoki."}
+{"id": "health.clinic_instructions.035", "hyp": "Jya ubabaza uwo muganga niba udasobanukiwe uko wavura."}
+{"id": "health.clinic_instructions.036", "hyp": "Mufate umwanya w'imbere mu karere kategereje, maze utege amatwi izina ryawe."}
+{"id": "health.clinic_instructions.037", "hyp": "Uwo muganga azasuzuma uko ubushyuhe bwawe, uburemere bwawe n'impamvu wagusuye mbere y'uko ubona uwo muganga."}
+{"id": "health.clinic_instructions.038", "hyp": "Niba ufite ikibazo cy'umubyibuho ukabije, umwuka wo guhumeka cyangwa guhumeka, ujye ubwira umurinzi uri ku rugi, kugira ngo uzabashe kubona mbere y'ibindi byose."}
+{"id": "health.clinic_instructions.039", "hyp": "Iyo abarwayi bakiri bashya bafunguye umuntu ku meza maze bagahabwa umubare w'abantu barwaye."}
+{"id": "health.clinic_instructions.040", "hyp": "Ufashe ikarita y'umurwayi uyikuye aho uzasura bwa nyuma, kugira ngo uwo muganga ashobore kubona amateka yawe."}
+{"id": "health.clinic_instructions.041", "hyp": "Mbere y'uko winjira mu cyumba cy'amavuriro, hari abavugizi b'amavuriro batavuwe amafaranga y'ubwishingizi."}
+{"id": "health.clinic_instructions.042", "hyp": "Mu Mutuelle de Santé akora urutonde rw'amafaranga abagize umuryango wawe batanze muri uyu mwaka."}
+{"id": "health.clinic_instructions.043", "hyp": "Niba ari mu rugo, nyir'inzu ashobora kureba niba uri umwe mu bagize igihugu cyanyu."}
+{"id": "health.clinic_instructions.044", "hyp": "Mu gihe umuntu ahuye n'ibigeragezo bikomeye ariko bitari ngombwa, bishyurwa bitewe n'amafaranga make."}
+{"id": "health.clinic_instructions.045", "hyp": "Na Garagaza ku i Idirishya Mbere a Urugero"}
+{"id": "health.clinic_instructions.046", "hyp": "Urwo rusisiro rufungwa kubera ko ruba rufite isuku hagati y'umwaka wa 12:30 n'uwa saa saba."}
+{"id": "health.clinic_instructions.047", "hyp": "Ingaruka z'uwo munsi zihutirwa, zoherezwa mu bitaro byo muri Amerika no muri Amerika, kandi uwo munsi ni na wo wihutirwa."}
+{"id": "health.clinic_instructions.048", "hyp": "< Ikintu > < / Ikintu > - Bishobora kugira ingaruka nziza nyuma ya 3: p. . . . ku i & Umunsi Bya i Urugero."}
+{"id": "health.clinic_instructions.049", "hyp": "Kugira ngo umuntu abone ibisubizo by'ibibazo afite, atumye ikarita yabo y'umurwayi ishyirwa hamwe, kandi abashyire umukono kuri ayo mabaruwa."}
+{"id": "health.clinic_instructions.050", "hyp": "Uwo muti uzasimbura imiti mu gihe gusa babaga batashoboye kuyivura, kandi uwo muti w'amaraso ukabyemera."}
+{"id": "health.clinic_instructions.051", "hyp": "Jya ugisha inama umwana wawe w'ingimbi cyangwa umwangavu."}
+{"id": "health.clinic_instructions.052", "hyp": "Abaganga baba bakeneye ko uguma mu nzu ikonje, bakaguha n'amatiyo y'urubura, kandi wagombye gutaha neza."}
+{"id": "health.clinic_instructions.053", "hyp": "Ibitaro byo mu rwego rwa shimi biba kuwa mbere no kuwa kane mu gitondo, kandi abagore bagaragarira muri gahunda yo kuza."}
+{"id": "health.clinic_instructions.054", "hyp": "Icyo cyumba cyo hejuru cy'inzu, gitangirwa saa mbiri za mu gitondo, kandi ku muryango hakora amakarita."}
+{"id": "health.clinic_instructions.055", "hyp": "Abana batembera ahantu hatandukanye, ku buryo abana bafite amagara mazima baba batari kumwe."}
+{"id": "health.clinic_instructions.056", "hyp": "Amavuriro y'amaraso ya diyabete hamwe n'indwara ikomeye iterwa n'indwara ya gute ku wa gatatu w'ukwezi."}
+{"id": "health.clinic_instructions.057", "hyp": "Jya ujyana agatabo kawe n'ibindi bibindi bibindi bibindi bibindi bibindi bintu, kugira ngo umuforomo ashobore kugasubiramo."}
+{"id": "health.clinic_instructions.058", "hyp": "Ibitaro bishinzwe iby'amashanyarazi byo muri ubwo bwoko biri mu gitondo, maze bikabera abarwayi nyuma ya saa sita."}
+{"id": "health.clinic_instructions.059", "hyp": "Buri wa Gatanu uba ugomba gusuzuma ibyo ureba, kandi uba ukeneye ibisobanuro bishingiye ku byo mu rwego rw'ubuvuzi bwo muri ako gace."}
+{"id": "health.clinic_instructions.060", "hyp": "Ku wa Kabiri nyuma nyuma ya saa sita, ni bwo ku bitaro byo mu mutwe biba bigizwe n'indwara zo mu mutwe, kandi birashoboka ko hari aho byashyira mu mwanya wa mbere."}
+{"id": "health.clinic_instructions.061", "hyp": "Ntuzigere uganira n'undi muganga ku mimerere arimo muri ako karere kategereje."}
+{"id": "health.clinic_instructions.062", "hyp": "Ibitaro by'abarwayi cyangwa inyandiko z'ubutare ntibyemerwa mu buryo bw'umubiri."}
+{"id": "health.clinic_instructions.063", "hyp": "Niba ukeneye ibisobanuro by'ubuvuzi ku birebana n'akazi cyangwa ku ishuri, jya ubisaba mu bitaro mu gihe cyo ku ishuri."}
+{"id": "health.clinic_instructions.064", "hyp": "Impamyabushobozi zisinywa n'abaganga bo kwa muganga ku kazi kabo no ku biro by'inyandiko."}
+{"id": "health.clinic_instructions.065", "hyp": "Ku bihereranye n'iyo mimerere, twagombye kugenda nk'uko byari bimeze icyo gihe."}
+{"id": "health.clinic_instructions.066", "hyp": "Abantu basaba imbabazi bitewe n'uko bitwa ko ari 912, naho uwaguhamagaye akaba yavuga neza aho hantu."}
+{"id": "health.clinic_instructions.067", "hyp": "Abashyitsi bakaraba intoki ku muryango w'icyo kigo, maze bashyira umukono kuri cya gitabo cy'abashyitsi."}
+{"id": "health.clinic_instructions.068", "hyp": "Amatungo n'ibyo kurya byo hanze ntibishyirwa mu mavuriro."}
+{"id": "health.clinic_instructions.069", "hyp": "Abana b'abagore n'abana b'impinja baguma hamwe, kandi urwo ruhinja ntiruva muri icyo kigo rudafite umuvugizi."}
+{"id": "health.clinic_instructions.070", "hyp": "Nanone ubwo buryo bwo kuvura bwo kuvura bwongeye gusobanurwa mu kigo cya pharcry, maze usigara uri kumwe n'agakaye."}
+{"id": "health.clinic_instructions.071", "hyp": "Niba ubyemera, ujye ugaruka mu byombo maze ufate umwenda mbere y'uko uteranya imyenda yawe."}
+{"id": "health.clinic_instructions.072", "hyp": "Ku bw'ibyo, iyo uri ku kazi, ujye ugura amafaranga winjiza."}
+{"id": "health.clinic_instructions.073", "hyp": "Ku bihereranye no gushimira ku bihereranye n'umurimo runaka, byanditswe mu gitabo cyerekeranye no kwakira abashyitsi, cyangwa guha umuyobozi w'umuryango w'ubuzima."}
+{"id": "health.clinic_instructions.074", "hyp": "Buri wa Gatanu ugizwe n'ikipi y'abantu barangwa n'ingeso nziza."}
+{"id": "health.clinic_instructions.075", "hyp": "Amavuriro yo mu midugudu yakurikiye kalendari yari igizwe n'ibiro by'abihaye Imana."}
+{"id": "health.clinic_instructions.076", "hyp": "Abakozi bashinzwe kwita ku buzima bw'abana, bagabanya imiyoboro yabo y'ubuvuzi kuwa mbere mu gitondo."}
+{"id": "health.clinic_instructions.077", "hyp": "Mu minsi itatu ya mbere, igihe cyo gusura umuntu mu rugo azaba amaze kugusura, uwo muforomo azakwemeza ko umunsi uzaba."}
+{"id": "health.clinic_instructions.078", "hyp": "Hindura Telefone Kuri Rimwe Injiza i"}
+{"id": "health.clinic_instructions.079", "hyp": "Umushoferi n'undi muntu umwe gusa ni bo bashobora kwinjira mu cyumba cy'uwo muganga, keretse gusa uwo muganga asabye undi muntu."}
+{"id": "health.clinic_instructions.080", "hyp": "Abana baremererwa n'inkweto zitagira inkweto, kandi usanga ku muryango w'icyo cyumba hari abantu benshi cyane."}
+{"id": "health.clinic_instructions.081", "hyp": "Abana bari munsi y'imyaka itanu mbere y'uko abo bana bagenda, iyo umuntu asuye uwo muntu aba agomba gukura."}
+{"id": "health.clinic_instructions.082", "hyp": "Iyo imbuni itukura, uwo mwana agaragara imbere y'umurashi usanzwe."}
+{"id": "health.clinic_instructions.083", "hyp": "Icyo cyumba cyo hejuru ni icy'abakozi gusa."}
+{"id": "health.clinic_instructions.084", "hyp": "Indabyo zijyana mu gasanduku k'umuhondo, kandi wagombye kubwira umukinnyi niba ubona agasanduku kafunguye cyangwa yuzuye."}
+{"id": "health.clinic_instructions.085", "hyp": "Buri wese muri mwe aba ari hafi yo kugenda, kandi inkoni izakwereka uko wayikoresha mu gihe ubajije icyo kibazo."}
+{"id": "health.clinic_instructions.086", "hyp": "- Ku i < > < / > iyi Kubaza... Ifishi% S:, na i Na: i Ifishi% S: in."}
+{"id": "health.clinic_instructions.087", "hyp": "na Mbere i -, na i NIBA."}
+{"id": "health.clinic_instructions.088", "hyp": "Iyo hakozwe gahunda zo kwakira abashyitsi, hanyuma ugatangira kunywa amazi mbere y'uko inkovu zibika."}
+{"id": "health.clinic_instructions.089", "hyp": "Umunsi wo gukora imyitozo yoroheje ni uwa gatatu, kandi ugeze saa 7: 7 za mu gitondo utararya."}
+{"id": "health.clinic_instructions.090", "hyp": "Umuntu ushoboye agomba kuguherekeza mu rugo nyuma y'igikorwa cyakoreshejwe mu kuvura."}
+{"id": "health.clinic_instructions.091", "hyp": "Ushaka gutanga izo mpano mbere yo gutanga impano mu cyumweru."}
+{"id": "health.clinic_instructions.092", "hyp": "Niba wari urwaye mu cyumweru gishize, cyangwa ukaba ugiye kwivuza, ujye ubwira uwakuvura."}
+{"id": "health.clinic_instructions.093", "hyp": "Ingaruka zituruka ku mpano zitangwa ku maraso zitangirwa mu ibanga, si mu idirishya ry'abantu bose."}
+{"id": "health.clinic_instructions.094", "hyp": "Iyo umwana avutse cyangwa se mu gihe uwo mwashakanye avutse, ni bwo arushaho kugira ubuzima bwiza."}
+{"id": "health.clinic_instructions.095", "hyp": "i Ikimenyetso NIBA Wongera A Kuri"}
+{"id": "health.clinic_instructions.096", "hyp": "Inyuma Kuva: i Na: i Impugukirwa Gukurikira - Hejuru Gukomeza."}
+{"id": "health.clinic_instructions.097", "hyp": "Mushobora gukusanya inama z'uko mushobora guhangana n'ikibazo cy'umutekano, ku itariki mwongera gusuzumaho mu gatabo kanyu."}
+{"id": "health.clinic_instructions.098", "hyp": "Niba hari igihe ujya usiba gusuzuma, ujye ku munsi ukurikiyeho wo kwivuza, aho gutegereza ukwezi kose."}
+{"id": "health.clinic_instructions.099", "hyp": "Indabyo ziba ziri hafi y'urusenda ku muryango wa nijoro, saa kumi n'ebyiri n'igice za nimugoroba."}
+{"id": "health.clinic_instructions.100", "hyp": "Abakozi bo ku manywa bakora imirimo irebana no gutanga imfashanyo n'ubuhakanyi, kandi iyo saa sita z'ijoro zongeye kuboneka, abantu bongera gukora imirimo ya buri munsi."}
+{"id": "health.public_health.001", "hyp": "Jya ufata umwana wawe akamukubita inkovu, maze mu gihe cy'amezi icyenda ndetse n'amezi 195 ugwe mu kantu."}
+{"id": "health.public_health.002", "hyp": "Iyo umuntu arwaye indwara ifata imitsi buri joro, kugira ngo yirinde malariya."}
+{"id": "health.public_health.003", "hyp": "Jya uvana amazi hafi y'inzu yawe, kuko aho hantu hari imvura nyinshi."}
+{"id": "health.public_health.004", "hyp": "Kubera ko amazi n'ibyokurya byanduye bikwirakwira mu mazi no mu byokurya, jya uteka amazi yo kunywa."}
+{"id": "health.public_health.005", "hyp": "Jya ukaraba intoki ukoresheje isabune n'amazi."}
+{"id": "health.public_health.006", "hyp": "Umurimo Uhereranye n'Ubuzima watangije gahunda yo gufasha abakobwa b'abakobwa kurwanya indwara ya tifoyide."}
+{"id": "health.public_health.007", "hyp": "Mu mazu yose atuwe n'abantu, hashobora kubaho isuzuma rihereranye n'ubuzima nta kiguzi n'ibanga."}
+{"id": "health.public_health.008", "hyp": "Menya uko ubona ibintu: Jya ugerageza guhangana n'ibigeragezo duhura na byo muri iki gihe."}
+{"id": "health.public_health.009", "hyp": "Inkuru z'abantu barwaye indwara ya Marburg zemejwe, kandi abantu bose baterwa inkunga yo gukomeza gutuza no gukurikiza amabwiriza arebana n'ubuzima."}
+{"id": "health.public_health.010", "hyp": "Jya wirinda gukora ku mubiri w'umuntu urwaye."}
+{"id": "health.public_health.011", "hyp": "Umuntu uwo ari we wese wahuye n'ikibazo gikomeye cy'urubanza, yagombye gutanga raporo y'ubutegetsi bw'ubuzima bwegereje cyane kurusha ubundi bwose."}
+{"id": "health.public_health.012", "hyp": "Ku itariki ya 10 kugeza ku ya 14 Kamena, abana bose bazaba bari munsi y'imyaka itanu."}
+{"id": "health.public_health.013", "hyp": "Indabo z'abana zishobora kuzirinda."}
+{"id": "health.public_health.014", "hyp": "Nubwo gukura bigira ingaruka ku mikurire y'umwana no ku bwonko bwe, birashoboka."}
+{"id": "health.public_health.015", "hyp": "Jya urya ibyokurya bitandukanye, urugero nk'imbuto n'imboga, buri munsi."}
+{"id": "health.public_health.016", "hyp": "Kumara nibura iminota mirongo itatu mu kazi k'umubiri buri munsi bituma indwara z'umutima zigabanuka."}
+{"id": "health.public_health.017", "hyp": "Gusabikwa n'inzoga byangiza ubuzima bwawe, umuryango wawe n'abandi bantu bo mu gace k'iwanyu."}
+{"id": "health.public_health.018", "hyp": ": OYA Porogaramu- shoboza Nyuma."}
+{"id": "health.public_health.019", "hyp": "Jya utose akanwa kawe n'amavi yawe mu gihe utose cyangwa mu gihe utose."}
+{"id": "health.public_health.020", "hyp": "Kubera ko uburari buhitana, ujye ukina imbwa zawe uhite uzivuza nyuma y'uko imbwa igukira."}
+{"id": "health.public_health.021", "hyp": "Abagore bafite imyaka 30 kugeza kuri 49 bashobora kurwara kanseri yo mu buryo bw'umwuka."}
+{"id": "health.public_health.022", "hyp": "Abakozi b'ubuzima bw'abantu bashobora gusuzuma malariya kandi bakavura abana bo mu mudugudu wawe."}
+{"id": "health.public_health.023", "hyp": "Ifatanye n'imikino yo ku Cyumweru mu gitondo yo mu mugi wa Kigali."}
+{"id": "health.public_health.024", "hyp": "Abagore bafite ubumuga bwo kutabona bagombye gusinzira munsi y'urusenda kugira ngo barinde bo ubwabo hamwe n'abana babo b'impinja."}
+{"id": "health.public_health.025", "hyp": "Jya ukoresha robine kandi ukomeze kuyitwikira."}
+{"id": "health.public_health.026", "hyp": "Iyo umuntu atwite neza, ashobora kwirinda kwiga amashuri kandi ntashobore kujya mu mirimo y'iby'ubuzima."}
+{"id": "health.public_health.027", "hyp": "Ntukajyane n'ayo makofe, imishibu cyangwa amenyo."}
+{"id": "health.public_health.028", "hyp": "Ubuzima bwo mu mutwe ni ubw'ingenzi kimwe n'ubuzima bwiza bwo mu buryo bw'umubiri."}
+{"id": "health.public_health.029", "hyp": "Jya utumira 114 kugira ngo umenye amakuru arebana n'ibyorezo by'indwara."}
+{"id": "health.public_health.030", "hyp": "Jya ugira uruhare muri gahunda ya buri kwezi yo gutuma uba umuntu utanduye mu by'umuco kandi urinde indwara."}
+{"id": "health.public_health.031", "hyp": "Jya ubyara umwana wawe mu gihe cy'amezi atandatu, mu byumweru bitandatu, mu byumweru icumi, mu gihe cy'ibyumweru mirongo itatu, no mu mezi icyenda, buri gihe ujye umuzanira ikarita."}
+{"id": "health.public_health.032", "hyp": "Umwana wabuze agakawa ashobora kugafata, bityo akaba yagera ku yindi porogaramu akoresheje ikarita."}
+{"id": "health.public_health.033", "hyp": "Tetanus arinda abagore bafite inda z'indaro, akurikije ibyo abagore bamaze kwandika ku ikarita yabigenewe."}
+{"id": "health.public_health.034", "hyp": "Abakobwa bahawe iyo porogaramu, baba abo bana cyangwa atari bo, iyo bamaze kuba ingimbi cyangwa abangavu."}
+{"id": "health.public_health.035", "hyp": "Mu gihe cy'intambara, buri mwana wese mu bagize itsinda ry'abantu b'ingeri zose mu bari bageze mu za bukuru, yagombye kwicwa n'ibyishimo, kabone n'iyo baba bahawe akazi mbere y'aho."}
+{"id": "health.public_health.036", "hyp": "Jya ushyira ako gapa mu kintu kimeze nk'akaruri kugira ngo kidakomeza gucuka."}
+{"id": "health.public_health.037", "hyp": "Nanone kandi, mu gihe cy'impeshyi, ni ngombwa ko umuntu aryama munsi y'urusenda, kuko inkwavu zicyara nijoro."}
+{"id": "health.public_health.038", "hyp": "in i net Na: A na Igikorwa, na i i."}
+{"id": "health.public_health.039", "hyp": "Itsinda ry'abantu baratojwe gukora imyitozo, kandi abagize umuryango bagombye kuguma hanze kugeza igihe inkuta zisetse."}
+{"id": "health.public_health.040", "hyp": "Jya wita kuri malariya mu buryo bwuzuye ku muntu ukora mu birebana n'ubuzima bw'abaturage, kandi ujye wivugireho mu gihe umwana avurukiye imiti cyangwa avuruze."}
+{"id": "health.public_health.041", "hyp": "Umuntu ufite umuriro mu mwana munsi y'imyaka itanu yagombye guhura na malariya uwo munsi, ndetse no mu mezi y'imbeho."}
+{"id": "health.public_health.042", "hyp": "Amazi y'inyanja n'ibitonyanga by'amazi bidafite amazi, bigizwe n'inkono hamwe n'inkono zituma amazi y'imvura agabanuka."}
+{"id": "health.public_health.043", "hyp": "Uretse n'ibyo, umukozi ushinzwe iby'ubuzima atanga inama yo kunywa amazi yo kunywa cyangwa kuyanywa, hanyuma akayabika mu kintu gihumura neza."}
+{"id": "health.public_health.044", "hyp": "Jya weza imbuto ukoresheje amazi, kandi ujye uteka neza mbere y'uko uyigurisha cyangwa ukazikorera."}
+{"id": "health.public_health.045", "hyp": "Abagenzi bagombye gukora urugendo rurerure bava mu gikoni, maze urwo rwasaya rukaba rugomba kubikwa mu gihe rutakoreshejwe."}
+{"id": "health.public_health.046", "hyp": "Jya ukaraba intoki ukoresheje isabune, nyuma yo guhindura inkovu z'umwana no gutegura ibyokurya."}
+{"id": "health.public_health.047", "hyp": "A Byoroheje Na: A na."}
+{"id": "health.public_health.048", "hyp": "Cectora atuma mu buryo butunguranye hameneka amazi, kandi uburyo bwa mbere bwo kuvura ni ukuyavura mu gihe ugiye mu kigo cy'ubuzima."}
+{"id": "health.public_health.049", "hyp": "Mu gihe bari bari hafi kurya, banywaga amazi gusa kandi bakanywa ibyokurya bishyushye kandi bishyushye."}
+{"id": "health.public_health.050", "hyp": "Abantu barwaye ntibagombye gutegura ibyokurya ngo bakurikize ubuyobozi bahabwa n'abayobozi b'ubuzima."}
+{"id": "health.public_health.051", "hyp": "Niba umukinnyi w'imikino ngororangingo arwaye indwara yo kwiheba cyangwa akaba afite urujijo, ujye ubanza akubwire uko ubuzima bwe bumeze mbere yo gukora ku myenda yabo."}
+{"id": "health.public_health.052", "hyp": "Abakozi b'ubuzima bw'abantu bashobora kuvura malariya, isenda n'abana, kandi bakavuga ibimenyetso by'uko uwo munsi hari akaga nk'ako."}
+{"id": "health.public_health.053", "hyp": "A Umutuku - i na A Kuri i Ubuzima iyi Icyumweru."}
+{"id": "health.public_health.054", "hyp": "Mu gihe umwana wawe ari mu kiruhuko cy'iza bukuru, ujye umushimisha gusa, kandi ntukamugeze ku bandi bose bo mu rugo."}
+{"id": "health.public_health.055", "hyp": "Iyo umwana amaze amezi atandatu arwaye indwara ifata imitsi yo mu bwonko, ibindi binyobwa, urugero nk'amazi n'icyayi, ntibikenewe mbere y'uko icyo gihe kigera."}
+{"id": "health.public_health.056", "hyp": "Uhereye mu mezi atandatu, ujye ureka ibyokurya byoroshye, urugero nk'ibitovu, imboga, amagi n'imbuto, kandi ukomeze kubitora."}
+{"id": "health.public_health.057", "hyp": "Igice cy'ishuri kigizwe n'icyapa cy'imbuto, imbuto cyangwa izindi poroteyine, hamwe n'imbuto."}
+{"id": "health.public_health.058", "hyp": "Itungo ry'ibanze ry'icyayi n'imyuga yoroheje bituma amenyo arushaho gukomera, kandi bigatuma amenyo adagaburira umwana neza."}
+{"id": "health.public_health.059", "hyp": "Abana bagombye kuba bafite umuvuduko w'amaraso nibura incuro imwe mu mwaka, ndetse no mu gihe bumva bamerewe neza."}
+{"id": "health.public_health.060", "hyp": "Nanone kandi, amaraso atuma abantu badashobora gusoma neza, kuko bituma hakomeza kubaho imiti myinshi n'umunyu muke, atari ukuruhuka gusa."}
+{"id": "health.public_health.061", "hyp": "Abantu barwaye diyabete, bagombye kureba uko uwo muforomo yagenze n'ibirenge bye, kugira ngo bamenye uko uwo muforomo yanditse muri ako gatabo."}
+{"id": "health.public_health.062", "hyp": "Kubera ko kunywa itabi mu nzu byangiza abana, ujye ureka itabi maze ukomeze kwirinda itabi."}
+{"id": "health.public_health.063", "hyp": "Ku bw'ibyo, ujye ukoresha agakoni gakongorwa n'umuriro, maze ukoreshe ishapure cyangwa ishapure aho bishoboka."}
+{"id": "health.public_health.064", "hyp": "Ntukanywe inzoga n'umuntu uwo ari we wese wabaswe n'inzoga."}
+{"id": "health.public_health.065", "hyp": "Niba uriye, ntunywe n'ipikipiki cyangwa imodoka, kandi ntukakore imashini ku kazi."}
+{"id": "health.public_health.066", "hyp": "Jya ufunga umukandara ku ipikipiki, kandi wirinde kugendana n'umushoferi wanywaga inzoga."}
+{"id": "health.public_health.067", "hyp": "Abana bato mu modoka, kandi ntimufate umwana mu ntebe y'imbere."}
+{"id": "health.public_health.068", "hyp": "Abashoferi b'abaswa basya imbwa zabo mu gihe buri mwaka baba bahanganye n'imyigaragambyo, kandi buri mwaka basya robine n'amazi mu gihe cy'iminota mirongo itatu mbere y'uko ushaka kwitabwaho."}
+{"id": "health.public_health.069", "hyp": "Ntugakore ku kintu kimeze nk'inyamaswa y'inkazi ikora mu buryo budasanzwe, maze ngo ubwire umuntu urwaye indwara ye."}
+{"id": "health.public_health.070", "hyp": "Dushobora guhura n'ibigeragezo bikaze, kandi umuntu uhura n'ibigeragezo atangira kuvurwa neza kugira ngo akomeze kugira amagara mazima kandi arinde bagenzi be."}
+{"id": "health.public_health.071", "hyp": "Abagore bafite ingeso yo kwangiza bashobora guhura n'ikigeragezo cy'umubyibuho wo kuvura kugira ngo iyo ndwara itagera kuri uwo mwana."}
+{"id": "health.public_health.072", "hyp": "Umugabo w'igitsina gabo yarakebwe ku bushake, kandi uwagushoje yasobanuye uburyo bwo gukebwa mbere y'uko ufata umwanzuro."}
+{"id": "health.public_health.073", "hyp": "Amazu y'Ubwami aboneka ku buntu ku buntu, no ku bakozi b'ubuzima bw'abaturage."}
+{"id": "health.public_health.074", "hyp": "Jya ukora ubushakashatsi kugira ngo umenye ko urwaye kanseri yo mu maraso, kuko ushobora guhinduka hakiri kare mbere y'uko ifatwa na kanseri."}
+{"id": "health.public_health.075", "hyp": "Umuntu w'umuhanga mu bihereranye n'ubuzima, yagombye gusuzumana ubwitonzi aho kuba mu rugo."}
+{"id": "health.public_health.076", "hyp": "Buri munyeshuri wese yagombye kumesa isabune mbere yo kurya no kuyifashisha."}
+{"id": "health.public_health.077", "hyp": "Iryo shuri rigomba kwirinda kurya inyama mbisi, kandi rigakora neza."}
+{"id": "health.public_health.078", "hyp": "Abacuruzi bagombye kugira ishapure n'ahantu abacuruzi bagomba koza intoki zabo."}
+{"id": "health.public_health.079", "hyp": "Ariko kandi, utwo dukoko tubika inyama mu butaka maze tukazitwikira inkovu."}
+{"id": "health.public_health.080", "hyp": "Mutelle de Santé mbere y'uko hagira umuntu wo mu rugo urwaye, kubera ko imiti itagurwa cyane."}
+{"id": "health.public_health.081", "hyp": "Ku bw'ibyo, iyo umuntu arwaye iyo ndwara ashobora kurwara indwara yoroheje."}
+{"id": "health.public_health.082", "hyp": "Ubutumwa bwo muri icyo gihe cy'imvura bwibutsa abagize umuryango ko bagomba gukoresha inshundura kandi bagakoresha amazi meza."}
+{"id": "health.public_health.083", "hyp": "Muri iki gihe, umwana ufite umwuka wo guhumeka cyane, mu gihe ahumeka, cyangwa se akaba afite akamenyero ko kunywa, akeneye kwitabwaho muri iki gihe, aho kwita ku isoko ry'umunsi ritaha."}
+{"id": "health.public_health.084", "hyp": "Umwana w'uruhinja, w'umuhondo, urya nabi, cyangwa se ufite umuriro w'amashanyarazi, yagombye kujyanwa mu nzu rimwe."}
+{"id": "health.public_health.085", "hyp": "Abana b'ingimbi n'abangavu baba bafite icyizere, kandi abashinzwe kwita ku bageze mu za bukuru badusobanurira buri buryo bwose mbere y'uko bafata umwanzuro."}
+{"id": "health.public_health.086", "hyp": "Abagabo batumirirwa gusura uwo mwana kugira ngo bashobore gushyigikira umugambi wo kubyara no kumwitaho."}
+{"id": "health.public_health.087", "hyp": "Mu cyumweru cya mbere nyuma y'aho umugore abyariye n'umwana we, ni bwo aba akeneye kwitabwaho mu buryo bwihariye."}
+{"id": "health.public_health.088", "hyp": "Umugore uvura indwara yo kwiheba nyuma yo kubyara yagombye kubaza mu bitaro byo mu ntara, kubera ko akenshi iyo ndwara ishobora gukira."}
+{"id": "health.public_health.089", "hyp": "Iyo umwana amaze kuvuka, impanuka cyangwa gupfusha uwo bashakanye biba ari ibibazo by'uburwayi, kandi ubufasha buboneka mu isosiyete ishinzwe kwita ku buzima bwe."}
+{"id": "health.public_health.090", "hyp": "Niba wumva ko ushobora kwigirira nabi, ujye wivururiza cyangwa ugire inama zirebana n'indwara zo mu mutwe."}
+{"id": "health.public_health.091", "hyp": "Iyo umuntu afite ikibazo cy'ubwivumbure, nta cyo ageraho, kandi umuntu ufite uburenganzira bwo kujya ku ishuri cyangwa ngo ave ku kazi."}
+{"id": "health.public_health.092", "hyp": "Mu mashuri abanza, iyo abana bumvise ibyo bavuga n'ibyo bareba, babonamo ikintu baba bakeneye."}
+{"id": "health.public_health.093", "hyp": "Iryo ryinyo riboze incuro ebyiri ku munsi, ririnda inyinshi mu mbuto z'iryo ryinyo ku buryo riboze."}
+{"id": "health.public_health.094", "hyp": "Vuga amakuru arebana n'uko umuntu yavana amakuru kuri interineti mu Murimo w'Ubuzima, nta bwo ari ubutumwa bufitanye isano n'imiyoboro ya interineti ihuza abantu benshi."}
+{"id": "health.public_health.095", "hyp": "Mu gihe utangiye, ujye ukurikiza amabwiriza arebana n'intara mu materaniro no mu ngendo."}
+{"id": "health.public_health.096", "hyp": "Abakozi b'ubuzima bazagusura kugira ngo bakubone, bazagaragaza ko bakubereye, kandi ntubahe amafaranga."}
+{"id": "health.public_health.097", "hyp": "Mu gihe ugiye kwa muganga, ujye ubanza usuzume niba nta kibazo ufite, cyane cyane niba uri mu bitaro."}
+{"id": "health.public_health.098", "hyp": "Nyuma y'aho, ibyo biti by'imitambiro n'ibihangano by'imitako bisigara mu musavu."}
+{"id": "health.public_health.099", "hyp": "Hari igihe abageze mu za bukuru baba bakeneye kongera gusuzuma imiti yabo, nibura rimwe mu mwaka, kugira ngo bakomeze kugira ubuzima bwiza."}
+{"id": "health.public_health.100", "hyp": "Iyo umuntu arwaye indwara yo mu rugo, ashobora kubafasha gufata umwanzuro, kubera ko iyo ndwara imuvamo hakiri kare."}
+{"id": "education.classroom.001", "hyp": "Uwo munsi w'ishuri utangira saa 7: 30 za mu gitondo urangira saa 4: 15 za nimugoroba."}
+{"id": "education.classroom.002", "hyp": "Abacuruzi bagomba kwambara imyenda y'ishuri buri munsi, kandi bagafunga inkweto."}
+{"id": "education.classroom.003", "hyp": "Ifashishe igitabo cyawe cy' siporo, ikaramu, egade n'umutegetsi kuri buri somo."}
+{"id": "education.classroom.004", "hyp": "Jya urambura ukuboko utegereze kugeza igihe umwigisha azahamagara izina ryawe mbere y'uko uvuga."}
+{"id": "education.classroom.005", "hyp": "Imirimo yo mu rugo igomba kurangira kandi igatangirwa mu ntangiriro z'iryo somo."}
+{"id": "education.classroom.006", "hyp": "Niba umwigishwa adafite, umubyeyi cyangwa umurinzi yagombye kwandikira umwarimu mu ishuri ibaruwa."}
+{"id": "education.classroom.007", "hyp": "Iyo nzu y'ibitabo ifunguye kuva ku wa Mbere kugera ku wa Gatanu, kandi ibitabo bishobora kugurishwa icyumweru kimwe."}
+{"id": "education.classroom.008", "hyp": "Ongera ushyireho ibitabo by'ibitabo ku birebana n'igihe, cyangwa se ntushobora gusomoza ikindi gitabo."}
+{"id": "education.classroom.009", "hyp": "Jya ukora isuku ku ishuri maze ushyire impigi mu misozi."}
+{"id": "education.classroom.010", "hyp": "Ntugasigane n'ikibazo kiri hagati y'amasomo."}
+{"id": "education.classroom.011", "hyp": "Abashoferi bafata amafunguro ya saa sita ku ishuri hagati y'umwaka wa 12:30 na 1: 15 saa kumi n'ebyiri za mu gitondo."}
+{"id": "education.classroom.012", "hyp": "Amazi yo kunywa aboneka mu dufuka turi mu gikoni cy'ishuri."}
+{"id": "education.classroom.013", "hyp": "Jya uhita ubwira umwarimu niba wumva nta kibazo ufite ku munsi w'ishuri."}
+{"id": "education.classroom.014", "hyp": "Ababyeyi batumirirwa kujya mu nama y'abanyeshuri kuwa mbere w'iryo jambo."}
+{"id": "education.classroom.015", "hyp": "Buri gihe ababyeyi bahabwa amakarita."}
+{"id": "education.classroom.016", "hyp": "Umubyeyi w'umugabo cyangwa umurinzi agomba gushyira umukono kuri iyo paji maze akayisubiza mu cyumweru kimwe."}
+{"id": "education.classroom.017", "hyp": "Abanyeshuri biga bahura ku wa gatatu nyuma ya saa sita nyuma yo kwiga."}
+{"id": "education.classroom.018", "hyp": "Buri wa Gatanu nyuma ya buri wa Gatanu nyuma ya saa sita ku ishuri."}
+{"id": "education.classroom.019", "hyp": "Nyuma ya saa munani n'igice z'ijoro, abayobozi b'ikigo bagomba gutanga raporo y'ibiro bya mwarimu."}
+{"id": "education.classroom.020", "hyp": "Mu gihe cy'amasomo, telefoni zigomba kubikwa maze zikaguma mu makamyo y'ishuri."}
+{"id": "education.classroom.021", "hyp": "Nta bwo aba yemerewe kugira amakenga, kandi umunyeshuri uyibona, ntiyagombye kubwira umwarimu wabo icyizere."}
+{"id": "education.classroom.022", "hyp": "Iryo shuri rizaba riri hafi y'uwo wa Gatanu, kubera ko abarimu bagira iteraniro ry'abakozi."}
+{"id": "education.classroom.023", "hyp": "Buri shuri rikoresha siyansi imwe mu cyumweru."}
+{"id": "education.classroom.024", "hyp": "Ako kazi k'ingirakamaro muri ako gace kemewe gusa n'uburenganzira mwarimu yamuhaye."}
+{"id": "education.classroom.025", "hyp": "Umubyeyi cyangwa umurinzi ushinzwe kwita ku bana be, bagomba gukusanywa n'abana babo."}
+{"id": "education.classroom.026", "hyp": "Ubusitani bukoreshwa mu mashuri yigisha iby'ubuhinzi, kandi buri shuri riba rishishikajwe n'umugambi umwe."}
+{"id": "education.classroom.027", "hyp": "Umwarimu wo muri iryo shuri azagutumira mu gihe umwana wawe azaba atashye ari hagati ya 90 ku ijana."}
+{"id": "education.classroom.028", "hyp": "Hari amasomo arebana n'ingirakamaro ku banyeshuri bakeneye gufashwa mu buryo bwihariye, abera ku wa Kabiri no kuwa kane."}
+{"id": "education.classroom.029", "hyp": "Andika izina ry'umwana wawe ku myenda yabo, ku bitabo no ku mashashi y'amazi."}
+{"id": "education.classroom.030", "hyp": "Uwo mwarimu mukuru ahuye n'ababyeyi be kuwa kane mu gitondo."}
+{"id": "education.classroom.031", "hyp": "Inyigisho z'ingenzi z'iryo jambo zirebana n'uduce duto duto, kandi abanyeshuri bagombye kuzana umutegetsi n'agakaye."}
+{"id": "education.classroom.032", "hyp": "Gusoma Icyongereza bikorwa mu ijwi riranguruye mu matsinda, kandi buri munyeshuri asoma nibura ipaji imwe y'ibyo yiga."}
+{"id": "education.classroom.033", "hyp": "Amagambo atose yanditswe mu nteruro zose, kandi umwarimu agaragaza ibimenyetso by'umubiri n'icyo gitekerezo."}
+{"id": "education.classroom.034", "hyp": "Inyigisho zo mu rwego rwa siyansi zikoresha ibikoresho byo mu busitani bw'ishuri mu gihe icyo kibazo kiba kigizwe n'ibimera cyangwa ubutaka."}
+{"id": "education.classroom.035", "hyp": "Muri uko kwezi, abanyeshuri biga ibirebana n'imibanire y'abantu ku ikarita y'u Rwanda, maze bakamenya amazina y'izo ntara n'ay'intara zabo."}
+{"id": "education.classroom.036", "hyp": "Abagize itsinda ry'abashinzwe kwita ku bageze mu za bukuru, bakomeza kwandika inkuru yoroheje y'amafaranga mu mushinga w'ishuri, kandi bagakoresha amafaranga menshi."}
+{"id": "education.classroom.037", "hyp": "Icyo cyumba cyari cyanditswe n'uwo mwarimu, kandi abanyeshuri ntibarya cyangwa ngo banywe kuri za orudinateri."}
+{"id": "education.classroom.038", "hyp": "Kubika Akazi ku i Mbere LOG Inyuma, na OYA Guhindura... Idosiye."}
+{"id": "education.classroom.039", "hyp": "Bavana imyenda yo mu buryo bw'umubiri mu rugo ku wa Gatanu, maze abanyeshuri bongera guhindura imyenda mbere y'uko bagenda."}
+{"id": "education.classroom.040", "hyp": "Umwarimu wigisha ku kazi ahagaze ku irembo mu gitondo, maze avuga amazina y'abanyeshuri batinze."}
+{"id": "education.classroom.041", "hyp": "Inama itangira saa 7: 40 za mu gitondo, kandi abanyeshuri bo mu rwego rwo hejuru ntibaha mwarimu icyo kibazo."}
+{"id": "education.classroom.042", "hyp": "Abo banyeshuri bakusanya ibitabo byo ku ishuri n'ibyo bashyira ku meza ya mwarimu mbere y'uko isomo ritangira."}
+{"id": "education.classroom.043", "hyp": "Iyo umunsi urangiye, abanyeshuri bo muri ako gace bazengurukaga iryo shuri, maze abo mu bwoko bw'Abahugeri bakaba bari ku rukuta."}
+{"id": "education.classroom.044", "hyp": "Hakozwe gahunda kugira ngo buri mwigishwa wese abone urwo rwego, kandi abanyeshuri bakuru kurusha abandi bose si ko buri gihe bicara inyuma."}
+{"id": "education.classroom.045", "hyp": "Niba udashobora kubona neza urwo rupapuro, bwira mwarimu ko ushobora kwicara hafi cyangwa ko urimo ureba."}
+{"id": "education.classroom.046", "hyp": "A Ibumoso: - Gicurasi Ku i Impera Bya A ni Kuri Kwandika."}
+{"id": "education.classroom.047", "hyp": "Iryo shuri ritanga za disiki mu cyumba cy'abakobwa, kandi umukobwa ashobora kuva mu ishuri kugira ngo ajye kuri icyo cyumba adakoresheje ibisobanuro birebire."}
+{"id": "education.classroom.048", "hyp": "Abakobwa n'abakobwa bombi bagira uruhare mu biganiro by'abanyeshuri, maze uwo mwarimu na we arabasura."}
+{"id": "education.classroom.049", "hyp": "Umwigishwa winjiye mu igare ry'ibimuga anyuze mu muryango w'inzu, aho iyo ntambwe yakuweho."}
+{"id": "education.classroom.050", "hyp": "Umwigishwa wiga amashuri menshi agenda arushaho kugenda arushaho kubona ibintu nk'ibyo mu gihe akora imirimo yoroheje."}
+{"id": "education.classroom.051", "hyp": "Uwo mwarimukazi yanditse isomo ry'icyo kibazo kuri urwo rwego, maze yongera kurisuzuma mbere y'uko ishuri rirangira."}
+{"id": "education.classroom.052", "hyp": "Iryo tsinda rikorera mu nzego eshatu, kandi buri wese avuga mbere y'uko abanyeshuri bagira icyo bavuga."}
+{"id": "education.classroom.053", "hyp": "Kubera ko muri icyo kigo habamo andi masomo agoye, abanyeshuri barategereza batuje mu gihe bahindura ibyumba."}
+{"id": "education.classroom.054", "hyp": "Amashanyarazi aba amanitse ku bisenge by'amazu, kandi umunyeshuri ukora ku bikoresho birimbura uwo munsi aba abitangaza."}
+{"id": "education.classroom.055", "hyp": "Umwarimu wo muri ako gace k'isi akora ku bintu uwo mwarimu yakoze, kandi abanyeshuri bakora gusa ku bintu mwarimu yabwiye abandi."}
+{"id": "education.classroom.056", "hyp": "Nyuma y'aho, hari ibintu by'ingirakamaro byo mu rwego rwa shimi bisuhuje, maze bisubirira ku gasanduku kari kagenewe iryo shuri."}
+{"id": "education.classroom.057", "hyp": "Abiga muri iyo nzu y'ibitabo bigisha abanyeshuri kubona igitabo gishingiye ku ngingo yari ifite umutwe uvuga ngo \"Icyuho. \""}
+{"id": "education.classroom.058", "hyp": "Igitabo cy'amateka gishobora kujyanwa mu rugo kuwa kane, maze ku wa kane wakurikiyeho kigasubizwa."}
+{"id": "education.classroom.059", "hyp": "Bavuga ko hari ubwoko bw'iyo Bibiliya bw'ibitabo, kandi abo banyeshuri ntibasana ibitabo bifite amajwi y'amabara menshi."}
+{"id": "education.classroom.060", "hyp": "Nyuma y'amasomo, itsinda ry'abanyeshuri bo mu ishuri ry'amashuri rya Galeedi ryakoze indirimbo y'indirimbo yo mu cyumweru cya nyuma."}
+{"id": "education.classroom.061", "hyp": "Iryo tsinda ry'abantu bajya impaka kuwa kane, kandi porogaramu y'iki cyumweru iri kuri urwo rutonde."}
+{"id": "education.classroom.062", "hyp": "Abanyeshuri bafata amafunguro saa kumi n'ebyiri n'igice za nimugoroba, kandi baba bari mu mazu yabo."}
+{"id": "education.classroom.063", "hyp": "Umucyo wo muri icyo cyumba cya saa 3: 30 za mu gitondo na nyuma y'aho icyo gihe kizatangirwa mu cyumba cya mbere y'aho."}
+{"id": "education.classroom.064", "hyp": "Abakina urusimbi bareka amafaranga n'ifari bari kumwe n'umuyobozi w'inzu, kandi ibintu by'agaciro biri muri ayo mashanyarajya ni byo bishobora gushyira ubuzima bw'umwigishwa mu kaga."}
+{"id": "education.classroom.065", "hyp": "Umutoza w'indwara ya nijoro abwira uwo mwarimu ko ari we uri ku kazi ke."}
+{"id": "education.classroom.066", "hyp": "Ku Cyumweru cya nyuma cyo muri uko kwezi, gusura abagenzi ku munsi wo gusura abantu babasanze, kandi abashyitsi bari ku irembo."}
+{"id": "education.classroom.067", "hyp": "Abanyeshuri ntibaguma kuri ibyo bintu nyuma ya saa kumi n'ebyiri za mu gitondo."}
+{"id": "education.classroom.068", "hyp": "Porogaramu yo kurya ya nimugoroba igizwe n'ibyokurya bya saa sita, kandi abanyeshuri bamesa intoki mbere y'uko binjira mu karere ka nimugoroba."}
+{"id": "education.classroom.069", "hyp": "Bagaruka kuri iyo ngingo, maze ibyokurya ntibitegwa hasi."}
+{"id": "education.classroom.070", "hyp": "Umwigishwa ufite ishapure y'ibyokurya, atanga urupapuro rwo kuva mu rugo rugana ku muntu watekaga iryo jambo."}
+{"id": "education.classroom.071", "hyp": "Muri icyo cyumweru, ku wa Mbere mu gitondo hashyizwe igikoni hanze y'igikoni."}
+{"id": "education.classroom.072", "hyp": "Abigisha bashyira ikimenyetso ku bari bateranye mu isomo rya mbere no nyuma ya saa sita."}
+{"id": "education.classroom.073", "hyp": "Umwigishwa wiga ku ishuri ku manywa aba akeneye irembo rishyirwa ku mutwe w'igihano."}
+{"id": "education.classroom.074", "hyp": "Umubyeyi wifuza gukorakoranya umwana ukiri muto, abwira umuyobozi w'ikigo cyangwa umujyanama, aho kubwira abarinzi gusa."}
+{"id": "education.classroom.075", "hyp": "- Agasanduku ni buri, na Ibigize A Izina: ya: Rimwe ukwezi:."}
+{"id": "education.classroom.076", "hyp": "Amategeko y'ishuri asomwa mu ijwi riranguruye kuri buri jambo, kandi buri muryango mushya ugahabwa kopi yawo."}
+{"id": "education.classroom.077", "hyp": "Umwigishwa ufunga idirishya arutangaza, kandi iryo shuri rigena niba ari ngombwa gutanga impano zo gusana iyo nzu."}
+{"id": "education.classroom.078", "hyp": "Iyo abanyeshuri bambaye imyenda, babona ko ari ikibazo cyo mu rugo."}
+{"id": "education.classroom.079", "hyp": "Umwarimu azashakana n'umubyeyi niba incuro nyinshi umunyeshuri adakoresheje ibitabo cyangwa ikaramu."}
+{"id": "education.classroom.080", "hyp": "Ibitabo by'imfashanyigisho za Bibiliya bikwira hose, kandi iyo ngingo hamwe n'izina ry'umwigishwa byanditswe ku rugamba."}
+{"id": "education.classroom.081", "hyp": "Iryo hinduka riba ku wa Gatatu bitewe n'uko nyuma ya saa sita abarimu baba bafite porogaramu yo gutoza abandi."}
+{"id": "education.classroom.082", "hyp": "Mu munsi wa nyuma, amapaki yari yarafunze y'uwo munsi mukuru, maze akagaruka ku munsi wa mbere w'Ijambo ry'Imana."}
+{"id": "education.classroom.083", "hyp": "Buri shuri rigenzura uko ibiti byo muri icyo gihugu biteye kuri kalendari y'ishuri."}
+{"id": "education.classroom.084", "hyp": "Iterambere ry'ikirere ritandukanya impapuro n'ibindi bintu byo mu rwego rwa shimi, naho injenjero na zo zikaba zitwikiriwe mu rurimi rw'Icyongereza."}
+{"id": "education.classroom.085", "hyp": "Umuntu waje ku ishuri ategereje ko uwo mwarimu abatumira."}
+{"id": "education.classroom.086", "hyp": "Abigisha b'abanyeshuri bageza ku banyeshuri ibiganiro byabo, maze bagakurikiza isomo rirebana n'uburyo bwo guteganya bwemerwa n'uwo mwarimu."}
+{"id": "education.classroom.087", "hyp": "Ako gasanduku k'abanyeshuri gatangirwa rimwe mu kwezi n'umutwe w'igihano hamwe n'ibindi bibiri."}
+{"id": "education.classroom.088", "hyp": "Amateraniro abera ku wa Gatanu mu gitondo mbere y'ikoraniro."}
+{"id": "education.classroom.089", "hyp": "Impanda y'ishuri itangira kandi igasozwa n'ibyo yakoze, kandi abanyeshuri ntibasiga mbere y'uko umwarimu abasuzugura."}
+{"id": "education.classroom.090", "hyp": "Mu gihe cy'umuriro, abanyeshuri bagenda mu nzira batemberaga mu ishuri maze bagateranira mu murima kugira ngo babarirwe."}
+{"id": "education.classroom.091", "hyp": "Itangira - Agasanduku ni in i, na A Gitoya Gukata Mbere A Kuri Urwego:."}
+{"id": "education.classroom.092", "hyp": "Umwarimu w'ikigo cy'ishuri yavuze ko iyo ndwara ikomeye cyane, kandi uwo mubyeyi ahita yita umwana we."}
+{"id": "education.classroom.093", "hyp": "Iryo shuri ntirituma umunyeshuri urwaye wenyine."}
+{"id": "education.classroom.094", "hyp": "Mu gitondo cy'itumba, mu materaniro haba harimo n'amatsinda y'abantu bari mu Nzu y'Ubwami, maze uwo mwarimu agatangira gutanga itangazo."}
+{"id": "education.classroom.095", "hyp": "Batanyaguje inkweto ku muryango kugira ngo ishuri ribone umutekano."}
+{"id": "education.classroom.096", "hyp": "Uwo mwarimu yasubiye mu bigeragezo bikomeye byari birimo biba muri iki gihe, maze asobanura ibibazo bibiri abanyeshuri benshi babuze."}
+{"id": "education.classroom.097", "hyp": "Abashoferi b'ibitabo by'imfashanyigisho za Bibiliya, babona ko igisubizo cya nyuma cy'icyo kibazo ari icy'ingenzi cyane."}
+{"id": "education.classroom.098", "hyp": "Kugira ngo umuryango wacu ukore akazi gasaba ko kuri telefoni cyangwa kuri orudinateri, hari ikindi kintu abanyeshuri badafite mu rugo bashobora gukora."}
+{"id": "education.classroom.099", "hyp": "Abanyeshuri bazajya ku nzu y'ibitabo iri ku wa Kabiri bambaye imyenda n'ibindi bibiri."}
+{"id": "education.classroom.100", "hyp": "Jya uvana amazi mu bubiko bw'inzu y'ibitabo, kandi ujyane amazi mu rugo bitewe n'uko mu cyumba umuntu asoma adashobora kubonamo ibyokurya."}
+{"id": "education.assessment.001", "hyp": "Ku i Impera Bya i Ijambo."}
+{"id": "education.assessment.002", "hyp": "Igenzura ryo mu rwego rw'igihugu ryo mu mwaka wa 6 w'imbere, rigaragazwa n'ikigo cya Leta Zunze Ubumwe z'Amerika n'ubutegetsi bw'igihugu."}
+{"id": "education.assessment.003", "hyp": "Abashoferi bashobora kuzana ikarita yabo yo gusuzuma hamwe n'agakaye ku mpapuro zose."}
+{"id": "education.assessment.004", "hyp": "Mbere y'uko urwo rupapuro rutangira, banza usuzume nibura iminota mirongo itatu mbere y'uko uru rupapuro rutangira."}
+{"id": "education.assessment.005", "hyp": "Ushobora kutazajya mu cyumba cy'isubiramo nyuma y'uko urupapuro rutangira."}
+{"id": "education.assessment.006", "hyp": "Mu cyumba cyo kuri telefoni no mu nyandiko, nta bwo mu cyumba cyo gufatamo ibitabo."}
+{"id": "education.assessment.007", "hyp": "Andika umubare w'abaguteze amatwi kuri buri paji y'ako gatabo."}
+{"id": "education.assessment.008", "hyp": "Ntugashyire izina ryawe ku gatabo Ni Iki Imana Idusaba?"}
+{"id": "education.assessment.009", "hyp": "Mbere yo gutangira kwandika ibyo bibazo byose."}
+{"id": "education.assessment.010", "hyp": "Mu gihe urangije, jya ugenzura ibisubizo utanga kandi ukomeze kwicara kugeza igihe impapuro zishyiriwe."}
+{"id": "education.assessment.011", "hyp": "Kuganira n'undi muntu mugenzi wawe mu gihe cyo gusuzuma, bizatuma badakomeza kunga ubumwe."}
+{"id": "education.assessment.012", "hyp": "Mu gihe ukeneye urupapuro rw'inyongera cyangwa se niba hari urupapuro rw'ikibazo rubuzeho, ujye urambura ukuboko kwawe."}
+{"id": "education.assessment.013", "hyp": "Isuzuma ry'igihugu ryasohoye ku rubuga rwa interineti rw'igihugu, maze ryoherezwa ku mashuri."}
+{"id": "education.assessment.014", "hyp": "Umuntu utanga urupapuro bitewe n'uburwayi, agomba gutanga icyemezo cy'ubuvuzi."}
+{"id": "education.assessment.015", "hyp": "Mu byumweru bibiri bya nyuma by'ijambo rya kabiri, hakorwa isuzuma."}
+{"id": "education.assessment.016", "hyp": "Icyo kimenyetso kiranga iyo ngingo ni 50 ku ijana."}
+{"id": "education.assessment.017", "hyp": "Abigisha bagomba gutangira gusuzuma ibimenyetso biri mu gitabo cy'ishuri mu minsi itatu y'ikigeragezo."}
+{"id": "education.assessment.018", "hyp": "Ababyeyi bashobora gusaba umwarimu wo muri kaminuza gusobanura ukuntu iryo jambo ryashyizweho ikimenyetso."}
+{"id": "education.assessment.019", "hyp": "I Sonior 3 na Senir 6 bicaye mu rwego rw'igihugu mu mpera z'umwaka w'amashuri."}
+{"id": "education.assessment.020", "hyp": "Isuzuma ry'igihugu rizashyirwa ku kigo cy'ishuri."}
+{"id": "education.assessment.021", "hyp": "Abahanga mu by'inyandiko barimo barasuzuma buri kantu kose mbere y'uko urwo rupapuro rutangira."}
+{"id": "education.assessment.022", "hyp": "Nta bwo udutabo tuba tugomba gusubiza mu cyumba cyo gusuzuma."}
+{"id": "education.assessment.023", "hyp": "Umuntu ufite ubumuga ashobora kujya mbere y'igihe mu gihe runaka cyangwa mu bundi buryo bwemewe."}
+{"id": "education.assessment.024", "hyp": "Ubushakashatsi bwakorewe muri siyansi mu gihe cy'icyumweru kimwe mbere y'uko izo nyandiko zanditswe."}
+{"id": "education.assessment.025", "hyp": "Iyo umuntu asuzumye izo ndimi mu ijwi riranguruye, nyuma y'iminota igera hafi ku icumi buri wese mu bari muri iryo koraniro yamaze."}
+{"id": "education.assessment.026", "hyp": "Iyo umuntu arebye amakuru y'undi muntu uzayasuzuma, ahabwa ububasha bwo kuyasuzuma."}
+{"id": "education.assessment.027", "hyp": "Amashuri agomba guhora asuzuma impapuro zashyizweho ikimenyetso kugeza igihe uwazifashe azabugururira imbere y'abayateze amatwi."}
+{"id": "education.assessment.028", "hyp": "Mu gihe cy'imyaka myinshi, icyifuzo cyo kugira icyo umuntu avuga kigomba gutangwa mu gihe cyatangajwe n'ingaruka zacyo."}
+{"id": "education.assessment.029", "hyp": "Mu rugero rukurikiyeho, hakomeza kubaho isuzuma ry'igihugu hamwe n'isuzuma ry'igihugu."}
+{"id": "education.assessment.030", "hyp": "Mujye muteganya akanya gato buri cyumweru, aho kuba nijoro mbere y'uko musuzuma."}
+{"id": "education.assessment.031", "hyp": "Ikivugwaho: Gukomeza - Ibikorwa iyi Ijambo: A Urwego: Igerageza, A Bya, na A Cyangwa."}
+{"id": "education.assessment.032", "hyp": "Abanyeshuri biga muri iryo shuri bamara iminota mirongo ine, kandi banditse mu rurimi rw'ubururu cyangwa rw'umukara."}
+{"id": "education.assessment.033", "hyp": "Gukosora umuntu ntibikoreshwa, kandi ikosa runaka riba riri mu ijambo rimwe."}
+{"id": "education.assessment.034", "hyp": "Mu gihe abanyeshuri biga, bandika izina ryabo mu buryo bwuzuye n'amashuri yabo, ibyo bikaba bidakorera ku rupapuro rukoreshwa mu rwego rw'igihugu."}
+{"id": "education.assessment.035", "hyp": "Uwo mwarimu asoma ayo mabwiriza mu ijwi riranguruye mbere y'uko ikigeragezo kitangira."}
+{"id": "education.assessment.036", "hyp": "Umwigishwa uri hafi kurangiza kugerageza kwiga ashobora kwicara ari uko atarengeje kimwe cya gatatu cy'icyo gihe."}
+{"id": "education.assessment.037", "hyp": "Uwo mwarimu akomeza kubika impapuro, kandi mu gihe cy'ikigeragezo, nta bwo aba yemerewe kuva mugenzi we bigana."}
+{"id": "education.assessment.038", "hyp": "Ushobora gusubiza icyo kibazo mu buryo ubwo ari bwo bwose, maze ukagaruka mu kibazo cya kera niba igihe gisigaye."}
+{"id": "education.assessment.039", "hyp": "i in Imibare, A Uburyo ATARIIGIHARWE Ryari: i Bihera Umubare ni."}
+{"id": "education.assessment.040", "hyp": "in, na Uturango in."}
+{"id": "education.assessment.041", "hyp": "A Igikubo - ni A UMWE Gusiba Ibaruwa:, na Kabiri ya: Rimwe Ikibazo Zeru."}
+{"id": "education.assessment.042", "hyp": "Uwo mwarimu yakoranyirije hamwe impapuro z'ibibazo hamwe n'amashuka y'ibyo bibazo."}
+{"id": "education.assessment.043", "hyp": "Inyandikoporogaramu muri Rimwe Icyumweru, na i Ikimenyetso i URUPAPURO."}
+{"id": "education.assessment.044", "hyp": "Umwigishwa utekereza ko ibyo bimenyetso byari birimo birushaho kuba bibi, yabajije mwarimu mu minsi ibiri yari amaze ahabwa iyo nyandiko."}
+{"id": "education.assessment.045", "hyp": "Iyo mvugo y'ikigereranyo ihuza ibitekerezo hamwe n'iherezo - ry' - Bya - in i in i in i."}
+{"id": "education.assessment.046", "hyp": "Ayo mafaranga agaragaza uko icyo kimenyetso cyubatswe, atari umubare wa nyuma gusa."}
+{"id": "education.assessment.047", "hyp": "Hari igitabo cyavuze ibirebana n'uko umwigishwa ashobora gukora cyangwa amazina ye, kugira ngo arusheho kumererwa neza."}
+{"id": "education.assessment.048", "hyp": "Mu nama y'ababyeyi, ni bwo gusa hagaragajwe umwanya w'icyubahiro w'ishuri, kandi ibyo bisobanurwa mu materaniro y'ababyeyi."}
+{"id": "education.assessment.049", "hyp": "Umwigishwa uri munsi y'aho ingingo eshatu cyangwa nyinshi z'ingenzi zerekanwa n'iyo nama y'abanyeshuri."}
+{"id": "education.assessment.050", "hyp": "Inama y'ishuri ishobora gutera ababyeyi inkunga yo kwiga amashuri y'inyongera, guhindura intebe y'intebe cyangwa inama."}
+{"id": "education.assessment.051", "hyp": "Iyo umwigishwa ageze mu mwaka wakurikiyeho, amategeko yo mu rwego rw'igihugu n'ibimenyetso biboneka mu nyandiko ze."}
+{"id": "education.assessment.052", "hyp": "Umwigishwa udashishikariza abantu guhabwa ibisobanuro byanditswe umubyeyi ashobora kuganira n'umwigisha."}
+{"id": "education.assessment.053", "hyp": "Iyo iryo shuri rikoreshejwe, riba rigizwe n'ingingo iri mu mwanya wa mbere mu rwego rwo hejuru, ibyo bikaba byaragize ingaruka no ku buyobozi bw'iryo shuri."}
+{"id": "education.assessment.054", "hyp": "Abahanga mu bya siyansi bavuga ko muri uwo mwaka hari ibimenyetso bigaragaza ko hariho umubiri w'umuntu."}
+{"id": "education.assessment.055", "hyp": "ABAKRISTO b'imikino ya televiziyo barimo barasuzuma ibihereranye n'umurimo w'ingirakamaro, hamwe n'impapuro zicapwe, kandi hatanzwe igihe gito cy'ingirakamaro ku munsi."}
+{"id": "education.assessment.056", "hyp": "Kugira ngo akazi gasuzume aho umutekano wari uri, uko ako gace kari garangiye n'igihe kari kigeze."}
+{"id": "education.assessment.057", "hyp": "Hari undi mukozi wo muri gari ya moshi wateguye ikintu cy'ingirakamaro kubera ko bafunze itariki runaka."}
+{"id": "education.assessment.058", "hyp": "Kugira ngo ubwato bw'intambara bufashe abantu benshi, bukubiyemo imishinga y'ubucuruzi, amafaranga binjiza n'uburyo bworoshye bwo gutekereza."}
+{"id": "education.assessment.059", "hyp": "Uwo mwarimu yabaze buri kantu n'ibimenyetso by'ibimenyetso iyo katanzwe."}
+{"id": "education.assessment.060", "hyp": "Iyo umuntu avuze mu rurimi, yumva amagambo kandi akagira ubushobozi bwo gusubiza ikibazo afite."}
+{"id": "education.assessment.061", "hyp": "Inyuma ni i ya: buri in Umukoro, na OYA in."}
+{"id": "education.assessment.062", "hyp": "Abakoruporuteri bashobora gutegereza ko amagambo yo mu kanwa aguma mu cyumba kimwe, kugira ngo badashobora kumva umwigishwa arimo asuzumwa."}
+{"id": "education.assessment.063", "hyp": "Abashinzwe kwita ku bageze mu gihe cy'iminota mirongo itatu mbere y'igihe, maze bakareba ko ayo mazu akenewe nk'uko bisabwa."}
+{"id": "education.assessment.064", "hyp": "A Isaha Kigaragara Kuri buri, na i i Tangira & vendorShortName; na Kurangiza Times ku i."}
+{"id": "education.assessment.065", "hyp": "Iyo umuntu asuye mu gihe cyo gufata urupapuro, aba ari kumwe n'umuntu wa kabiri, mu gihe bibaye ngombwa ko ahabwa amategeko."}
+{"id": "education.assessment.066", "hyp": "Iyo umuntu arwaye mu gihe cyo gufata urupapuro, igihe n'ibyabaye biri mu raporo y'uwo mugizi wa nabi."}
+{"id": "education.assessment.067", "hyp": "Iyo raporo isubizwaho inyandiko z'ubwo butumwa ziri muri ya myenda."}
+{"id": "education.assessment.068", "hyp": "Uretse n'ibyo, mu cyumba cy'isubiramo habamo ibintu byinshi."}
+{"id": "education.assessment.069", "hyp": "Umwarimu ntafata urupapuro rukoreshwa mu rwego rw'igihugu mu ngingo bigisha, mu gihe urwo rupapuro rufite abandi bakozi benshi."}
+{"id": "education.assessment.070", "hyp": "Umuyobozi w'ikigo cy'abihaye Imana afunga impapuro, kandi hari abakozi babiri bari aho iyo bafunguye."}
+{"id": "education.assessment.071", "hyp": "urupapuro rwangiritse cyangwa rukozwe mu buryo bw'amayeri, rusimburirwa muri za kopi zidatanzwe, kandi kopi zayo zangiritse zisubira muri iyo bahasha."}
+{"id": "education.assessment.072", "hyp": "Herekana% S i Urutonde, na ni cy/ byagarajwe ya: i."}
+{"id": "education.assessment.073", "hyp": "Iryo shuri ryohereje abari bateranye ku rutonde rw'abagenzura mu buryo bw'uko iyo shati isobanura."}
+{"id": "education.assessment.074", "hyp": "Ingaruka ziterwa n'uguza cyangwa umubyeyi, kandi nta mwigishwa n'umwe ukoranya imbaraga z'undi mwigishwa."}
+{"id": "education.assessment.075", "hyp": "A Ibisubizo ku < > < / > ni Nyuma A Kubaza... na Ikiranga Kugenzura."}
+{"id": "education.assessment.076", "hyp": "Igice cyo kwigwa kigaragaza nibura ibyumweru bibiri mbere y'uko urupapuro rwa mbere ruba."}
+{"id": "education.assessment.077", "hyp": "Hari raporo yagaragaje ko izo mpapuro zombi zishobora kuba zaramaze kwandikwa."}
+{"id": "education.assessment.078", "hyp": "Mu ngingo imwe, umuntu ufite impapuro ebyiri zo muri icyo kinyamakuru, aba akurikije igihe nyacyo inyandiko z'ibyabaye mu mibereho y'abantu zitangirwaho ubushakashatsi."}
+{"id": "education.assessment.079", "hyp": "Iyo umuntu yemerewe guceceka, ntagire icyo avuga, kandi nta n'ubwo aba azi uko ibintu bimeze."}
+{"id": "education.assessment.080", "hyp": "Ku meza y'imibare, mu gihe umuntu yaba yemerewe, ahabwa n'abayashinzwe, kandi abayategura ntibazana kopi z'ibintu byabo bwite zituzuye."}
+{"id": "education.assessment.081", "hyp": "Umurimo wo kubaka ukomeza gukorwa mu gatabo k'ibisubizo, maze bakagoka, kandi urupapuro rukozwe mu buryo bw'ikigereranyo ntiruva muri icyo cyumba."}
+{"id": "education.assessment.082", "hyp": "Ako gatabo k'inyongera gafitanye isano n'ako ka mbere, kandi umubare w'abakahawe ubuzima wandikwa kuri buri gice."}
+{"id": "education.assessment.083", "hyp": "Imyaka itanu mbere y'uko imperuka iza, uwakoze imirimo yatangaje ko iki gihe gisigaye ari gito."}
+{"id": "education.assessment.084", "hyp": "Mu gihe babwiwe ko igihe kirangiye, bashobora kureka kwandika, maze bakajugunya impapuro zabo hasi."}
+{"id": "education.assessment.085", "hyp": "Nyuma y'ayo mabwiriza, umuntu ukomeza kwandika nyuma y'aho aravugwa."}
+{"id": "education.assessment.086", "hyp": "Amakopi Bya Gukomeza - Ibikorwa ya: i Igihe i."}
+{"id": "education.assessment.087", "hyp": "Umuntu ukora imyitozo ngororangingo ashobora gusaba ko yahasanga inyandiko z'amayobera, icyo gitabo cy'ikigereranyo, n'ibindi bikoresho byo mu rwego rwa siporo."}
+{"id": "education.assessment.088", "hyp": "in i Sisitemu BIHUYE i Ikimenyetso Igitabo, na i A Urugero Buri kwezi."}
+{"id": "education.assessment.089", "hyp": "Umwarimu uzaba ari ku munsi w'ikigeragezo, atanga urupapuro n'ubuyobozi bwo gushyira ikimenyetso ku muyobozi w'ikigo."}
+{"id": "education.assessment.090", "hyp": "Abantu biga Bibiliya ntibarafata iya mbere ngo bagerageze uwo muntu."}
+{"id": "education.assessment.091", "hyp": "Nyuma yo gushyira ikimenyetso ku bandi, uwo mwarimu yayoboye abanyeshuri kugira ngo abanyeshuri bashobore kubona ukuntu ibyo bimenyetso byari bifite icyo bigereranya."}
+{"id": "education.assessment.092", "hyp": "ni Byakoreshejwe ya:, na i Ijambo Ikimenyetso ni ku i."}
+{"id": "education.assessment.093", "hyp": "Hari ikigeragezo cy'intara kiri hagati y'itariki ingingo z'intara zagombaga kuberaho, kandi ishuri ntirihita rifungura iryo paki hakiri kare."}
+{"id": "education.assessment.094", "hyp": "Ingaruka z'ikigeragezo cy'intara zikoreshwa mu gutegura inkunga, kandi si cyo kimenyetso cyonyine kigaragaza ko umuntu azamurwa mu ntera."}
+{"id": "education.assessment.095", "hyp": "A Na: A i Bya Mbere i Umukoro Kuri A Cyangwa Birenga Igihe NIBA i Emera."}
+{"id": "education.assessment.096", "hyp": "Umwanditsi umwe yanditse gusa ibyo uwatangaga disikuru avuga, kandi mu cyumba haracyarimo umukinnyi w'imikino ngororangingo."}
+{"id": "education.assessment.097", "hyp": "Igihe ni a Gushyiraho Imigabane Bya i Uburebure Na ni ku i IYANDIKA"}
+{"id": "education.assessment.098", "hyp": "Abayobozi b'iryo shuri basaba ko haboneka gahunda mbere y'uko iryo shuri risuzuma risuzuma."}
+{"id": "education.assessment.099", "hyp": "Gusuzumana ubwitonzi n'amategeko arebana n'ibihugu, ni byo bituma abayaga biga ibintu bisanzwe."}
+{"id": "education.assessment.100", "hyp": "Buri munyeshuri akora urutonde rw'ingingo z'uruhererekane muri urwo rutonde rw'abantu basebanya, kandi uwo mwarimu ararukoresha mu masomo y'isubiramo."}
+{"id": "education.policy.001", "hyp": "Mu mwaka wa mbere w'amashuri abanza, inyigisho z'ibanze zigizwe n'imyaka cumi n'ibiri, kuva mu mwaka wa mbere w'amashuri abanza kugeza mu mwanya wa mbere."}
+{"id": "education.policy.002", "hyp": "A in A By'ibanze public - OYA Yoherejwe: Home A OYA."}
+{"id": "education.policy.003", "hyp": "Gukurikira i Ururimi: - Bya - in Itegeko Byasohowe ku i Bya."}
+{"id": "education.policy.004", "hyp": "Buri mwana wese ugeze mu za bukuru afite uburenganzira bwo kujya ku ishuri riri hafi y'iwabo."}
+{"id": "education.policy.005", "hyp": "Umwana w'umukobwa utwite yagombye kuba ashyigikiwe no gukomeza amashuri ye."}
+{"id": "education.policy.006", "hyp": "Mu mashuri, nta bwo igihano cy'ababyeyi cyemerewe guhabwa."}
+{"id": "education.policy.007", "hyp": "- Kuri Koresha, OYA Kuri Igikorwa."}
+{"id": "education.policy.008", "hyp": "Amashuri yo mu rwego rwo hejuru ahabwa impano yo kugura inyigisho n'ibikoresho byo kwiga."}
+{"id": "education.policy.009", "hyp": "Porogaramu y'ishuri yo kugaburira abanyeshuri mu mashuri ya leta yo muri Biafra."}
+{"id": "education.policy.010", "hyp": "Abana bafite ubumuga, bagombye kwigana n'abandi banyeshuri mu gihe iyo gahunda ihuza n'ibyo bakeneye."}
+{"id": "education.policy.011", "hyp": "Inyigisho zitangwa hamwe n'amashuri yo mu rwego rwo hejuru bitegurira abahabwa impamyabumenyi gukora akazi no guhabwa imyitozo y'inyongera."}
+{"id": "education.policy.012", "hyp": "Inyigisho zo mu rwego rwo hejuru zifasha abana bakiri bato gutangira amashuri abanza."}
+{"id": "education.policy.013", "hyp": "Umwigisha wo mu ishuri rigenewe abantu bose agomba gufata imbunda isaba ko barushaho kwigisha."}
+{"id": "education.policy.014", "hyp": "Umuyobozi w'ikigo cy'amashuri ashyigikira abarimu kandi akagenzura uko bakoresha ishuri."}
+{"id": "education.policy.015", "hyp": "Buri shuri rigomba gukora inyandiko y'ukuri igaragaza uko rikorwa n'uko riteranira hamwe buri munsi."}
+{"id": "education.policy.016", "hyp": "Umwigishwa ashobora kwimukira mu rindi shuri ry'abantu bose mu gihe iryo shuri rihamya ko hashobora kuboneka umwanya."}
+{"id": "education.policy.017", "hyp": "Abantu biga amashuri ya leta na bo bagombye gushishikazwa n'ibyo babonye mu iyerekwa."}
+{"id": "education.policy.018", "hyp": "Ababyeyi n'Umurinzi baba bitezweho gukurikiza ibyo abana babo biga no kujya mu materaniro y'ishuri."}
+{"id": "education.policy.019", "hyp": "Amashuri yagombye gukoresha ibikoresho by'ikoranabuhanga mu gihe yigisha."}
+{"id": "education.policy.020", "hyp": "Ishuri rishobora kwigisha abanyeshuri babiri mu gihe abanyeshuri bose baba badafite amashuri ahagije."}
+{"id": "education.policy.021", "hyp": "Ibiro by'amashuri byo mu ntara bishinga abarimu mu mashuri yo muri ako karere."}
+{"id": "education.policy.022", "hyp": "Buri mwarimu asabwa kugira uruhare mu guteza imbere ibyo gushaka akazi."}
+{"id": "education.policy.023", "hyp": "Amashuri akora neza aha abana b'abakobwa n'abana b'abahungu amasomo meza yo kunywa, abatandukanya n'abandi bana, n'amazi meza yo kunywa."}
+{"id": "education.policy.024", "hyp": "Ubushakashatsi bwakozwe n'igihugu, bwagaragaje ko ibyo abanyeshuri bize kandi ko babiyobora mu buryo bwa bwite, ari byo bigomba kuza mu mwanya ukurikiyeho."}
+{"id": "education.policy.025", "hyp": "Abayobozi bo muri ako karere bagombye gukurikira igihe abanyeshuri batanga raporo y'uko umubare w'abayirimo ugenda wiyongera cyane."}
+{"id": "education.policy.026", "hyp": "Abantu bize amashuri y'ibanze yo gusoma no kwandika, bahabwa inyigisho z'ibanze."}
+{"id": "education.policy.027", "hyp": "Abana bageze mu za bukuru bakiri bato, bagomba gukurikiza amategeko yemewe n'amategeko kandi bakagengwa na yo."}
+{"id": "education.policy.028", "hyp": "Uwo mwarimu mukuru ni we uyobora ishuri buri munsi, kandi ni we utuma abanyeshuri bagira umutekano."}
+{"id": "education.policy.029", "hyp": "Usanga amashuri akoreshwa mu gutegura amashuri, abarimu n'ibikoresho."}
+{"id": "education.policy.030", "hyp": "Na n'ubu ababyeyi barashyigikira ukwizera kw'ababyeyi babo, bagakomeza kuyoborwa n'ubutware bwo kwigisha."}
+{"id": "education.policy.031", "hyp": "Iyo kalendari y'ishuri yanditswe n'Umurimo wo kwigisha, itangira umunsi mukuru, iminsi mikuru n'igihe cyo gusuzuma."}
+{"id": "education.policy.032", "hyp": "Iryo shuri rigomba kuba ryegereje cyane, rimenyesha ibiro by'ishami by'intara uwo munsi."}
+{"id": "education.policy.033", "hyp": "Amashuri yo mu rwego rwo hejuru ntatuma umwana adashobora kwinjira mu mashuri ya leta."}
+{"id": "education.policy.034", "hyp": "Mbere y'igihe, gutanga impano ku bushake bisobanurwa mbere y'igihe, kandi umwana ntahabwa igihano bitewe n'uko umuryango udashobora kwishyura."}
+{"id": "education.policy.035", "hyp": "Mu by'ukuri, ni bwo buryo bwo gutanga impano bukoreshejwe gusa ku bintu umuntu atangamo uburenganzira, kandi umwigisha ni we ukomeza kuyamamaza."}
+{"id": "education.policy.036", "hyp": "Komite y'amashuri, ikubiyemo n'ababyeyi, isubiramo buri jambo."}
+{"id": "education.policy.037", "hyp": "Ibitabo by'imfashanyigisho za Bibiliya bigurwa n'abantu benshi uko umutungo w'ishuri ugenda urushaho kwiyongera, maze bigahabwa abanyeshuri muri uwo mwaka."}
+{"id": "education.policy.038", "hyp": "Iyo hazimiye igitabo, mbere y'uko iryo shuri rifata umwanzuro wo kukisimbura, ribanza gusuzuma ibyo umuryango wacu ukeneye."}
+{"id": "education.policy.039", "hyp": "Amashuri y'abantu bose yigisha amasomo ahuje n'ubwenge agenga iby'igihe kizaza yemewe, arebana n'urwo rwego."}
+{"id": "education.policy.040", "hyp": "Abigisha bakurikiye imyirondorondo mu mwaka, maze bandika n'imyiyereko bari bamaze gukora."}
+{"id": "education.policy.041", "hyp": "Umuyobozi w'ubushakashatsi yakoze uko ashoboye kose kugira ngo atangire akazi."}
+{"id": "education.policy.042", "hyp": "Iyo iryo shuri risuye abantu benshi, ribereka gahunda z'amasomo, inyandiko z'abanyeshuri n'inyandiko z'impimbano."}
+{"id": "education.policy.043", "hyp": "Hari raporo yagaragaje neza icyo iryo shuri risobanura n'icyo rigomba kunonosora, kandi mwarimu mukuru yanditse igisubizo."}
+{"id": "education.policy.044", "hyp": "Umukuru w'ikigo cy'amashuri cya Leta Zunze Ubumwe z'Amerika, yatanze inama ku birebana n'ishuri rifite intege nke, aho kuba umuburo gusa."}
+{"id": "education.policy.045", "hyp": "Amashuri yo mu rwego rw'igihugu abana biga mu rwego rw'igihugu, yandikwa kandi agakurikiza gahunda y'iby'igihugu y'izo nama zirebana n'iby'igihugu."}
+{"id": "education.policy.046", "hyp": "Ishuri ry'umuntu ku giti cye rigaragaza ko rigizwe n'ibarura hamwe na gahunda yaryo y'iby'iyororoka, aho ababyeyi bashobora kurisomera."}
+{"id": "education.policy.047", "hyp": "Aho ishuri ricumbikira abanyeshuri rihabwa abanyeshuri, abahabwa impamyabumenyi baba batandukanye no kwiga ibintu by'ibanze."}
+{"id": "education.policy.048", "hyp": "Mu bihugu byinshi, usangamo abahanga mu by'ubwubatsi batanga ibisobanuro birambuye ku birebana n'inyandiko zatangajwe, hakubiyemo no gusuzuma ibyo abagize umuryango bagezeho n'imimerere barimo."}
+{"id": "education.policy.049", "hyp": "Umuryango wemeranya n'umuntu n'intiti mu birebana n'imyanzuro, ushobora gusaba ibiro by'ishami ko yasubiramo inyandiko zafashwe."}
+{"id": "education.policy.050", "hyp": "Abigisha bo mu mashuri ya leta bashyirwa muri iyo gahunda."}
+{"id": "education.policy.051", "hyp": "Umwarimu ukimara gushyirwaho, atanga raporo ku bihereranye n'ayo mabaruwa, kandi agahabwa amasomo azabigisha."}
+{"id": "education.policy.052", "hyp": "Intara iragenzura umubare w'abanyeshuri ku buryo amashuri manini ashobora kwicamo ibice mu gihe kuboneka."}
+{"id": "education.policy.053", "hyp": "Abanyeshuri benshi bize muri iryo shuri bararangiza, kandi gahunda z'ishuri z'akazi zishobora gutuma bakurikiza amasomo yabo."}
+{"id": "education.policy.054", "hyp": "- Hejuru Nyuma A Birebire Na:,, na Umubare, Nyuma ku."}
+{"id": "education.policy.055", "hyp": "Umutoza ashobora gusubira inyuma, kandi iryo shuri rizirikana imyaka y'iza bukuru n'ibyo uwo utoza asanzwe azi."}
+{"id": "education.policy.056", "hyp": "Abana b'ingimbi n'abangavu, hamwe n'ababyeyi bakiri bato, bashobora kwicara mu mutwe maze bakagaruka mu ishuri mu gihe cy'iminsi mikuru yemewe n'iryo shuri."}
+{"id": "education.policy.057", "hyp": "Abakobwa b'abagabo bagira isuku, kandi ibyo ni bimwe mu bituma abana b'abakobwa bakomeza kugira isuku ku ishuri."}
+{"id": "education.policy.058", "hyp": "Raporo z'iryo shuri zajyaga zisebya abayobozi b'iryo shuri, zari zigizwe n'umwana uyoborwa n'ababyeyi, kandi ntizisuzuma ibibazo nk'ibyo ku giti cye."}
+{"id": "education.policy.059", "hyp": "I ngamba z'iby'iyororoka zisimbura igihano cyo mu rwego rwo hejuru, kandi ni zo zisobanurwa mu mategeko y'ishuri."}
+{"id": "education.policy.060", "hyp": "Umuyobozi w'ikigo, kwandika, maze akagena igihe amategeko agenga agomba guhorerwa."}
+{"id": "education.policy.061", "hyp": "Uhereye igihe ishuri ry'abantu riturutse, rikurikiza amabwiriza bahabwa n'ababyeyi babo, hakubiyemo n'uburyo bwo kumva."}
+{"id": "education.policy.062", "hyp": "Iyo komite y'ababyeyi ihura nibura rimwe na rimwe, kandi ishobora kugira ingaruka ku byo kurya, umutekano n'imimerere yo ku ishuri."}
+{"id": "education.policy.063", "hyp": "Abagize umuryango ntibahabwa amafaranga yo kwishyura, kandi nta bwo bakusashya ishuri ni OYA Kuri."}
+{"id": "education.policy.064", "hyp": "Mu mashuri no mu mazu y'abantu bose, harimo n'amazu, kandi nta bwo bakodesha intego y'umuntu ku giti cye, batabanje guhabwa uruhushya."}
+{"id": "education.policy.065", "hyp": "Ishuri rishya rikurikiza gahunda z'iryo shuri, ku buryo icyo cyumba gifite urumuri, isuku n'inzu irimo umutekano."}
+{"id": "education.policy.066", "hyp": "Hari igihe ishuri ridafite umuriro w'amashanyarazi rishobora kwigisha ikipe y'ibitabo kandi rikigisha abantu gukora imirimo ijyanye na orudinateri."}
+{"id": "education.policy.067", "hyp": "Abashakashatsi baha abanyeshuri ibikoresho byo mu rwego rwo hejuru biba biri ku rutonde rw'ibitabo by'imfashanyigisho za Bibiliya, kandi bakabikoresha kugira ngo bige."}
+{"id": "education.policy.068", "hyp": "Abigisha bakoresha ibikoresho by'ubucuruzi byemerwa n'amashuri kugira ngo babone uko babika ibintu byo mu rwego rwa shimi biba biri ku giti cyabo."}
+{"id": "education.policy.069", "hyp": "Abigisha bashobora gusobanura ingingo ikomeye yo mu rurimi rw'Igikirigizi, hanyuma bagakomeza kwigisha mu rurimi rwabo."}
+{"id": "education.policy.070", "hyp": "Igikorwa i Ururimi: in i Ikivugwaho: ni, Ryari: i Ikivugwaho: ni A Ururimi:."}
+{"id": "education.policy.071", "hyp": "- Ibisobanuro: A Gukurikira, na i Ku i NIBA A."}
+{"id": "education.policy.072", "hyp": "- Inzego Gumana: Kuri i Itsinda Ingano: na i Gukina - in i -."}
+{"id": "education.policy.073", "hyp": "in Byahawe imiterere mbere - Inzego i in i -."}
+{"id": "education.policy.074", "hyp": "Hari igihe umwana uba atarateguye kwiga amashuri abanza ashobora kumara umwaka wose mu mashuri abanza, kandi umwanzuro ni uwo ababyeyi bagombye gufata."}
+{"id": "education.policy.075", "hyp": "A Bidasanzwe ni ku i Idosiye, na i Gushigikira ni Ijambo."}
+{"id": "education.policy.076", "hyp": "Abigisha ba bwite basura amashuri afite abanyeshuri bumva cyangwa bakunze kumva, bakora gahunda z'akarere ko muri ako karere."}
+{"id": "education.policy.077", "hyp": "Ibiro by'amashuri by'intara bisabwa gukoresha inyandiko cyangwa umukono, mu gihe umunyeshuri aba akeneye ubufasha."}
+{"id": "education.policy.078", "hyp": "Hasabwa gukora gahunda zo gusuzuma hakiri kare, hakurikijwe ibimenyetso bigaragaza ko ubutware bwo gusuzuma ari ngombwa."}
+{"id": "education.policy.079", "hyp": "URUBURO rukurikiza porogaramu za porogaramu za televiziyo z'ubucuruzi, kandi abakoresha bo muri ako karere baba bakeneye kwitabwaho, kandi iyo habayeho ihinduka ry'igihe gito."}
+{"id": "education.policy.080", "hyp": "Abantu bemera gukorana n'uwo mukoresha mu by'ubwubatsi, hakubiyemo n'abayobora ndetse n'umutekano."}
+{"id": "education.policy.081", "hyp": "Umujyanama wa gari ya moshi uri kumwe n'abandi, aba akitoza, kandi ishuri risura akazi mu gihe cy'ibyishimo."}
+{"id": "education.policy.082", "hyp": "Inzego z'abantu bakuze mu buryo bw'umwuka zikoresha amasaha menshi kugira ngo abantu bakora ku manywa bazajyeyo."}
+{"id": "education.policy.083", "hyp": "Abarezi batanga raporo y'ukuntu abanyeshuri bagiye mu biro by'Abahamya ba Yehova, kandi bakaba ari na bo batanga raporo y'ukuntu abo banyeshuri bagize amajyambere."}
+{"id": "education.policy.084", "hyp": "i Garuka ni ku i Itariki: i, na i BIHUYE i Urwego:."}
+{"id": "education.policy.085", "hyp": "Iyo ufashe ibintu mu buryo butari bwo, uba ushobeje cyane bitewe n'uko gutanga impano, kwigisha hamwe n'ibyo kurya biterwa n'abo bantu."}
+{"id": "education.policy.086", "hyp": "Ishuri - ni Bidakora i hasi in A Gifunze, na i Irihimbano Ibyabitswe ni Byakoreshejwe buri munsi."}
+{"id": "education.policy.087", "hyp": "Muri icyo cyumweru, umwarimu wigishaga umwarimu wo muri kaminuza y'i New York yavuze ko hagati y'abahawe ibyokurya n'ibyombo, hari hagati y'ayo mafunguro n'ibyombo."}
+{"id": "education.policy.088", "hyp": "Buri mwaka, muri ako karere habamo amashuri menshi arebana no gutanga impano, kugaburira no kwigisha."}
+{"id": "education.policy.089", "hyp": "Icyo gitabo cyanditswe n'abarimu batari kumwe, kandi aho kugira ngo bakomeze gukorana na mugenzi wabo."}
+{"id": "education.policy.090", "hyp": "Amasomo yaburajwe bitewe n'uko umwarimu aba afunze cyangwa akaba ashyizweho hakurikijwe gahunda y'ishuri."}
+{"id": "education.policy.091", "hyp": "Ku - Imikoro ni na Ubwoko: Inzira% s Bya i Isubiramo."}
+{"id": "education.policy.092", "hyp": "Hari umwarimu wujuje amasomo y'intara mu buryo bwemewe neza cyane, kugira ngo abakozi bo mu karere k'iwabo bashobore kuyamenyera."}
+{"id": "education.policy.093", "hyp": "Umwigisha mukuru ashishikazwa no kwiga, umutekano, inyandiko z'iby'ubukungu n'inkunga ahabwa abarimu."}
+{"id": "education.policy.094", "hyp": "A Gishya ni i Bijyanye n'umutungo Na i ku i"}
+{"id": "education.policy.095", "hyp": "Amahame y'abarimu arebana n'imyifatire abuzanya kugirana imibonano mpuzabitsina n'umwigishwa."}
+{"id": "education.policy.096", "hyp": "Umwarimu w'umwigisha yitotombera umwarimu we, kandi ikibazo cy'uwo mwarimu mukuru kijya ku biro by'amashuri byo mu rwego rw'igihugu."}
+{"id": "education.policy.097", "hyp": "Umwigishwa cyangwa umwe mu bakozi bavuga ko bahangayikishijwe no kugira ukwizera gukomeye, ntibahabwa igihano bitewe n'uko batanze iyo raporo."}
+{"id": "education.policy.098", "hyp": "Amashuri yo ku mupaka w'icyo gihugu yahawe abana bo mu ntara, hakubiyemo n'abana b'impunzi."}
+{"id": "education.policy.099", "hyp": "Umugenzi w'impunzi akoresha inyandiko izo ari zo zose zo ku ishuri bafite, cyangwa se niba nta n'imwe muri zo, yaba make cyane yo gusoma cyangwa umubare wabo."}
+{"id": "education.policy.100", "hyp": "Kuri za kaminuza, ku i Igisubizo na ku i i Mbere Porogaramu Gufungura."}
+{"id": "finance.banking.001", "hyp": "Kugira ngo ufate inkuru ihereranye n'amafaranga, jya uyinjiza mu gihugu cyawe amafoto abyutsa irari ry'ibitsina hamwe n'amafoto abyutsa irari ry'ibitsina."}
+{"id": "finance.banking.002", "hyp": "Mu gitondo cya mbere cy'uwo murongo, umuntu yashyira mu gaciro, aba afite imyaka 5.000."}
+{"id": "finance.banking.003", "hyp": "Umuntu ashishikazwa no kubona amafaranga yo gushyira mu gaciro ari hejuru y'amasantimu 100.000 y'amafaranga."}
+{"id": "finance.banking.004", "hyp": "Hari abantu bagiye bemera ko ari wowe uzajya wishyurira."}
+{"id": "finance.banking.005", "hyp": "Ayo mafaranga azagurwa buri kwezi mu gihe cy'imyaka 24 azaba atanzwe buri kwezi."}
+{"id": "finance.banking.006", "hyp": "Buri mwaka, abantu 16 ku ijana bashishikazwa n'ayo mafaranga."}
+{"id": "finance.banking.007", "hyp": "Umuntu ashobora kwishyura amafaranga y'ikiruhuko cya nyuma ari buhabwe amafaranga make."}
+{"id": "finance.banking.008", "hyp": "Kugira ngo umuntu agire icyo ageraho bisaba ko abara amafaranga ahwanye na miriyoni 5 z'amadolari y'amanyamerika."}
+{"id": "finance.banking.009", "hyp": "Andika aderesi zawe muri ayo mezi atatu ya nyuma."}
+{"id": "finance.banking.010", "hyp": "Abantu bavuga ko amafaranga wahembwaga aba ari ay'agaciro kenshi."}
+{"id": "finance.banking.011", "hyp": "Ntuzigere na rimwe wifatanya n'umuntu uwo ari we wese, hakubiyemo n'abakozi ba banki."}
+{"id": "finance.banking.012", "hyp": "Iyo banki ntizigera igusaba ko mwajya muri telefoni cyangwa muri telefoni."}
+{"id": "finance.banking.013", "hyp": "Yarenze igihe: Komeza>> Ukwezi Gishya Bivuye"}
+{"id": "finance.banking.014", "hyp": "A Cyangwa Ako kanya ku 24 - ISAHA Serivisi Umurongo:."}
+{"id": "finance.banking.015", "hyp": "Mu gihe cy'umunsi umwe, hari imirimo y'ubucuruzi ikorwa mu gihe cy'ubucuruzi."}
+{"id": "finance.banking.016", "hyp": "Ushobora kureba uko washyira mu gaciro maze ukagura ibintu ukoresheje ibikoresho byacu bya elegitoroniki."}
+{"id": "finance.banking.017", "hyp": "Hari inkuru ivuga iby'ukuntu abantu bagera ku 1.000 batungwa n'amafaranga."}
+{"id": "finance.banking.018", "hyp": "Igitabo cyawe cyitwa cheques."}
+{"id": "finance.banking.019", "hyp": "Ibiro by'ishami bizaba byegereje saa 3: 39 za mu gitondo ku wa Gatandatu."}
+{"id": "finance.banking.020", "hyp": "ABACUNZA baha abayoboke babo amafaranga n'amafaranga."}
+{"id": "finance.banking.021", "hyp": "Vuga inkuru y'ibyabaye mu gihe cy'ikiruhuko cy'iza bukuru yo muri Ej Heza."}
+{"id": "finance.banking.022", "hyp": "Leta itanga amafaranga yo kugura ukurikije ingingo z'ingenzi zo mu rwego rwo hejuru z'ibiro by'ishami by'Abahamya ba Yehova."}
+{"id": "finance.banking.023", "hyp": "Muri kamere y'amafaranga umuntu abonamo inyungu nyinshi ugereranyije n'inkuru zisanzwe zihereranye n'amafaranga."}
+{"id": "finance.banking.024", "hyp": "Ushyira mu gaciro mu birebana no gushyira mu gaciro ku bihereranye no gushyira mu gaciro kwawe."}
+{"id": "finance.banking.025", "hyp": "Kugira ngo uhindure nomero zawe za telefoni, jya usura ibiro by'ishami ibyo ari byo byose uri kumwe n'igihugu cyawe."}
+{"id": "finance.banking.026", "hyp": "Muri iki gihe, amafaranga yo mu rwego rw'amahanga ashobora kwishyurwa kuri banki."}
+{"id": "finance.banking.027", "hyp": "Abantu bakiri bato bakora imirimo y'ubucuruzi, bashobora kuguza inguzanyo badakoresheje amafaranga."}
+{"id": "finance.banking.028", "hyp": "Inkuru yawe imaze igihe gito yar ari ukuri bitewe n'impamvu z'umutekano."}
+{"id": "finance.banking.029", "hyp": "Kuvugurura Ibisobanuro Kuri Bya Serivisi"}
+{"id": "finance.banking.030", "hyp": "Komite y'Igihugu y'u Rwanda yatumye umubare w'amafaranga yo muri banki urushaho kwiyongera."}
+{"id": "finance.banking.031", "hyp": "Jya ugira ibyo wandika ku bihereranye n'amafaranga winjiza hamwe n'amafaranga winjiza kugira ngo ukoreshe mu mirimo yawe."}
+{"id": "finance.banking.032", "hyp": "Isuzume amafaranga yawe: Mbere yo gukoresha amafaranga yawe."}
+{"id": "finance.banking.033", "hyp": "Ihame rya Bibiliya ririnda umuryango wawe gukoresha amafaranga atari yiteze."}
+{"id": "finance.banking.034", "hyp": "Kugira ngo umuntu yimenye neza neza, bisaba ko abanza kubitekerezaho mbere y'igihe."}
+{"id": "finance.banking.035", "hyp": "Ndabashimira ku bwo kuba mwajyanye na Adria."}
+{"id": "finance.banking.036", "hyp": "Kugira ngo ushobore kurambura iyi nkuru ivuga iby'ubucuruzi buto, ushyireho impamyabushobozi bw'ibarura, uburenganzira bwo gutanga imisoro, n'ubw'igihugu cy'abantu b'ikimenyetso."}
+{"id": "finance.banking.037", "hyp": "Inkuru ifitanye isano n'iyo ngingo ishobora gushyirwa ku rutonde rw'ibitabo byemewe cyangwa byombi, kandi nawe ugahitamo iryo tegeko igihe uzaba urimo ushyira umukono kuri iryo tegeko."}
+{"id": "finance.banking.038", "hyp": "Hari inkuru ivuga ko umubyeyi cyangwa umurinzi ashobora kuraga umwana we, kandi umwana na we akaba ashobora kubikora igihe azaba ageze mu za bukuru."}
+{"id": "finance.banking.039", "hyp": "Iyo banki izagusaba aderesi yawe kugira ngo igire icyo ivuga kuri aderesi yawe."}
+{"id": "finance.banking.040", "hyp": "Inkuru ivuga iby'igihe cy'uburangare bw'icyo gitabo, ifatwa nk'aho ari inkuru y'impimbano, maze ugasubira kugasura ukoresheje imvugo y'ikigereranyo."}
+{"id": "finance.banking.041", "hyp": "Buri kwezi, haba hari inyandiko icapwe n'ibiro by'ishami, cyangwa izo mu biro by'ishami."}
+{"id": "finance.banking.042", "hyp": "i Amagambo ya: OYA, na in i Umubare Bya iminsi in i."}
+{"id": "finance.banking.043", "hyp": "A Itondekanya A BIHAMYE Igiteranyo Kuri Konti: ku i Itariki: Hitamo..., & Kugeza Kureka in."}
+{"id": "finance.banking.044", "hyp": "Ushobora kureka gushyira ibintu kuri gahunda mbere y'uko itariki itaha iba, kandi umushahara wamaze koherezwaho si wo uzakoreshwa mu buryo bwikora:."}
+{"id": "finance.banking.045", "hyp": "Ushobora gusaba amafaranga make ugereranyije n'ayo watanga buri munsi, kandi ukayasaba ho gato."}
+{"id": "finance.banking.046", "hyp": "i, Koresha i Umubare ku i Inyuma Bya i, na OYA Kwemera Ifashayobora Kuva: A Ku i Imashini:."}
+{"id": "finance.banking.047", "hyp": "i Ryari: Injiza, na Gyayo NIBA Gufunga Kuri."}
+{"id": "finance.banking.048", "hyp": "A ni Byemewe kugirango i Igihe Byacapwe ku Na a Iposita ni OYA Mbere Itariki"}
+{"id": "finance.banking.049", "hyp": "Iyo banki ishobora gusubizaho izina ry'irihimbano ry'irihimbano ridafite aho rihuriye n'iryo hinduka, cyangwa se nta mafaranga ahagije ufite."}
+{"id": "finance.banking.050", "hyp": "Mbere y'uko iyo banki irangiza, igomba kubanza gusaba ko yahabwa aho hantu, maze banki ikakubwira ko utinze."}
+{"id": "finance.banking.051", "hyp": "Ugomba kwishyura umwenda w'amafaranga yawe, imyenda yawe n'intego y'uguza."}
+{"id": "finance.banking.052", "hyp": "Hafashwe umwanzuro ku bihereranye no kwishyura inguzanyo yose mu buryo bwuzuye, igaragazwa muri umubare w'iminsi y'akazi ivugwa ku buryo bw'imiterere."}
+{"id": "finance.banking.053", "hyp": "Iyo ufashe inguzanyo, iyo banki iba igaragaza impamvu y'ingenzi yatumye ugaruka mu nyandiko z'umwimerere wasabaga ko ugaruka."}
+{"id": "finance.banking.054", "hyp": "Umuntu uguza agomba kubanza kwishyura ayo mafaranga mu gihe atayahawe, bityo akaba arimo asoma gihamya y'uko uzayerekana mbere y'uko uyandika."}
+{"id": "finance.banking.055", "hyp": "Ushobora gusaba gahunda igaragaza ukuntu buri kantu kose gashishikaza umuntu, n'ukuntu kagabanya uburemere bw'ibyo akora."}
+{"id": "finance.banking.056", "hyp": "Umuntu aba yemerewe kubishyura hakiri kare, kandi iyo banki irakubwira niba ari wowe uyiguze."}
+{"id": "finance.banking.057", "hyp": "Niba utakaje icyo kibazo, uzabaze ku biro by'ishami mbere y'uko itariki iza kuba."}
+{"id": "finance.banking.058", "hyp": "Uburyo ubwo ari bwo bwose bwo gukoresha imvugo y'ikigereranyo bushyirwa mu nyandiko, kandi amagambo umuntu asezeranyije kuri icyo kibazo ntahagije."}
+{"id": "finance.banking.059", "hyp": "Raporo z'iyo banki zishyurwa n'umurage w'iyo banki."}
+{"id": "finance.banking.060", "hyp": "Ushobora kumubaza icyo kibazo, maze ukibaza niba hari ikosa wakoze muri iyo raporo cyangwa niba ari ukuri."}
+{"id": "finance.banking.061", "hyp": "Kugira ngo igihugu cyongere guhabwa agaciro, ugomba kugiha agaciro, kandi ushobora gusaba ko wakigura."}
+{"id": "finance.banking.062", "hyp": "Iyo banki iguhaye izina ry'igihugu cyawe, bituma uba umuntu uzi kwandika."}
+{"id": "finance.banking.063", "hyp": "Iyo uguza inguzanyo burundu, iyo banki igena uko izayivuza kandi ikaguha ibaruwa yumvikana neza."}
+{"id": "finance.banking.064", "hyp": "Umuntu ashobora gutanga inguzanyo y'ubucuruzi mu byiciro kimwe n'uko bayishyurira ibikoresho."}
+{"id": "finance.banking.065", "hyp": "Kugira ngo abagize iryo tsinda babone inguzanyo, bagomba kubanza kuyishyuriraho, Urutonde rw'abagize uwo muryango n'iminota y'iminota y'umuhanzi."}
+{"id": "finance.banking.066", "hyp": "Amafaranga yo mu rwego rw'itsinda aba akeneye ibirundo bibiri."}
+{"id": "finance.banking.067", "hyp": "Impamyabushobozi: ya: A BIHAMYE, i na i ya: i."}
+{"id": "finance.banking.068", "hyp": "Iyo umuntu ashishikajwe n'amafaranga n'igihe ayo mategeko agomba gukoresha mu buryo bushyize mu gaciro, kandi ayo mategeko na yo arayagabanya."}
+{"id": "finance.banking.069", "hyp": "Urwo rutonde rw'ibitabo byemewe bya Bibiliya, rwerekana urutonde rw'ibintu by'ingenzi bigize gahunda y'ugusenga k'ukuri n'iby'umubiri, rugizwe n'amazu y'ibiro by'ishami n'ibyo mu rugo."}
+{"id": "finance.banking.070", "hyp": "Iyo konti ntipfa kwitera imbere ngo igire amafaranga menshi cyane nk'ashyirwaho mu rwego rw'igihugu."}
+{"id": "finance.banking.071", "hyp": "- Konti in i Intonde i, na A in i ku i Inkomoko Bya i."}
+{"id": "finance.banking.072", "hyp": "Mpuzamahanga i Izina:, Konti: Umubare, banki, na i Inyandikoporogaramu i Ifishi% S: ya:, na A Gutinda i."}
+{"id": "finance.banking.073", "hyp": "Umubare w'amafaranga akoreshwa mu kubaka, ni umubare w'iyo banki igihe iyo banki yabaga itacyemewe mu nyandiko, keretse gusa iyo yabaga yemewe mu nyandiko."}
+{"id": "finance.banking.074", "hyp": "Uramutse umaze kubona amafaranga yo gukoresha muri banki, ushobora kuyishyurira kandi ukayareka, uwo mukozi aguhe amafaranga yo kwishyura buri kintu cyose washoboraga kubona."}
+{"id": "finance.banking.075", "hyp": "Mbere yo kuva kuri wa mukozi, kubona ayo mafaranga biragukomereye kuko nyuma y'aho biba bigoye cyane kuyakosora."}
+{"id": "finance.banking.076", "hyp": "Iyo banki ntiatuma hagira umuntu wo mu rugo iwawe, kugira ngo akusanyirize ku ikarita yawe cyangwa ku ikarita yawe."}
+{"id": "finance.banking.077", "hyp": "Umwe mu bakozi basura iduka ricuruza imirimo y'ubucuruzi afata ikarita y'abakozi, kandi ushobora guhamagara ibiro by'ishami kugira ngo ubiyemeze."}
+{"id": "finance.banking.078", "hyp": "Isinya Byahinduwe Kuvugurura ku i Na i Kuri Gufungura i Aderesi"}
+{"id": "finance.banking.079", "hyp": "Abantu bemera ko banki ari yo yonyine yemewe."}
+{"id": "finance.banking.080", "hyp": "Iyo umuntu apfuye, ibiro by'ishami bisubiramo iyo nkuru kandi bigasobanura inyandiko z'umuryango zigomba kuzana."}
+{"id": "finance.banking.081", "hyp": "A ni Na: A Indango Umubare, na i banki in muri i Igihe in i -."}
+{"id": "finance.banking.082", "hyp": "Niba udanyuzwe n'icyo gisubizo, ushobora kucyitotombera muri banki y'u Rwanda binyuriye ku muyoboro isohora."}
+{"id": "finance.banking.083", "hyp": "Kugira ngo amafaranga yo kugura ibintu ata agaciro, birindwa n'amafaranga atanzwe."}
+{"id": "finance.banking.084", "hyp": "Ubwo burinzi ntibutwikira ibintu byose byangiritse, kandi abakozi bazakubwira iby'ibintu biri hanze y'uwo mugambi."}
+{"id": "finance.banking.085", "hyp": "Ntukandikire ku ikarita cyangwa ngo uyishyire ku ikarita."}
+{"id": "finance.banking.086", "hyp": "A ni Byasohowe Nyuma i, na i Gishya A Gishya Umubare."}
+{"id": "finance.banking.087", "hyp": "ni Nyuma Telefone Umubare."}
+{"id": "finance.banking.088", "hyp": "Inyuma Bya ku a Na OYA i Ijambobanga... in Ibisobanuro"}
+{"id": "finance.banking.089", "hyp": "Rimwe na rimwe, umuntu ashobora kwibukira ku isoko, maze indi banki ikaba idashobora kwishyurwa."}
+{"id": "finance.banking.090", "hyp": "A ya: ni ku A Na:."}
+{"id": "finance.banking.091", "hyp": "Inkuru ihereranye n'amafaranga, ntigaragaza ko umuntu afite ubushobozi bwo kwishyura ibintu runaka, kandi amafaranga yashyira mu gaciro munsi y'amasaha make arafungwa."}
+{"id": "finance.banking.092", "hyp": "Hari inkuru yo muri iki gihe ishobora kuba yarashyizeho gahunda yo kugabanya umubare runaka w'amafaranga n'umubare w'amafaranga yavuzwe muri urwo rwandiko."}
+{"id": "finance.banking.093", "hyp": "Birenzeho, Himura & Amafaranga in Mbere A ni NIBA."}
+{"id": "finance.banking.094", "hyp": "Hatanzwe icyemezo gishyize mu gaciro cy'uko umuntu yashyira mu gaciro mu birebana n'inganyagaciro cyangwa ko agomba kugira impuhwe."}
+{"id": "finance.banking.095", "hyp": "Iyo banki ntiha umuntu icyemezo nk'icyo."}
+{"id": "finance.banking.096", "hyp": "Amafaranga menshi ashobora gutangwa hakurikijwe amategeko arebana no kugabanya amafaranga, kandi uguza ashobora kubaza aho ayo mafaranga ava."}
+{"id": "finance.banking.097", "hyp": "Ushobora kugenda aho gusubiza icyo kibazo, maze banki ikakwanga."}
+{"id": "finance.banking.098", "hyp": "Iyo umuntu arangije iyo nkuru, abona amagambo asoza, kandi ugomba gushyira mu gaciro kw'ibumoso."}
+{"id": "finance.banking.099", "hyp": "A Aderesi Umubare ni OYA Kuri a Gishya"}
+{"id": "finance.banking.100", "hyp": "Telefone Umubare UYUMUNSI kugirango Bivuye NONEAHA ku"}
+{"id": "finance.mobile_money.001", "hyp": "Midori * 182 yohereza amafaranga, amafaranga yo kwishyura cyangwa kugura igihe cy'indege."}
+{"id": "finance.mobile_money.002", "hyp": "BYAKIRIWE Bivuye 1. 2. 3. 4. 5"}
+{"id": "finance.mobile_money.003", "hyp": "Feem: 100 RWF."}
+{"id": "finance.mobile_money.004", "hyp": "Byanze"}
+{"id": "finance.mobile_money.005", "hyp": "Kuri Emeza i"}
+{"id": "finance.mobile_money.006", "hyp": "Ushobora kureka akazi ako ari ko kose gatanzweho amafaranga."}
+{"id": "finance.mobile_money.007", "hyp": "Imimerere yawe ihinduka mu buryo bugira ingaruka nziza."}
+{"id": "finance.mobile_money.008", "hyp": "Ntuzigere na rimwe wifatanya n'umuntu uwo ari we wese."}
+{"id": "finance.mobile_money.009", "hyp": "-.: 1 - - - -. -: 24.: 24."}
+{"id": "finance.mobile_money.010", "hyp": "N'ubundi kandi, kugira ngo uhabwe amafaranga y'ubucuruzi agera ku 3.000, wabigezeho."}
+{"id": "finance.mobile_money.011", "hyp": "Jya ukorana na MoMopi kandi wishimire ibintu by'ibanze wagura."}
+{"id": "finance.mobile_money.012", "hyp": "Kuri i Umubare? Ako kanya ya: Ifashayobora."}
+{"id": "finance.mobile_money.013", "hyp": "Babonye ibyo wasabye, kandi urimo urabikora."}
+{"id": "finance.mobile_money.014", "hyp": "Aderesi a Serivisi Na:"}
+{"id": "finance.mobile_money.015", "hyp": "Amafaranga winjiza: Ugeze ku 2.000 muri RWF."}
+{"id": "finance.mobile_money.016", "hyp": "Jya winjiza amafaranga kuri telefoni yawe, maze wishyire muri konti yawe."}
+{"id": "finance.mobile_money.017", "hyp": "Jya uzigama amafaranga kandi wihe umwenda muto w'i MoKsh."}
+{"id": "finance.mobile_money.018", "hyp": "Bya ni ku Igihe Kuri Birenzeho"}
+{"id": "finance.mobile_money.019", "hyp": "Si ngombwa ko abashinzwe imirimo y'inyongera baguha amafaranga y'inyongera yo kugura ibintu."}
+{"id": "finance.mobile_money.020", "hyp": "Kugenzura Gifitanye isano, * # na Guhitamo."}
+{"id": "finance.mobile_money.021", "hyp": "Jya utanga impano zo gushyigikira umurimo wo kubwiriza mu mugi wa Mutuelle de Santé ukoresheje amafaranga yimukanwa."}
+{"id": "finance.mobile_money.022", "hyp": "Na: Igihugu:."}
+{"id": "finance.mobile_money.023", "hyp": "Umaze igihe kingana iki ugabanyije umubare w'amafaranga ukoresha buri kwezi."}
+{"id": "finance.mobile_money.024", "hyp": "OYA i Inyandikoporogaramu Kuri."}
+{"id": "finance.mobile_money.025", "hyp": "Jya ukoresha amafaranga ahagije kugira ngo ukoreshe."}
+{"id": "finance.mobile_money.026", "hyp": "Jya ukoresha amafaranga y'ishuri mu buryo butaziguye ukoresheje amategeko y'abanyeshuri."}
+{"id": "finance.mobile_money.027", "hyp": "Ntukareke telefoni yawe mu gihe hari undi muntu uyikoresha."}
+{"id": "finance.mobile_money.028", "hyp": "i Izina: Mbere Kohereza."}
+{"id": "finance.mobile_money.029", "hyp": "Hashize imyaka igera ku 2.700 Komite y'Ubucuzi y'i Kigali. Ref: 8832."}
+{"id": "finance.mobile_money.030", "hyp": "- Inyuma Kubaza...:.:. Na:."}
+{"id": "finance.mobile_money.031", "hyp": "A < > < / > ya:."}
+{"id": "finance.mobile_money.032", "hyp": "Icyo gihe ikirere kiba kigizwe n'ubushyuhe bukabije, ku buryo ubu umwuka wacyo ugenda ugabanuka, maze ukishyura nyuma y'aho."}
+{"id": "finance.mobile_money.033", "hyp": "Jya utanga imisoro yo gukoresha amafaranga atubutse kandi usubire mu magambo y'umubare wawe."}
+{"id": "finance.mobile_money.034", "hyp": "Iyo wimuriwega kugira ngo ukoreshe amafaranga menshi, byatumaga ugira icyo ugeraho."}
+{"id": "finance.mobile_money.035", "hyp": "Jya ukora akazi ko mu rugo ka MoMo, maze ukore imirimo irebana n'igihembo cyose."}
+{"id": "finance.mobile_money.036", "hyp": "Umukoro Byarengeje igihe i Ibikubiyemo Ibumoso: Gufungura, i Inyandikoporogaramu Kuri Tangira & vendorShortName; A Gishya."}
+{"id": "finance.mobile_money.037", "hyp": "Izina: ya: Telefone Umubare ni OYA i Izina: Ikitezwe: Ikitezwe:, Kureka na Kugenzura i Umubare Mbere Kohereza."}
+{"id": "finance.mobile_money.038", "hyp": "A cy/ byagarajwe OYA i Ikindi, Tegereza Mbere Kohereza i."}
+{"id": "finance.mobile_money.039", "hyp": "A ni Nyuma i Igihe in i & Ubutumwa, Na: i."}
+{"id": "finance.mobile_money.040", "hyp": "Umuntu ashobora gucika intege ari uko gusa uwo muntu amaze kuguza amafaranga, cyangwa akaba yarayakoresheje, kandi abo bantu bakaba bagomba kwitabwaho mu buryo bwa kinyamaswa niba yarayaretse."}
+{"id": "finance.mobile_money.041", "hyp": "Ntugahe umukozi w'umuhanga ngo abe yagerageza ko ibintu birushaho kuzamba."}
+{"id": "finance.mobile_money.042", "hyp": "i OYA Kureremba kugirango iyi Cyangwa Tegereza Kureremba ni Bihari"}
+{"id": "finance.mobile_money.043", "hyp": "Ntuha akazi ako ari ko kose gahwanye n'inshingano yo gutwara abantu kuri telefoni yawe."}
+{"id": "finance.mobile_money.044", "hyp": "i Ibisobanuro Ku i Mbere Kwemera i Na:."}
+{"id": "finance.mobile_money.045", "hyp": "A Ryari: i Igiteranyo ku i Mugaragaza i in Imbere Bya."}
+{"id": "finance.mobile_money.046", "hyp": "A - in ni ku < Urwego: = \"\" > < / >, na A Impugukirwa Kuva: i Umukozi ni OYA < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > < Urwego: = \"\" > < / > i."}
+{"id": "finance.mobile_money.047", "hyp": "Nutanga amafaranga menshi kandi ntugire umuryango, ujye uguma mu iduka maze ubone uko wita ku bandi mbere y'uko ujyayo."}
+{"id": "finance.mobile_money.048", "hyp": "A i KURI Kinini Dogere."}
+{"id": "finance.mobile_money.049", "hyp": "A Gishya A Ntoya, na i Kugabanya Nyuma Cyuzuye Na: Igihugu:."}
+{"id": "finance.mobile_money.050", "hyp": "Hakurikijwe inyandiko yemewe n'amategeko igaragaza ko umuntu afite uburenganzira bwo kuba umuntu runaka, kandi uko umurimo wo kubwiriza usobanura uko bigendekera umuntu mu buryo bushyize mu gaciro."}
+{"id": "finance.mobile_money.051", "hyp": "A ni Kugarura Ku A Serivisi Ryari:, na ni OYA Kugarura ku Telefone."}
+{"id": "finance.mobile_money.052", "hyp": "- Nta na rimwe ask Kuri Soma Inyuma A Cyangwa A Rimwe - Igihe Inyandikoporogaramu."}
+{"id": "finance.mobile_money.053", "hyp": "A ni Byakozwe Nyuma i Ku i, na A OYA Kubaza...."}
+{"id": "finance.mobile_money.054", "hyp": "Telefone ni Irihimbano, Funga i na i Mbere Gusimbuza i Telefone."}
+{"id": "finance.mobile_money.055", "hyp": "Amafaranga akoreshwa mu kugura ibintu si amwe n'ayo muri banki, kandi ayo magambo asobanura uko arindwa."}
+{"id": "finance.mobile_money.056", "hyp": "Kujyana amafaranga kuri banki yawe no kuri konti yawe, na byo bishobora gutuma ubona amafaranga y'ikirenga kuri buri kintu."}
+{"id": "finance.mobile_money.057", "hyp": "A Kuri A Konti: i Konti: Umubare na i Izina:, na Gicurasi i Ibikurikira > Imirimo NIBA Kohereza Nyuma i Gukata - Bidakora."}
+{"id": "finance.mobile_money.058", "hyp": "Iyemeza Mugaragaza i Izina:, na Kureka NIBA Izina: ni."}
+{"id": "finance.mobile_money.059", "hyp": "Uwo mucuruzi yatangiye ubucuruzi bw'ubucuruzi, maze asubira ku isoko ry'iduka ryawe."}
+{"id": "finance.mobile_money.060", "hyp": "Jya ukomeza gukora ako kazi kugeza igihe uzaba ufite ibintu byinshi, kubera ko umucuruzi azagusaba ko wagura."}
+{"id": "finance.mobile_money.061", "hyp": "A, Injiza i Igiteranyo Ryari: i Inyandikoporogaramu OYA Rimwe."}
+{"id": "finance.mobile_money.062", "hyp": "Ntugakomereke umurongo w'Ibyanditswe ukurikije andi mategeko, kandi ntukasabe uwo mucuruzi ko yakwereka muri telefoni niba uwagukoresheje asa n'aho nta cyo amaze."}
+{"id": "finance.mobile_money.063", "hyp": "Kubera ko amazi, amazi n'ishuri ari byinshi cyane, ujye ukoresha neza ayo makuru cyangwa andi masomo y'ishuri."}
+{"id": "finance.mobile_money.064", "hyp": "Ku bw'ibyo, soma izina ry'umuntu ku Mugaragaza mbere yo kwemeza."}
+{"id": "finance.mobile_money.065", "hyp": "& Amafaranga ku i in i Itondekanya Yoherejwe:."}
+{"id": "finance.mobile_money.066", "hyp": "i i, Kugereranya # i Umubare ya: Na: i Umubare ku i."}
+{"id": "finance.mobile_money.067", "hyp": "Rimwe na rimwe, iyo umuntu amaze igihe gito aguze bitewe n'amakosa yakoze bishobora kugenda birushaho kuzamba, kandi abantu bashobora kumubwira ko icyo gihe cyarangiye."}
+{"id": "finance.mobile_money.068", "hyp": "A Ibyatanzwe Ryari: Emeza, na Iyandika Ibyatanzwe Yarenze igihe: ku i Itariki: in i Umwirondoro:."}
+{"id": "finance.mobile_money.069", "hyp": "Mu gihe kiri imbere, hari igihe kiba gifite umwuka ushyushye, kandi ayo mafaranga ava mu mafaranga y'inyongera yinjira mu igaraji."}
+{"id": "finance.mobile_money.070", "hyp": "N'ubwo mbere y'uko ibintu bihinduka, gushyikirana n'abandi bishobora gukorwa mbere y'igihe, mu gihe amategeko agenga iby'iyororoka yaba ari yo agena mbere y'igihe mbere y'igihe uko bizagenda."}
+{"id": "finance.mobile_money.071", "hyp": "A Gukuraho... Mo Imbere i i in i Ibikubiyemo"}
+{"id": "finance.mobile_money.072", "hyp": "ni OYA a BIHAMYE Na i Igipimo Guhindura>> Nyuma in i Ibikubiyemo Cyangwa ku"}
+{"id": "finance.mobile_money.073", "hyp": "Amafaranga akorakoranywa mu bukwe cyangwa mu kibuno, kandi akagumana uwo muntu, afatwa nk'aho ari amafaranga y'uwo muntu."}
+{"id": "finance.mobile_money.074", "hyp": "Iryo tsinda ryagombye kwemera uwaryemeye, kandi uwo muntu yagombye gukomeza kubwiriza nk'uko inkuru z'abo banyeshuri zibigaragaza."}
+{"id": "finance.mobile_money.075", "hyp": "Umuntu watumwe kuri umwe mu bagize iryo tsinda utari ryo, ashobora guterwa inkunga n'uwo muntu, cyangwa akaba yitaweho n'uwo muntu utari Umuhamya."}
+{"id": "finance.mobile_money.076", "hyp": "A Kuri i Ikindi Akazina gato - Urusobe i Mbere Emeza, Kuva: ku -."}
+{"id": "finance.mobile_money.077", "hyp": "Umukoresha ku i Ikindi urusobe A & Ubutumwa Kuva: Mukoresha, na & Ubutumwa ni OYA Bya."}
+{"id": "finance.mobile_money.078", "hyp": "Mpuzamahanga ni, i Igiteranyo i Umukoresha Kubona ni Mbere Emeza."}
+{"id": "finance.mobile_money.079", "hyp": "Igipimo ku Mugaragaza ni i Igipimo, na ni OYA Byahinduwe Nyuma."}
+{"id": "finance.mobile_money.080", "hyp": "i urusobe Na Akira Oya Byakunze Ubutumwa Kugenzura... ni Mbere"}
+{"id": "finance.mobile_money.081", "hyp": "Niba ako gaciro kagiye gashyira mu gaciro kandi nta butumwa bugira ingaruka nziza bugira, jya wita ku gihe n'amafaranga."}
+{"id": "finance.mobile_money.082", "hyp": "Jya ushyira telefoni yawe mu ntoki, kandi ntukareke umukozi uyikoresha ayijyane mu cyumba kugira ngo ayirangize."}
+{"id": "finance.mobile_money.083", "hyp": "i, na Kuri Kuri i."}
+{"id": "finance.mobile_money.084", "hyp": "Umurimo ukora ni wo wonyine ushobora kugabanya imipaka yawe nyuma yo kureba aho ukorera, kandi iduka rito ntirishobora kuwutwara kuri telefoni."}
+{"id": "finance.mobile_money.085", "hyp": "A Imibare i Indango Kuva: i < Urwego: = \"Izina ry' ukoresha\" > < / >, na i Iyemeza & Ubutumwa ni Bya Icyabitswe."}
+{"id": "finance.mobile_money.086", "hyp": "A Ubuzima - Herekana% S i Igihe, na Kugenzura i Igihe ni i Rimwe."}
+{"id": "finance.mobile_money.087", "hyp": "Iyo wa mucuruzi aguhaye igitekerezo nk'icyo, ni bwo gusa uhita ubona ko ibyo bintu ari ukuri."}
+{"id": "finance.mobile_money.088", "hyp": "Nk'uko ayo masezerano asobanurwa, uramutse ushohobewe kuri telefoni cyangwa kuri telefoni, warangiza ugakurikirana ibikoresho byabigenewe kugeza igihe uzajye ubishyura."}
+{"id": "finance.mobile_money.089", "hyp": "i IGIKUBO, Akira Rimwe Mbere Kikoresha."}
+{"id": "finance.mobile_money.090", "hyp": "Kikoresha in i Ibikubiyemo Cyangwa Ku i Serivisi Mbere i Ibikurikira > Itariki:."}
+{"id": "finance.mobile_money.091", "hyp": "Ubutumwa bugusaba kohereza amafaranga imbere y'umubare w'abantu ku giti cyabo kugira ngo ubone igihembo ni OYA Bivuye i Mukoresha."}
+{"id": "finance.mobile_money.092", "hyp": "Ubutumwa Koresha i Uwohereza Izina:, na A Uwohereza Izina: ni A Impamvu Kuri i - Umubare."}
+{"id": "finance.mobile_money.093", "hyp": "Imbere A Rimwe - Igihe Ijambobanga Kuri A, ATARIIGIHARWE NIBA i Kuri Kuva: i banki Cyangwa Kuva: Akazina gato."}
+{"id": "finance.mobile_money.094", "hyp": "in i Ibikubiyemo, na A Inyandiko ni Ku i Serivisi."}
+{"id": "finance.mobile_money.095", "hyp": "Ayo magambo yatanzwe n'umukinnyi w'imikino ngororangingo nyuma yo kureba ikintu runaka, aho guhabwa mwene wabo uri wenyine."}
+{"id": "finance.mobile_money.096", "hyp": "Iyo abagize umuryango bagize icyo bavuga ku birebana n'urupfu rw'abantu babaga bashinzwe gutanga amaturo, ayo mashanyarazi aba akonje."}
+{"id": "finance.mobile_money.097", "hyp": "Hanyuma, uwo musoro asobanura ushobora kubona ukuri n'inyandiko zigomba gutuma umuntu agira icyo ageraho."}
+{"id": "finance.mobile_money.098", "hyp": "Umuntu ukora imirimo y'ubucuruzi ahabwa amafaranga n'amafaranga yishyurwa, kandi hari itandukaniro riri hagati y'umunsi n'aho umukozi aba ari we ugomba kunga ubumwe."}
+{"id": "finance.mobile_money.099", "hyp": "Ushobora gutanga raporo y'umuntu ukora imirimo y'agahato, akaba yarashinje ko yagombaga guhabwa amafaranga y'inyongera cyangwa akagusaba guhabwa abakozi, kandi uwo mukozi ashobora gutakaza ibarura rye."}
+{"id": "finance.mobile_money.100", "hyp": "ya: iyi Herekana% S i Igiteranyo, i Bijyanye n'umutungo, i Umukozi Umubare, na i Igihe."}
+{"id": "finance.sms_informal.001", "hyp": "Mbese, umuturage yaba yarahawe amafaranga nohereje mu karere k'iwacu?"}
+{"id": "finance.sms_informal.002", "hyp": "Abo bapolisi bantumye ngo njyane mu modoka, nzabigura ejo."}
+{"id": "finance.sms_informal.003", "hyp": "Mama we, ni we wayoboye iryo shuri ku wa Gatanu."}
+{"id": "finance.sms_informal.004", "hyp": "Ku i urusobe ni Hasi."}
+{"id": "finance.sms_informal.005", "hyp": "Mu gihe ubigenje utyo, ujye umpamagara."}
+{"id": "finance.sms_informal.006", "hyp": "Umubare Kohereza Inyuma"}
+{"id": "finance.sms_informal.007", "hyp": ", Yoherejwe:.. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."}
+{"id": "finance.sms_informal.008", "hyp": "Mbese, ushobora kunkorera abantu 20.000 kugeza ku iherezo ry'ukwezi?"}
+{"id": "finance.sms_informal.009", "hyp": "Inama iba buri munsi, ni 4 pms, igatanga impano."}
+{"id": "finance.sms_informal.010", "hyp": "Mbese, uwo muntu w'inyaryenge yaba yarigeze ahembwa ku bw'iyo ngazi?"}
+{"id": "finance.sms_informal.011", "hyp": "Ngiye kohereza iyo nzu ku wa Mbere, umushahara wanjye uri hafi kurangira."}
+{"id": "finance.sms_informal.012", "hyp": "Thox we yahawe ikaze!"}
+{"id": "finance.sms_informal.013", "hyp": "Abantu b'i Huye bari mu rugero rungana iki?"}
+{"id": "finance.sms_informal.014", "hyp": "Inyandikonyakwirema i Konti: Umubare Mbere I."}
+{"id": "finance.sms_informal.015", "hyp": "Ese mubyara wawe w'uwo mwashakanye akeneye amafaranga 50 yo kwa muganga?"}
+{"id": "finance.sms_informal.016", "hyp": "Ntugatume kuri uwo mubare, ahubwo ni nk'aho uri umukozi w'amaguru."}
+{"id": "finance.sms_informal.017", "hyp": "Natakaje telefoni yanjye, gukankamira mamao."}
+{"id": "finance.sms_informal.018", "hyp": "Muze muri banki mfite imyaka 10."}
+{"id": "finance.sms_informal.019", "hyp": "Twakoranyije impapuro z'amaturo zo gutangaho impano y'ubukwe."}
+{"id": "finance.sms_informal.020", "hyp": "Ifashishe umuriro w'amashanyarazi."}
+{"id": "finance.sms_informal.021", "hyp": "Mbese, icyo giciro cy'amafaranga cyaba cyaragurwaga?"}
+{"id": "finance.sms_informal.022", "hyp": "Umunsi mukuru w'ivuka wari ushimishije!"}
+{"id": "finance.sms_informal.023", "hyp": "Uwo muyobozi w'icyo kigo yavuze ko bakeneye kopi y'iyo Bibiliya."}
+{"id": "finance.sms_informal.024", "hyp": "Jya uruhuka ufite imyaka 10 kandi ukomeze kuruhuka."}
+{"id": "finance.sms_informal.025", "hyp": "ni, Nyuma."}
+{"id": "finance.sms_informal.026", "hyp": "I ku 3 k, r & Ongera?"}
+{"id": "finance.sms_informal.027", "hyp": "Uwo mukozi yampaye ibindi 500, mbese, ibyo ni ibintu bisanzwe?"}
+{"id": "finance.sms_informal.028", "hyp": "Amaherezo naje kubona ko Linch ari we wasigaye."}
+{"id": "finance.sms_informal.029", "hyp": "Turagutera inkunga yo gutanga amafaranga y'i Mutuelle muri iki cyumweru."}
+{"id": "finance.sms_informal.030", "hyp": "Reba index."}
+{"id": "finance.sms_informal.031", "hyp": ", i Ku i < Urwego: = \"Izina ry' ukoresha\" > < / > Oya Kureremba. Akira i & Amafaranga ku Umurongo:?"}
+{"id": "finance.sms_informal.032", "hyp": "I Kohereza: 8.500."}
+{"id": "finance.sms_informal.033", "hyp": "urusobe Kuri Kohereza Rimwe Inyuma."}
+{"id": "finance.sms_informal.034", "hyp": "Mama aba akeneye amafaranga y'i Mutuelle mbere y'umwaka wa Gatanu, cyangwa ntibazongera kubona umwana we."}
+{"id": "finance.sms_informal.035", "hyp": "Ntukoreshe amafaranga y'umushoferi wa bisi."}
+{"id": "finance.sms_informal.036", "hyp": "Nzatuma abandi basigaye nyuma y'aho nviriye i Kimironko."}
+{"id": "finance.sms_informal.037", "hyp": "Amashanyara y'umuriro wageraga kuri telefoni yanjye yibeshye, kandi nzawusoma kugira ngo uyindike."}
+{"id": "finance.sms_informal.038", "hyp": "Muri icyo cyumweru, Tontine yari afite imyaka 4.000, aho kuba 3.000."}
+{"id": "finance.sms_informal.039", "hyp": "Ese ushobora kongeraho, kandi nzagaruka ku Cyumweru?"}
+{"id": "finance.sms_informal.040", "hyp": "Ntusubize uwo mubare 0, maze barambaza bati \"ubu se ko ndi nde? \""}
+{"id": "finance.sms_informal.041", "hyp": "ni Nanone. i ku. i."}
+{"id": "finance.sms_informal.042", "hyp": "Muri iki gihe, hari abaganga bagera ku 30.000."}
+{"id": "finance.sms_informal.043", "hyp": "Papa afite imyaka 12.400 ku muhanda wa phary, ubu nkaba ndi aho ngaho."}
+{"id": "finance.sms_informal.044", "hyp": "Kuri, OYA Kuri. I Byahinduwe Imirongo Iheruka Icyumweru."}
+{"id": "finance.sms_informal.045", "hyp": "Nahawe izina ntari nzi, nawe se ni uko?"}
+{"id": "finance.sms_informal.046", "hyp": "Uwo mukozi yampaye abantu 1.000 kugira ngo nsigare 10.000, kandi na n'ubu ndacyageze ku iduka."}
+{"id": "finance.sms_informal.047", "hyp": "Emeza Izina: i Konti: Mbere I i."}
+{"id": "finance.sms_informal.048", "hyp": "Iryo teraniro ryabereye i Shonow saa kumi n'ebyiri n'igice za nimugoroba, kubera ko imvura yari yaguye."}
+{"id": "finance.sms_informal.049", "hyp": "Icyo gihe naguze ka gakondo kageraga ku 42.000, ku buryo igice cya kabiri cy'icyo gihe uba ushobora kukwohereza incuro 22.000."}
+{"id": "finance.sms_informal.050", "hyp": "Buri mwana akora urugendo rw'ibirometero 3.500 ku ishuri, kandi twembi tujyayo."}
+{"id": "finance.sms_informal.051", "hyp": "Ese ushobora gukomeza kuntaza kugeza ku wa Mbere?"}
+{"id": "finance.sms_informal.052", "hyp": "Nzaha mama imyaka 7.000 ngo ajyane ku mugoroba."}
+{"id": "finance.sms_informal.053", "hyp": "Kohereza Inyuma ki/ bishaje Umubare"}
+{"id": "finance.sms_informal.054", "hyp": "Na n'ubu ndacyafite ububasha bwo gutegeka."}
+{"id": "finance.sms_informal.055", "hyp": "Icyo kimonyo kiri kure cyane, kuko iyo ugeze aho kije, kivana urupapuro muri icyo kigo."}
+{"id": "finance.sms_informal.056", "hyp": "Ako gahigo kajyaga gatwara ikipe 380; si byinshi, ariko nakafashe."}
+{"id": "finance.sms_informal.057", "hyp": "Umugenzi aba ashaka amafaranga yo gukoresha gusa, kandi ntazaba ahembwa amafaranga mu isambu."}
+{"id": "finance.sms_informal.058", "hyp": "Nzajya muri banki y'i Kigali mu mujyi wa 9."}
+{"id": "finance.sms_informal.059", "hyp": "Bohereje uwo mwana mu rugo bitewe n'uko iyo nkone ihombye, aho kuba bitewe n'uko ihombye."}
+{"id": "finance.sms_informal.060", "hyp": "By' umwihariko - ni. I ku NIBA Kohereza i Cyuzuye Izina:."}
+{"id": "finance.sms_informal.061", "hyp": "OYA Gusangiza Rimwe - Igihe Inyandikoporogaramu. Hejuru."}
+{"id": "finance.sms_informal.062", "hyp": "Urutonde rw'ubukwe ruri hafi kurangira, kandi dufite abantu 150.000."}
+{"id": "finance.sms_informal.063", "hyp": "Naguze Eric 5.000 mu gasanduku k'iryo tsinda, maze avuga ko azabitura ku wa Gatanu."}
+{"id": "finance.sms_informal.064", "hyp": "Itsinda & Amafaranga ni ku Umurongo: NONEAHA. I Herekana% S i Ubutumwa Ku i."}
+{"id": "finance.sms_informal.065", "hyp": "Kuri < > < / > ejo ni 3.200. I Igitabo Kabiri?"}
+{"id": "finance.sms_informal.066", "hyp": "I am in & Kugeza. A Ifoto Bya i. I Gufungura i Imeli."}
+{"id": "finance.sms_informal.067", "hyp": "Umwotsi uvuga ko gushyira mu gaciro ari ukugabanya amazi, kandi ibyo bikubiyemo n'amazi."}
+{"id": "finance.sms_informal.068", "hyp": "Ayo mazi yari hejuru y'amazi bitewe n'amariba, kandi nzakwereka ubutumwa buri mu isosiyete y'amazi."}
+{"id": "finance.sms_informal.069", "hyp": "Ku. Kabiri ni."}
+{"id": "finance.sms_informal.070", "hyp": "Uwo muti wari ugizwe n'abantu 6.000."}
+{"id": "finance.sms_informal.071", "hyp": "Umukuru w'icyo kigo yashakaga ifoto y'inzu yangiritse hamwe n'umubare w'amategeko."}
+{"id": "finance.sms_informal.072", "hyp": "Natumye ifoto yanjye, maze mubwira niba yari igiye kuza."}
+{"id": "finance.sms_informal.073", "hyp": "Uwo murinzi w'inzu y'imbohe, aba akeneye igihe cy'amasaha 2.000 cyo gufata telefoni."}
+{"id": "finance.sms_informal.074", "hyp": "Umukiriya i in. Himura Gusangiza Rimwe Ibibabi."}
+{"id": "finance.sms_informal.075", "hyp": "Nyuma y'isaha, nzahamagara umubare ku < > < / >."}
+{"id": "finance.sms_informal.076", "hyp": "Niba umurongo wanjye uri kure yanjye, ujye ukoresha umubare w'umugore wanjye."}
+{"id": "finance.sms_informal.077", "hyp": "Guhindura... i < > < / >. ki/ bishaje Umubare ni Sibyo, OYA Kohereza & Amafaranga."}
+{"id": "finance.sms_informal.078", "hyp": "Muri bisi ijya i Kigali kuva kuri 2, niba ayo mafaranga atari hano nzayabura."}
+{"id": "finance.sms_informal.079", "hyp": "Ndaje ngasiga abandi mirongo itanu."}
+{"id": "finance.sms_informal.080", "hyp": "Ndi hanze ya banki y'ibiro by'ishami by'i Kigali i Niyabuhugo."}
+{"id": "finance.sms_informal.081", "hyp": "Bambwiye ko bazagaruka ejo bari kumwe n'amadarubindi yanjye, none se ushobora kohereza ku manywa y'ihangu?"}
+{"id": "finance.sms_informal.082", "hyp": "Igishimishije ni uko amaherezo naje kugubikira, aho kubikora mbere yaho."}
+{"id": "finance.sms_informal.083", "hyp": "Umuherezo kuri telefoni uri bumare igihe kirekire, kandi nzategereza."}
+{"id": "finance.sms_informal.084", "hyp": "Ntugafate umwanya muto, kuko itsinda ry'abantu rishobora kuwutwikira."}
+{"id": "finance.sms_informal.085", "hyp": "Mbere na mbere mujye mubanza mujyane amaturo y'idini."}
+{"id": "finance.sms_informal.086", "hyp": "I Kohereza 1 Kuri BIHUYE."}
+{"id": "finance.sms_informal.087", "hyp": "Mubyara wacu w'i Ruubavu aba akeneye gukora urugendo rw'ibirometero bigera hafi kuri 16 mu modoka avuye mu bitaro."}
+{"id": "finance.sms_informal.088", "hyp": "Nshobora kohereza abantu 10.000."}
+{"id": "finance.sms_informal.089", "hyp": "Yambwiye ko yamaze kohereza uwo mubare wa kera, akamubwira ngo arebe."}
+{"id": "finance.sms_informal.090", "hyp": "Twagombye kwandika iyo myenda, kubera ko abantu benshi cyane basezeranyije ko bazayishyura muri uko kwezi."}
+{"id": "finance.sms_informal.091", "hyp": "& Umunsi in < > < / > ni < > < / >. < > < / >, Kohereza i & Amafaranga Mbere 8 saa sita z'ijoro."}
+{"id": "finance.sms_informal.092", "hyp": "Beans ni a kilo, kandi ukwezi kwa nyuma ni ko kwari kuraswa."}
+{"id": "finance.sms_informal.093", "hyp": "I 20 NIBA Kohereza < > < / >, Nta kintu na kimwe ku i Umurongo: ya: i Inyuma."}
+{"id": "finance.sms_informal.094", "hyp": "ni ku: Kohereza i ya: i."}
+{"id": "finance.sms_informal.095", "hyp": "Nahawe impano, none ubu ndayiguze."}
+{"id": "finance.sms_informal.096", "hyp": "Umwe muri bo yari tweti, bityo nawuretse ndagaruka."}
+{"id": "finance.sms_informal.097", "hyp": "Urwo rugero rufitanye isano n'amafaranga atanzwe kugira ngo tutayamenya."}
+{"id": "finance.sms_informal.098", "hyp": "Ku i Ofise Ku saa sita z'ijoro. i na."}
+{"id": "finance.sms_informal.099", "hyp": "Baba bashaka ko buri wese mu bashakanye aza ari wenyine cyangwa ngo agire icyo avuga."}
+{"id": "finance.sms_informal.100", "hyp": "Ngiye gusaba Ribeiro kuva ku kazi hakiri kare."}
+{"id": "government_policy.notices.001", "hyp": "Zirikana ibi bikurikira: ibiro bya leta bizafungwa ku wa Gatanu tariki ya 5 Kamena, bigatoza abakozi."}
+{"id": "government_policy.notices.002", "hyp": "Abaturage bose bibuka ko Umuga azaba ku wa Gatandatu w'ukwezi kwa nyuma kuva mu mwaka wa 800 saa mbiri z'ijoro kugeza mu wa 1100."}
+{"id": "government_policy.notices.003", "hyp": "Ubucuruzi bwo gutangaza no gutanga imisoro y'amafaranga, ni ubw'ukwezi kwa Werurwe 31."}
+{"id": "government_policy.notices.004", "hyp": "Amafaranga umuntu atanga azamara igihe runaka, azatuma arushaho guhangayikishwa n'amafaranga hamwe n'inyungu z'abandi."}
+{"id": "government_policy.notices.005", "hyp": "< Urwego: = \"\" > < / > Byose i e - e - e < Urwego: = \"\" > e < / > Sisitemu ku Kuva: 6: A M. M. M. Kuri ya:."}
+{"id": "government_policy.notices.006", "hyp": "Abantu bo mu rwego rw'igihugu bafite ubushobozi bwo gusuzuma uko igihugu cyabo giteye, ubu ni bo bonyine bashobora kubikora."}
+{"id": "government_policy.notices.007", "hyp": "Ikigo cya Leta Zunze Ubumwe z'Amerika Gishinzwe Ibarura, gitumirira abaturage bose b'Abasosiyisiti kugenzura amazina yabo kuri urwo rutonde rw'ibitabo bya Leta Zunze Ubumwe z'Amerika."}
+{"id": "government_policy.notices.008", "hyp": "Ku itariki ya 20 Mata, ibarura ry'ibarura riba riri hafi kurangira."}
+{"id": "government_policy.notices.009", "hyp": "Ibyo umuntu agomba kuba yujuje: Inzira ya Kigali Mianze izafungwa hagati ya saa mbiri n'igice za mu gitondo, kandi saa kumi n'ebyiri n'igice za mu gitondo."}
+{"id": "government_policy.notices.010", "hyp": "Bya ejuru - Kuri Mbere i."}
+{"id": "government_policy.notices.011", "hyp": "Iyo ntara itumirira abantu bujuje ibisabwa gushyira mu bikorwa ibyo basabwa gukora."}
+{"id": "government_policy.notices.012", "hyp": "Tanga Porogaramu Gihinguranya i e - Oya Nyuma 15"}
+{"id": "government_policy.notices.013", "hyp": "Abantu bazaba biteguye kujya mu materaniro ni bo bonyine bazaba bahari."}
+{"id": "government_policy.notices.014", "hyp": "Abantu bose baterwa inkunga yo kwirinda abariganya basaba amafaranga kugira ngo babone akazi cyangwa imirimo runaka."}
+{"id": "government_policy.notices.015", "hyp": "Abantu bakora imirimo ya leta y'i Irembo ari uko gusa bayishyuwe; ntibigera baboherereza amafaranga buri muntu ku giti cye."}
+{"id": "government_policy.notices.016", "hyp": "Ibarura ya: - ki/ bishaje - Ibikurikira > in Byose."}
+{"id": "government_policy.notices.017", "hyp": "Kuri i Ofise Cyangwa kiri kuri interineti Gihinguranya."}
+{"id": "government_policy.notices.018", "hyp": "Amazi azashonga mu karere ka Kicukoro kuwa kane, bitewe n'uko azashonga."}
+{"id": "government_policy.notices.019", "hyp": "Abacuruzi b'abakene bibukijwe kugura ibintu byo mu rwego rwo hejuru gusa n'iby'umwanditsi w'umuhanga."}
+{"id": "government_policy.notices.020", "hyp": "Icyo gihe hazaba inama y'abantu bose izatangirwa ku biro bya kasho kugira ngo baganire ku mutekano uba muri uwo mudugudu."}
+{"id": "government_policy.notices.021", "hyp": "Ababyeyi bibutswa ko iryo shuri rishya ryatangiye ku itariki ya 12 Mutarama."}
+{"id": "government_policy.notices.022", "hyp": "Abize muri iryo shuri bagomba kubanza guhabwa amafaranga mbere yo gutanga raporo ku ishuri."}
+{"id": "government_policy.notices.023", "hyp": "Ibarura rizaba kuva mu mwaka wa 16 kugeza ku wa 30 Kanama."}
+{"id": "government_policy.notices.024", "hyp": "Imbuni zose zo mu mapikipiki zigomba kwambara ingofero, kandi zigaha urubori."}
+{"id": "government_policy.notices.025", "hyp": "Kuba ahantu hatuwe abantu benshi, birabujijwe."}
+{"id": "government_policy.notices.026", "hyp": "Mu Rwanda, ibikapu by'ibikapu by'ibikapu bibuzanyijwe."}
+{"id": "government_policy.notices.027", "hyp": "Imirimo yo kubaka nta kiguzi itemewe n'amategeko, kandi iyo nzu ishobora kwangizwa."}
+{"id": "government_policy.notices.028", "hyp": "Baterwa inkunga yo kujya mu gisirikare mu mwaka wa Mutuelle de Santé mu gihe cy'imyaka 30 mbere y'ukwezi kwa 30 Kamena."}
+{"id": "government_policy.notices.029", "hyp": "Uwo muyobozi azabwira iryo shyanga ku wa Kabiri nimugoroba."}
+{"id": "government_policy.notices.030", "hyp": "Ubutegetsi bwagaragaje ko hari iminsi itatu amahanga yamaze arira."}
+{"id": "government_policy.notices.031", "hyp": "Icyo gihe cy'iminsi mikuru y'igihugu cyo kurwanya Abakomunisiti kizatangira ku itariki ya 7 Mata."}
+{"id": "government_policy.notices.032", "hyp": "Ingaruka z'isuzuma ryakozwe mu rwego rw'igihugu zizatangwa ku rubuga rwa interineti rw'igihugu."}
+{"id": "government_policy.notices.033", "hyp": "Buri wa kane, haba imihango irebana n'ishyingiranwa y'abaturage."}
+{"id": "government_policy.notices.034", "hyp": "Umurimo wo kubwiriza w'i Infra Abayobozi ba leta bamenyesha abaturage ko hari inzira nshya ya bisi yafunguye hagati y'i Namabugo n'i Nagoya."}
+{"id": "government_policy.notices.035", "hyp": "Umuntu uwo ari we wese ufite amakuru ku bihereranye n'icyo cyaha, yagombye gushaka hafi y'ibiro by'abapolisi cyangwa akahamagara 112."}
+{"id": "government_policy.notices.036", "hyp": "Ibiro by'ishami biramutse bivutse ku wa gatatu mu gitondo gusa, bitewe n'uko abakozi bazaba bakorera ibindi bice byo muri icyo cyumweru."}
+{"id": "government_policy.notices.037", "hyp": "Abihaye Imana batateguye ikarita y'igihugu, bagombye kugera ku biro by'iyo banki bakoresheje uburyo bwo kwandika."}
+{"id": "government_policy.notices.038", "hyp": "Itsinda rigizwe n'abantu baziranye rizaboneka ku biro by'ishami kuva ku itariki ya 8 kugeza ku ya 16 Gicurasi, kugeza ku itariki ya 16 Gicurasi kugira ngo rishyirwe ku ncuro ya mbere, kandi rizakorwe."}
+{"id": "government_policy.notices.039", "hyp": "A Ikiranga Mbere Kubaza... A, i ki/ bishaje."}
+{"id": "government_policy.notices.040", "hyp": "Ku itariki ya 30 Kamena, umubare w'amafaranga akoreshwa ku nyungu z'amafaranga ni wo wasohowe, kandi atangazwa binyuriye ku buryo bwo gusora bwasohotse mu buryo bw'imisoro."}
+{"id": "government_policy.notices.041", "hyp": "Niba warwanyije umubare utari wo, uzaze mu rwego rw'igihugu cy'u Rwanda, ukoreshe ubutumwa ubanje gutanga mbere y'uko wongera kubutanga."}
+{"id": "government_policy.notices.042", "hyp": "Uretse n'ibyo, ku wa Gatandatu saa mbiri z'ijoro ni bwo uwo mubare w'amafaranga uzaba ugeze ku Cyumweru saa kumi n'ebyiri n'igice za mu gitondo."}
+{"id": "government_policy.notices.043", "hyp": "Amafaranga yo kugura icyo cyambu cya kane yishyurwa ku muhanda w'intara cyangwa ku irembo ry'iduka."}
+{"id": "government_policy.notices.044", "hyp": "Umuntu ucuruza ibintu ariko akaba ataraka ayo isoko mu mwaka wa 10 w'ukwezi kwe, ashobora kwanga ko mu cyumweru cyakurikiyeho hakwishyurwa umufiyanse."}
+{"id": "government_policy.notices.045", "hyp": "Iyo konsili y'intara izibanda ku bihereranye n'uburyo bwo gukoresha amafaranga mu nama yateganyijwe ku itariki ya 12 Gicurasi mu Nzu y'Ubwami, kuva saa 3: 24 za mu gitondo."}
+{"id": "government_policy.notices.046", "hyp": "Ibisobanuro bitangwa ku birebana n'amafaranga umuntu ashobora gukoresha ku biro by'ishami kugeza ku itariki ya 5 Gicurasi."}
+{"id": "government_policy.notices.047", "hyp": "Bya - ni Gufungura, na Porogaramu Gyayo Gihinguranya i ku."}
+{"id": "government_policy.notices.048", "hyp": "Porogaramu yo guha umwe mu bakozi ntizemera."}
+{"id": "government_policy.notices.049", "hyp": "Amazina y'abahawe inshingano z'igihe gito, azatangazwa ku rubuga rw'intara, kandi nta n'umwe muri bo uzashongerwa kuri platifomu iyo ari yo yose."}
+{"id": "government_policy.notices.050", "hyp": "ku i Ihitamo ni Kuri Kuri in ya: A ku i Bigufi Urutonde."}
+{"id": "government_policy.notices.051", "hyp": "Abana basiba ibintu bya buri munsi, bashobora kubihabwa kuwa kabiri saa mbiri z'ijoro, kuva saa mbiri z'ijoro kugera saa kumi n'ebyiri n'igice za nimugoroba."}
+{"id": "government_policy.notices.052", "hyp": "Jya uzanira umwana ikarita yo ku ishuri, n'indi igaragaza ko nyina afite icyo kiganiro."}
+{"id": "government_policy.notices.053", "hyp": "Amazi azaba ari ku wa kane kuva saa 3: 24 za mu gitondo kugeza saa kumi n'ebyiri z'ijoro."}
+{"id": "government_policy.notices.054", "hyp": "Jya ugura amazi yo kunywa no kuyateka mbere y'uko ayo mazi avura."}
+{"id": "government_policy.notices.055", "hyp": "Imbaraga z'ubwo bucuruzi zizateshwa ku Cyumweru hagati ya saa kumi n'ebyiri za mu gitondo na saa sita kugira ngo zikomeze kwitabwaho."}
+{"id": "government_policy.notices.056", "hyp": "Ikamyo itwara abagenzi ntishobora gukoresha umuhanda uva ku biro by'ishami bishinzwe iby'ubuzima, ngo ijye ku muhanda uvuye ku itariki ya 20 Gicurasi, mu gihe icyo kiraro cyo gihongerwa."}
+{"id": "government_policy.notices.057", "hyp": "Hari igihe imodoka zishobora gukurikira ayo makashe y'urumuri inyuze mu ngirabuzimafatizo."}
+{"id": "government_policy.notices.058", "hyp": "Abantu bakora imirimo y'agahato bagomba kwihutira gukora, kandi bagakurikiza ibendera."}
+{"id": "government_policy.notices.059", "hyp": "Imiyoboro yo kuwa gatanu igera kuwa gatanu muri iki cyumweru, kubera ko kuwa kane ari umunsi mukuru w'abantu bose."}
+{"id": "government_policy.notices.060", "hyp": "Mu gihe cyo gushyira ibintu by'ingenzi mu nzu, ujye ubishyira kuri gahunda saa mbiri z'ijoro."}
+{"id": "government_policy.notices.061", "hyp": "Na n'ubu, mu biro by'ingirabuzimafatizo hashobora kubamo intashya, harimo n'ibindi bintu byo mu rwego rwa shimi, kandi umuntu ashobora kwitotomba."}
+{"id": "government_policy.notices.062", "hyp": "Mu gihe cyo ku itariki ya 18 Gicurasi, ujye ukomeza guhambira imbwa cyangwa imbere yayo."}
+{"id": "government_policy.notices.063", "hyp": "Iryo tsinda ry'abantu bashinzwe kwita ku bageze mu za bukuru rizavuga ko imbwa z'inkazi zishobora gupatwa ku buntu aho umuyobozi w'uwo mudugudu azatangaza."}
+{"id": "government_policy.notices.064", "hyp": "Ibarura ry'ibarura riri hafi kurangira, kandi rikorwa mu biro bya kasho."}
+{"id": "government_policy.notices.065", "hyp": "Ikiranga, na Kugenzura i Ivuganyuguti Bya Izina: Mbere i."}
+{"id": "government_policy.notices.066", "hyp": "Idosiye ya: BYAKIRIWE Ku i Ofise amasaha, na Idosiye ni."}
+{"id": "government_policy.notices.067", "hyp": "Mu turere tw'intara gusa hashobora kuba harimo n'abantu b'abahanga mu gukora imirimo y'ubucuruzi."}
+{"id": "government_policy.notices.068", "hyp": "Abantu bavuga ururimi rw'amarenga baracyahagarara ku isaha akarere k'intara kashinzwe, hakubiyemo n'igihe cy'iyo gahunda."}
+{"id": "government_policy.notices.069", "hyp": "Abavuye muri iyo nzu y'imikino bashobora gukora ubushakashatsi mu rwego rw'igihugu ku ishuri ryitwaga ko riri mu gihe cyo kubarura."}
+{"id": "government_policy.notices.070", "hyp": "- Ku 7: A M. M., na A ni i in i Amabwiriza."}
+{"id": "government_policy.notices.071", "hyp": "Imibanire y'abashakanye ntizigera yandikwa ku munsi abakozi bazaba bakorera mu rukiko rukoreramo ibikoresho bya elegitoroniki."}
+{"id": "government_policy.notices.072", "hyp": "Abantu bashakanye bamaze gusoma igitabo cy'imfashanyigisho ya 14 Kamena, bagombye kugera ku itariki ya 21 Kamena, kandi ntibakeneye igitabo gishya."}
+{"id": "government_policy.notices.073", "hyp": "Muri icyo gihugu hari amazina y'icyubahiro y'abantu bo mu midugudu nk'iyo yatangiye ku wa Mbere, kandi ba nyir'iyo midugudu bazanye ikarita yo mu rwego rw'igihugu."}
+{"id": "government_policy.notices.074", "hyp": "Umuntu urimo akusanya umutwe w'undi muntu maze akamwandikira, n'umuhanzi w'uwo muntu uwo ari we wese."}
+{"id": "government_policy.notices.075", "hyp": "Buri kwezi, ibiro by'intara biba byitotomba ku wa Mbere wa buri kwezi."}
+{"id": "government_policy.notices.076", "hyp": "Abo bantu bombi bagombye guterana, kandi buri wese muri bo yagombye kuzana impapuro izo ari zo zose bafatiraho impapuro."}
+{"id": "government_policy.notices.077", "hyp": "Mu gihe cy'umurimo wo kubaka, hazatangwa icyemezo cy'uko imirimo y'ubwubatsi izakorwa."}
+{"id": "government_policy.notices.078", "hyp": "Mbere y'uko uburenganzira bwo kubaka ubwo buryo busohoka, ugomba kubuhagarika."}
+{"id": "government_policy.notices.079", "hyp": "Rimwe - Hejuru: OYA Gishya Idosiye ku Bya A Umukoro."}
+{"id": "government_policy.notices.080", "hyp": "Abahanga mu bya siyansi batanga itangazo ku rubuga rw'intara no ku rubuga, kandi hari uburyo butandukanye bukoreshwa ku biro bya Leta Zunze Ubumwe z'Amerika."}
+{"id": "government_policy.notices.081", "hyp": "Itariki y'ibyo abahanga mu bya siyansi babona, ni iy'ingenzi cyane, kabone n'ubwo indi tariki yaba ihuza n'imiyoboro ihuza abantu benshi."}
+{"id": "government_policy.notices.082", "hyp": "Inteko y'ishuri iri ku cyambu, kandi umurambi wasigaye mu biro bye nta wuzabumburwa."}
+{"id": "government_policy.notices.083", "hyp": "Iyo porogaramu izatangirwa mu Nzu y'Ubwami icyo gihe, igacapwa mu buryo bwuje urukundo."}
+{"id": "government_policy.notices.084", "hyp": "Abantu bo mu ngirabuzimafatizo ziri hafi y'urwo ruzi, bagombye gusunikira amatungo kujya hejuru cyane, kubera ko amazi agenda yiyongera."}
+{"id": "government_policy.notices.085", "hyp": "Iryo shuri nirigera aho urwo ruzi ruzabera, rizakoreshwa igihe gito."}
+{"id": "government_policy.notices.086", "hyp": "Jya utega amatwi nyir'inzu, kandi ntukategereze ko baguterefona niba usanzwe uri ahantu hateje akaga."}
+{"id": "government_policy.notices.087", "hyp": "Urwo rugendo rwo kwizihiza urwo rugendo ruzajya ruhagarara mu gihe cy'isaha imwe, kandi porogaramu ya porogaramu ishyirwa ku biro bya kasho."}
+{"id": "government_policy.notices.088", "hyp": "Nyuma y'aho abapolisi bakurikiwe n'abapolisi, kandi ntibinjira muri icyo gice."}
+{"id": "government_policy.notices.089", "hyp": "Muri uko kwezi, ako karere gakubiyemo kugabanya ibirundo by'abantu bari mu nzira y'ingenzi, kandi abaturage b'aho bagombye kuzana ishati cyangwa ishapu."}
+{"id": "government_policy.notices.090", "hyp": "Uwo muyobozi w'uwo mudugudu yavuze ko hari abantu benshi, kandi ko mbere y'aho umuntu wo muri uwo mudugudu w'umuturage adashobora kuza afite impamvu zumvikana zituma amenyesha uwo muyobozi mbere y'aho."}
+{"id": "government_policy.notices.091", "hyp": "Abagenzi basabwa kurera abana munsi y'imyaka itanu, kugira ngo babane mu gihe cy'ikiruhuko cy'ubuzima cyo ku wa Gatanu mu gitondo."}
+{"id": "government_policy.notices.092", "hyp": "Ubusimoni ni umudendezo, kandi abana bagombye kuzanwa n'ifasi irumbuka."}
+{"id": "government_policy.notices.093", "hyp": "Inama yo gusobanura iby'ayo mazi mashya, izaba iri ku biro by'iyo kasho ku wa Mbere saa kumi n'ebyiri z'ijoro."}
+{"id": "government_policy.notices.094", "hyp": "Uwo mwanzuro ukorwa n'abantu bo hanze, kandi amateraniro ni ayo gusobanura gusa icyo ari cyo."}
+{"id": "government_policy.notices.095", "hyp": "Umukuru w'uwo mudugudu yatanze impapuro z'umubiri zo kwa muganga, kandi uwakira uwo muntu yagombye kuzimuhaho ikimenyetso."}
+{"id": "government_policy.notices.096", "hyp": "Umuntu udashobora kujya mu rukiko yagombye kuvugana n'uwo muntu wicaye imbere ye."}
+{"id": "government_policy.notices.097", "hyp": "Ku bihereranye n'imirimo ishobora gukorwa ku mubare w'intara wacapwe kuri iyi paji."}
+{"id": "government_policy.notices.098", "hyp": "Mu gihe cy'ibarura, ibiro by'ishami bigumaho kugeza saa kumi n'ebyiri n'igice za nimugoroba, kandi ibirango by'ibarura biba bigizwe n'iduka."}
+{"id": "government_policy.notices.099", "hyp": "Umuntu wese uvuga ko ari umudiyakoni maze akasaba amafaranga, yagombye guhabwa abapolisi ku kirwa cya 112."}
+{"id": "government_policy.notices.100", "hyp": "Urwo rwandiko rusimbura umubare wa 2 Gicurasi ku ngingo imwe, kandi iyo tariki yo hejuru ni yo igomba gukurikira."}
+{"id": "government_policy.legal_admin.001", "hyp": "ni hagati i na i ku i Itariki: munsi."}
+{"id": "government_policy.legal_admin.002", "hyp": "Nyuma y'umunsi wa gatanu w'ukwezi, umudiyakoni azamukodesha."}
+{"id": "government_policy.legal_admin.003", "hyp": "Buri wese muri bo ashobora kwanga iryo sezerano avuga ko iminsi mirongo itatu yanditswe."}
+{"id": "government_policy.legal_admin.004", "hyp": "Mu mizo ya mbere, impaka izo ari zo zose zitewe n'ayo masezerano zizaba zarakemutse; kandi kubera iyo mpamvu, zizavugwa ku rukiko rwari rufite ubushobozi."}
+{"id": "government_policy.legal_admin.005", "hyp": "Uwo mukozi afite uburenganzira bwo gukora iminsi mike buri mwaka."}
+{"id": "government_policy.legal_admin.006", "hyp": "Igihe cy'isubiramo ntikizaba kirenze amezi atandatu."}
+{"id": "government_policy.legal_admin.007", "hyp": "Buri muntu afite uburenganzira bwo gutunga ibintu bye bwite, byaba ibyo ku giti cye cyangwa ibyo gushyikirana n'abandi."}
+{"id": "government_policy.legal_admin.008", "hyp": "Abashoferi bagomba kwandika icyo gihugu bakoresheje ububasha bufite aho bugarukira."}
+{"id": "government_policy.legal_admin.009", "hyp": "Umuntu ungiza undi, aba agomba kuwusana."}
+{"id": "government_policy.legal_admin.010", "hyp": "Iryo tegeko rigira ingaruka ku munsi waryo w'igitabo cyitwa Graztte of the Rwanda."}
+{"id": "government_policy.legal_admin.011", "hyp": "Mbere y'uko ibyo bintu byose biba binyuranye n'iryo tegeko, bigomba gukorwa mu buryo butandukanye."}
+{"id": "government_policy.legal_admin.012", "hyp": "Umuntu wese ukora ibikorwa byo kurwanya ruswa, ntashobora gufungwa imyaka itarenze itanu, kandi ntarenza imyaka irindwi."}
+{"id": "government_policy.legal_admin.013", "hyp": "Umunyamabanga mukuru w'iyo kasho agomba gutanga igihamya cy'uko inzu yari irinzwe n'umunyamabanga mukuru w'iyo kasho."}
+{"id": "government_policy.legal_admin.014", "hyp": "Tugomba gushyira umukono ku mbaraga z'abashyigikiye ubutegetsi bw'ikirenga bwa Yehova mu mwanya wabwo."}
+{"id": "government_policy.legal_admin.015", "hyp": "Ibyo bintu byombi bizaba bigizwe n'imanza."}
+{"id": "government_policy.legal_admin.016", "hyp": "Muri icyo gihe cy'iminsi mirongo itatu, urwo rubanza rwavuzweho byinshi."}
+{"id": "government_policy.legal_admin.017", "hyp": "Adrizi ni we nyirabayazana w'ibibazo by'ikoranabuhanga biba biri muri kasho no mu rwego rw'imibereho."}
+{"id": "government_policy.legal_admin.018", "hyp": "Uwo murage uzahuza abana bose b'abahungu n'abakobwa."}
+{"id": "government_policy.legal_admin.019", "hyp": "Umugabo n'umugore bashakanye ni bo bazaba bari kumwe mu kwita ku byo mu rugo."}
+{"id": "government_policy.legal_admin.020", "hyp": "Umwana wavutse wenyine aba afite uburenganzira nk'ubw'umwana wavutse mu muryango."}
+{"id": "government_policy.legal_admin.021", "hyp": "Iyo minota y'iyo nama igomba gushyirwa umukono n'umunyamabanga n'umunyamabanga."}
+{"id": "government_policy.legal_admin.022", "hyp": "Ako kazi kazakomeza gukorwa mu gihe cy'imyaka nibura icumi."}
+{"id": "government_policy.legal_admin.023", "hyp": "Imyaka y'iza bukuru umuntu amara ku kazi ni imyaka itandatu gusa."}
+{"id": "government_policy.legal_admin.024", "hyp": "Nta gushidikanya ko nta muntu ushobora kumenya neza uko ibintu bizaba bimeze, kandi ko bihuje n'amategeko."}
+{"id": "government_policy.legal_admin.025", "hyp": "Gushaka Inyandiko in Ibaruwa... Bya 3."}
+{"id": "government_policy.legal_admin.026", "hyp": "Nanditse nsaba ko yampa impamyabushobozi y'aho kuba kugira ngo mbone uko mfungura konti yo muri banki."}
+{"id": "government_policy.legal_admin.027", "hyp": "Hari abantu bagiye basubiramo isengesho ryawe kandi bakakwemera."}
+{"id": "government_policy.legal_admin.028", "hyp": "Tubabazwa no kukubwira ko gahunda yawe itujuje ibisabwa."}
+{"id": "government_policy.legal_admin.029", "hyp": "Kora i Kigali ku itariki ya 20 Ukwakira."}
+{"id": "government_policy.legal_admin.030", "hyp": "Umunyamabanga Utangaje w'Umurezi"}
+{"id": "government_policy.legal_admin.031", "hyp": "Ayo masezerano yanditswe mu Cyongereza, kandi kopi yayo ni na yo igira ingaruka nk'izo igihe ayo masezerano yombi yaba yarashyize umukono kuri izo kopi zombi."}
+{"id": "government_policy.legal_admin.032", "hyp": "Kuba ayo masezerano asohoka muri iyo gahunda, kandi nyuma y'igihe runaka, bituma abayahabwa babona icyo ayo masezerano avuga."}
+{"id": "government_policy.legal_admin.033", "hyp": "Iyo abantu bahawe ikiguzi cyuzuye n'ibintu by'agaciro bahawe, babona n'amafaranga menshi."}
+{"id": "government_policy.legal_admin.034", "hyp": "Ayo mafaranga nta mwenda ayo ari yo yose ashobora kwishyura."}
+{"id": "government_policy.legal_admin.035", "hyp": "Niba ibyo bintu byangiritse mbere y'uko bicika, abo bantu b'imikino ngororangingo babwira abari aho icyarimwe, maze impande zombi zemeranya ko zisimbura ibyo bari batunze cyangwa ko zishobora kuvanaho ayo masezerano."}
+{"id": "government_policy.legal_admin.036", "hyp": "Ayo mafaranga ava mu kiguzi, maze bayabika cyangwa akayasubizwa gusa mu mimerere yanditswemo."}
+{"id": "government_policy.legal_admin.037", "hyp": "A Guhindura... Kuri iyi Itagi: ni Byemewe Ryari: Byombi."}
+{"id": "government_policy.legal_admin.038", "hyp": "Hari inshingano zisigaye zihuza abaragwa ba buri tsinda."}
+{"id": "government_policy.legal_admin.039", "hyp": "A ni ku A Isinya Cyangwa Yoherejwe: Kuri i Aderesi:."}
+{"id": "government_policy.legal_admin.040", "hyp": "Telefone & Ubutumwa ni OYA A Byemewe iyi Ubutumwa Byemewe."}
+{"id": "government_policy.legal_admin.041", "hyp": "Uwo mugore w'umusuwisi yakoresheje inzu ye ari umuryango, kandi nta bwo ayihagarika adakurikije igitekerezo cy'uwo mugizi wa nabi."}
+{"id": "government_policy.legal_admin.042", "hyp": "Izo raporo icumi zangiritse mu minsi irindwi ishize, kandi ibikorwa by'agahomamunwa byangiritse bitewe n'uko uwo muntu wabaga yarasabitswe n'ibiyobyabwenge."}
+{"id": "government_policy.legal_admin.043", "hyp": "Urwo rusisiro rwinjira mu gihe runaka rwemeranyaga n'uwo muntu wari ufite imyaka icumi, keretse gusa mu buryo bwihutirwa, urugero nk'icyuma gityaye."}
+{"id": "government_policy.legal_admin.044", "hyp": "Mu mpera z'iyo myaka icumi, icyo kimonyo cy'inkongoro cy'ibiti byo mu bwoko bw'umutapuwa wa cumi cyarangiye, maze kigasiga inzu nk'uko byari bimeze mu ntangiriro, uretse n'imyambaro isanzwe."}
+{"id": "government_policy.legal_admin.045", "hyp": "Iyo nyandiko yasinywe umukono ku munsi wa mbere, ni inkuru y'iyo mimerere."}
+{"id": "government_policy.legal_admin.046", "hyp": "Iyo ayo masezerano hamwe n'amategeko arebana n'abantu bo muri ibyo bihugu, bituma umubare w'abayakodesha wiyongera."}
+{"id": "government_policy.legal_admin.047", "hyp": "A ni kugirango buri Na a Akazina gato Ubutumwa ni a Ryari: Amazina i Ukwezi"}
+{"id": "government_policy.legal_admin.048", "hyp": "Mu mpera z'ukwezi, abakozi bahembwa amafaranga yo kwandika iyo nkuru."}
+{"id": "government_policy.legal_admin.049", "hyp": "Amategeko agenga iby'igihembo ni yo yonyine agenga abantu, kandi n'abo bakozi bagiye bandika."}
+{"id": "government_policy.legal_admin.050", "hyp": "Uwo mukozi yahawe ibisobanuro ku birebana n'ako kazi hamwe n'umwanya w'akazi mbere y'uko umunsi wa mbere uza."}
+{"id": "government_policy.legal_admin.051", "hyp": "Amasaha y'akazi aba mu mategeko y'imbere, kandi mbere y'igihe aba yemewe mbere y'igihe uretse mu gihe ibintu byihutirwa."}
+{"id": "government_policy.legal_admin.052", "hyp": "Iyo hakurikijwe amategeko yo mu rwego rw'ubuvuzi, hafata icyemezo cy'uko umuntu agomba kujya kwa muganga."}
+{"id": "government_policy.legal_admin.053", "hyp": "Mbere y'uko uwo mukozi ajya ku kazi, yagombaga guhita agenda, kandi umukoresha we ashobora kugena igihe akazi kamusaba, nyuma yo kuganira n'uwo mukozi."}
+{"id": "government_policy.legal_admin.054", "hyp": "Abagize umuryango bashobora guhagarika ako kazi bashingiye ku mpamvu yemewe n'amategeko, maze bakibonera amategeko agenga ayo masezerano arebana n'ayo masezerano."}
+{"id": "government_policy.legal_admin.055", "hyp": "Uretse urutonde rw'amategeko arebana n'isuku, umukoresha we yaranditse uko ibintu byifashe."}
+{"id": "government_policy.legal_admin.056", "hyp": "Iyo akazi karangiye, umukozi yongera gukoresha ibikoresho, imashini n'inyandiko by'akazi."}
+{"id": "government_policy.legal_admin.057", "hyp": "Umuyobozi w'icyo kigo afite ikibazo gihereranye n'umurimo wo kubwiriza agaragaza ukuntu iyo tariki yari iteye n'umwanya yari irimo."}
+{"id": "government_policy.legal_admin.058", "hyp": "Iyo raporo yanditse mbere y'uko irangira, kandi umukozi ashobora kugira icyo ivuga kuri iyo raporo."}
+{"id": "government_policy.legal_admin.059", "hyp": "Inshingano z'akazi zishyirwa kuri gahunda, aho abakozi bashobora kuyisoma, kandi itegeko rishya risobanurwa mbere y'uko rishyirwa mu bikorwa."}
+{"id": "government_policy.legal_admin.060", "hyp": "Abo bakozi bahabwa igihe cyo gusohoza inshingano z'ubuyobozi."}
+{"id": "government_policy.legal_admin.061", "hyp": "Muri icyo gihe, hari impanuka yatewe n'akazi, maze igashyirwa mu kigo cy'abihaye Imana."}
+{"id": "government_policy.legal_admin.062", "hyp": "Uwo mukozi akurikiza amabwiriza arebana n'umutekano, kandi umukoresha we atanga ibikoresho byo kurinda umurimo asabwa."}
+{"id": "government_policy.legal_admin.063", "hyp": "Kubera ko umukoresha we atamwima amafaranga y'ibyo yabaga akeneye byose kugira ngo adatakaza umushahara we."}
+{"id": "government_policy.legal_admin.064", "hyp": "Ubwo butegetsi bw'abaserabuli butuma umuntu witwa ko ari umuremyi akusanyiriza impamyabushobozi, kandi ntibureka ngo hakorwe umubare runaka w'ibintu bye."}
+{"id": "government_policy.legal_admin.065", "hyp": "Ku itariki iyo nyandiko yandikiweho, cyangwa se mbere yaho, iyo umuntu ayitanze ayihinduye mu nyandiko."}
+{"id": "government_policy.legal_admin.066", "hyp": "A INGARUKA Ryari: i Ofise i Idosiye BYAKIRIWE."}
+{"id": "government_policy.legal_admin.067", "hyp": "Abaserafi bavuga ko izo nyandiko zigizwe n'ingingo z'ukuri, kandi inyandiko y'ibinyoma ishobora gutuma umuntu yanga ikintu kandi akagituka."}
+{"id": "government_policy.legal_admin.068", "hyp": "IDOSIYE ni OYA a Impugukirwa Bya ni Ibuze"}
+{"id": "government_policy.legal_admin.069", "hyp": "i Umubare Bya iminsi ku Impugukirwa Kuri Byuzuye i Idosiye Mbere ni."}
+{"id": "government_policy.legal_admin.070", "hyp": "Hari umuntu wanze kuva ku izima avuga impamvu y'urwitwazo ndetse n'ibiro by'isuzuma rishobora kuba byigwa."}
+{"id": "government_policy.legal_admin.071", "hyp": "Igihe cyo kongera gusuzuma ayo magambo kigeze, uwo mugizi wa nabi agahabwa umwanzuro."}
+{"id": "government_policy.legal_admin.072", "hyp": "Kuri A ni muri i Igihe Gushyiraho ya: Bya, na iyi Isubiramo OYA i i."}
+{"id": "government_policy.legal_admin.073", "hyp": "Mbere y'uko komite y'i Antazi ishinga amategeko, ibyo birori byivugiraho ubwabo cyangwa binyuriye ku muntu bari bahagarariye abandi, kandi iyo komite ivuga ingaruka byagize."}
+{"id": "government_policy.legal_admin.074", "hyp": "Iyo umuntu ari mu gace k'iwabo, aba azi ururimi bumva, kandi buri wese mu bagize umuryango ahabwa kopi yayo."}
+{"id": "government_policy.legal_admin.075", "hyp": "Iyo komite itagize aho iba, ibaza umwanzuro wari wanditse uvuga aho icyo kibazo cyashoboraga gufatwa nyuma yaho."}
+{"id": "government_policy.legal_admin.076", "hyp": "Muri ayo masezerano, icyo gihugu ni cyo kintu cy'ingenzi kurusha ibindi byose byanditswe aha ngaha, kandi abagikinaga bavuze ko abo bantu bakoze urwo rugendo."}
+{"id": "government_policy.legal_admin.077", "hyp": "Nyuma y'iminsi mike, abashoferi bazajya ku biro by'ishami byo muri icyo gihugu, kugira ngo uwo muntu wimuriwe mu gihugu azashobore kwandikwa."}
+{"id": "government_policy.legal_admin.078", "hyp": "Abagize uwo Muryango bavuze ko iryo sezerano rihamya ko uwo mubare w'amafaranga wishyurwa."}
+{"id": "government_policy.legal_admin.079", "hyp": "Umugabo n'umugore bashakanye bafite uburenganzira bwo kwerekana ko amasezerano y'igihugu ari ukuri, kandi nta wuzayemera atabanje kuyagurisha."}
+{"id": "government_policy.legal_admin.080", "hyp": "Iyo mirongo ntiyumvikana n'umuntu uwo ari we wese, kandi ibirori bishobora kubanza gusaba ibisobanuro."}
+{"id": "government_policy.legal_admin.081", "hyp": "Iminota cy'ikoraniro ry'abantu bari bateraniye hamwe, kigaragaza umubare w'abagize iryo koraniro n'umubare w'abagombaga gufata imyanzuro."}
+{"id": "government_policy.legal_admin.082", "hyp": "Umwanzuro uhuje n'ubwenge niba wari ushingiye ku Inteko Ishinga Amategeko yohererejwe, cyangwa niba buri wese mu bari aho yemeye kuwukomeza."}
+{"id": "government_policy.legal_admin.083", "hyp": "Uwo muyobozi n'umunyamabanga bashyira umukono kuri iyo minota, kandi umwe mu bagize uwo muryango ashobora gusaba inama mu nama yakurikiyeho."}
+{"id": "government_policy.legal_admin.084", "hyp": "Uwo muryango ukomeza gukora urutonde rw'abagize uwo muryango, ni ukuvuga igitabo cy'amafaranga n'amasezerano atanga muri icyo gihe amategeko yacyo asaba."}
+{"id": "government_policy.legal_admin.085", "hyp": "Nyuma yo kwishyura imyenda, umwe mu bagize umuryango we yaje guhabwa uburenganzira bwo gushyiraho amategeko."}
+{"id": "government_policy.legal_admin.086", "hyp": "Ako kazi gashyiraho umukinnyi w'intoki, kandi kakagaragaza inkuru z'ibyo buri mwaka zigenewe abo bashakanye, nk'uko amasezerano y'isosiyete abisabwa."}
+{"id": "government_policy.legal_admin.087", "hyp": "Mugenzi we wifuza kuva muri iyo nzu, aba yiteze ko yazaba umwe mu bagize umuryango we, kandi nta cyo yaba asabye."}
+{"id": "government_policy.legal_admin.088", "hyp": "Uretse n'ibyo, hari n'ibindi bintu byinshi abantu badashobora kubona."}
+{"id": "government_policy.legal_admin.089", "hyp": "Shyiraho Umukono i < Urwego: = \"Izina ry' ukoresha\" > < / > Cyangwa Kwandika Icyo utumvikanaho mbere y'uko i Idosiye ni."}
+{"id": "government_policy.legal_admin.090", "hyp": "Umuragwa muto agaragazwa n'umuntu ugengwa n'amategeko, kandi iyo amaze kuba mukuru, aba avugwaho ko ari we ufite umutungo."}
+{"id": "government_policy.legal_admin.091", "hyp": "Ubuhinzi bw'umwana bwanditswe mu biro bya leta, bugizwe n'inyandiko zivuga iby'ibarura ry'abaturage."}
+{"id": "government_policy.legal_admin.092", "hyp": "A Guhindura... Bya Izina: ku A - Icyabitswe i Cyangwa."}
+{"id": "government_policy.legal_admin.093", "hyp": "Abapolisi ba leta baha umuntu kopi y'icyo gikorwa, cyangwa se umuntu ushaka ko ibintu byose biba bitunganye."}
+{"id": "government_policy.legal_admin.094", "hyp": "OYA Gusoma Inyuma - Sitatisitiki Ibyabitswe Kuri A OYA."}
+{"id": "government_policy.legal_admin.095", "hyp": "Umukoresha wahawe impamyabushobozi mu by'ubuvuzi akomeza kubuhanga ku bantu bakora imirimo y'ubucuruzi, kandi ntaganira n'abo bakorana badakeneye akazi."}
+{"id": "government_policy.legal_admin.096", "hyp": "Kuri iyi Ifishi% S: Amazina i Ofise Nshingwabikorwa ya: i Ibyatanzwe na i Impamvu i Ibyatanzwe."}
+{"id": "government_policy.legal_admin.097", "hyp": "Gicurasi ask Ofise Kuri Ibyatanzwe, na Gicurasi ask Birebire i Idosiye."}
+{"id": "government_policy.legal_admin.098", "hyp": "A Idosiye Ikiranga Inyandiko ni Gifunze, na Amakopi Oya."}
+{"id": "government_policy.legal_admin.099", "hyp": "Inyandiko z'urukiko zanditsweho itariki, umwanya n'izina ry'uwazihawe."}
+{"id": "government_policy.legal_admin.100", "hyp": "Niba uwo muntu adashobora kuboneka, i Seriveri: i Uburyo in i Urukiko na Raporo y'ibyo yakoze."}
+{"id": "government_policy.policy.001", "hyp": "Amafaranga atangwa mu rwego rw'igihugu atangwa kugira ngo abaturage bashobore kubona ukuntu abantu bose babona amafaranga mu buryo bwemewe n'amategeko."}
+{"id": "government_policy.policy.002", "hyp": "Iterambere ryateguwe n'ikigo cy'u Rwanda Gishinzwe Kurengera Uburenganzira bw'Ikiremwamuntu, ryishyurira ibikorwa bya leta, urugero nk'amashuri, imihanda n'amazu y'ubuzima."}
+{"id": "government_policy.policy.003", "hyp": "A Gicurasi Kubaza... Ibisobanuro: Byafashwe ku A public, muri i Imbibi Gushyiraho ku i - Kuri -."}
+{"id": "government_policy.policy.004", "hyp": "Abakozi ba leta bagomba gutangaza umutungo wabo nk'uko bisabwa, kandi ntibagomba gukoresha imyanya y'ubutegetsi kugira ngo babone inyungu zabo bwite."}
+{"id": "government_policy.policy.005", "hyp": "Umuntu uvuga ko ari umuntu ufite ukwizera gukomeye, yagombye kurindwa ingeso yo gushaka ko ibintu byose biba bitunganye."}
+{"id": "government_policy.policy.006", "hyp": "Umurimo wo kubwiriza ku kirwa cya Irembo ni wo wonyine ugomba gukorwa mu gihe gusa ukoreshejwe n'uwo muyoboro w'ibitabo byasohotse mu rwego rw'uwo murimo."}
+{"id": "government_policy.policy.007", "hyp": "Ubutegetsi bwo muri ako karere bushyirwa mu ntara, mu ntara, mu ntara, mu migi, mu ngirabuzimafatizo no mu midugudu."}
+{"id": "government_policy.policy.008", "hyp": "Iyo konsili y'intara ni yo igena gahunda y'iby'intara kandi igagenzura uko ikoreshwa."}
+{"id": "government_policy.policy.009", "hyp": "Kuwa gatandatu w'uko kwezi, mushiki wacu witwa Umuga yagize uruhare mu murimo wo kubwiriza abantu bo mu karere k'iwabo bakoraga buri kwezi."}
+{"id": "government_policy.policy.010", "hyp": "Mu bihugu byo mu mugi wa Ubrenkhe ho muri Leta Zunze Ubumwe z'Amerika, hashyizweho gahunda y'iby'umwuka mu muryango, kugira ngo abantu bashobore kwita ku miryango iba ikeneye ubufasha."}
+{"id": "government_policy.policy.011", "hyp": "Mutuelle de Santé ni wo muti w'ubwishingizi bw'ubuzima bwa buri munsi."}
+{"id": "government_policy.policy.012", "hyp": "Nyuma y'aho nyir'iyo nzu amariye kwandikwa muri icyo gihugu, yabonye gakondo yuzuye isambu."}
+{"id": "government_policy.policy.013", "hyp": "Hagomba gukorwa umushinga ukomeye kugira ngo ugire icyo ugeraho ku butaka, amazi n'uturere twari hafi aho mbere y'uko twemerwa."}
+{"id": "government_policy.policy.014", "hyp": "- Koresha < Ikintu > < / Ikintu >, na < Ikintu > < / Ikintu > in Ibikoresho."}
+{"id": "government_policy.policy.015", "hyp": "Amategeko n'amabwiriza atangwa n'abategetsi bo mu karere ka Graztte mu ruhame."}
+{"id": "government_policy.policy.016", "hyp": "Abantu bajya impaka ku mategeko yo mu rwego rw'amategeko mbere y'uko iryo tegeko rishyirwa mu bikorwa kandi rigasohoka."}
+{"id": "government_policy.policy.017", "hyp": "Imyanya & Umunsi - Kuri - & Umunsi public Ku, na Akazu urwego."}
+{"id": "government_policy.policy.018", "hyp": "Abantu bose bari hafi kugera hejuru y'aho bari bari, bagomba kuba bafite icyizere, kandi ingororano bari bafite yagombye kuba iyo gutabazwa."}
+{"id": "government_policy.policy.019", "hyp": "Umuntu ushaka ko ibintu byose biba bitunganye, ashobora kwanga gufata umwanzuro uhuje n'amategeko, ariko mu gihe gikwiriye akaba yakwitotomba."}
+{"id": "government_policy.policy.020", "hyp": "Iyo gahunda yo kurinda abagize imiryango mu rwego rwo hejuru, iba ari iyo gushyira mu mwanya wa mbere."}
+{"id": "government_policy.policy.021", "hyp": "Mu gihe cy'iza porogaramu za porogaramu za gari ya moshi, urugo rugizwe n'abantu bafite ingeso yo kwangiza rushobora guhabwa inkoko, kandi rugomba kuyitaho muri iyo mimerere."}
+{"id": "government_policy.policy.022", "hyp": "Ku rutonde rw'ibitabo byemewe n'amategeko rwakozwe na NIDA, kandi kugira ngo abantu benshi bakore ikintu runaka mu rwego rw'igihugu, hasabwa ikarita yihariye."}
+{"id": "government_policy.policy.023", "hyp": "Mu gihe cy'ivuka, umubare w'abashakanye n'abapfa bandikwa mu biro by'ubutegetsi muri icyo gihe cy'ivuka rya buri munsi."}
+{"id": "government_policy.policy.024", "hyp": "Uburyo ibihugu byateye imbere butuma habaho ukwiyongera, akazi n'ibindi bintu by'ibanze bishobora gukora."}
+{"id": "government_policy.policy.025", "hyp": "Abagore n'abagabo bafite uburenganzira bwo kubona uburyo bungana bwo kwiga, akazi n'ubuzima bwo mu ruhame."}
+{"id": "government_policy.policy.026", "hyp": "Gahunda y'ubutegetsi y'abantu bose, igomba gutuma abantu batagira ivangura, iterwa n'inkomoko y'ubuzima, idini, ubusambanyi cyangwa ubumuga."}
+{"id": "government_policy.policy.027", "hyp": "Abantu bashobora gukoresha gusa amakuru yabo bwite, kugira ngo bayarirwemo."}
+{"id": "government_policy.policy.028", "hyp": "A Bigyanye A public Serivisi Gicurasi Ku i Cyangwa Gihinguranya i ku."}
+{"id": "government_policy.policy.029", "hyp": "Mu gihe abategetsi bagize icyo bavuga ku bihereranye n'inkubi y'umuyaga cyangwa ku butaka, abaturage bagombye gukurikiza amabwiriza bahawe yo kwimuka."}
+{"id": "government_policy.policy.030", "hyp": "Buri buryo bwose bwo gukoresha neza amafaranga, bugomba kugena gahunda yabwo ya buri mwaka, binyuriye ku Murimo w'Inteko Ishinga Amategeko."}
+{"id": "government_policy.policy.031", "hyp": "Imihigo ni uburyo bwo kugirana amasezerano n'abantu, aho umuyobozi w'ikigo cy'abantu avuga ingaruka bizagira muri uwo mwaka."}
+{"id": "government_policy.policy.032", "hyp": "Iryo tegeko rigira ingaruka ku itariki rivugaho cyangwa se niba ritavuga itariki ryasohotseho muri Bibiliya y'i Grazette."}
+{"id": "government_policy.policy.033", "hyp": "Buri shyira ahagaragara inyandiko z'abantu bo mu rwego rwo hejuru zivuga ko buri muturage agomba gukorera kuri buri murimo, izo nyandiko zagombaga gukorwa, izirebana n'igihe cy'isarura, n'igihe umurimo ugomba kuzura."}
+{"id": "government_policy.policy.034", "hyp": "A Serivisi i, i Umukoresha ni Kuri na, i, Kuri A."}
+{"id": "government_policy.policy.035", "hyp": "Uretse n'ibyo, hari n'ibindi bintu biba mu bitabo bivuga ibirebana n'ubuzima bwa buri muntu wese muri bo."}
+{"id": "government_policy.policy.036", "hyp": "OYA ask ya: Kuri Umuvuduko A Idosiye Hejuru, na A Umukoresha ni Raporo Gihinguranya i ku i."}
+{"id": "government_policy.policy.037", "hyp": "A Rimwe - Hejuru: A, ya: Urugero:, OYA Kuri Ofise."}
+{"id": "government_policy.policy.038", "hyp": "Umuntu udashobora gukoresha interineti ashobora no gukora mu biro bya leta."}
+{"id": "government_policy.policy.039", "hyp": "Umukuru w'abo bapolisi afite umudendezo wo kuri interineti akoresheje interineti, kandi nta bwo akomeza kurinda ijambo ry'umuturage."}
+{"id": "government_policy.policy.040", "hyp": "Inyandiko zasobanuraga ko abantu bose ari bo basohora mu buryo bushobora gusomwa kuri telefoni y'ifatizo."}
+{"id": "government_policy.policy.041", "hyp": "Iyo amategeko amaze kwandikwa, asobanurwa mu rurimi rusobanutse neza, kandi ibyo bisobanuro ntibisimbura umwandiko w'iyo Bibiliya."}
+{"id": "government_policy.policy.042", "hyp": "Hatangazwa igitekerezo gishingiye kuri politiki yo mu rwego rw'amategeko, kandi ibisobanuro bitangwa n'abo bantu b'abanyabwoba byanditswe."}
+{"id": "government_policy.policy.043", "hyp": "Itegeko rya nyuma rivuga muri make iby'ibisobanuro by'ingenzi byari byemewe."}
+{"id": "government_policy.policy.044", "hyp": "Gahunda za buri mwaka zigaragaza ukuntu akazi k'ikigo gatuma habaho ukwiyongera kw'igihugu."}
+{"id": "government_policy.policy.045", "hyp": "Mu ntangiriro z'umwaka, amasezerano arebana n'iby'idini yashyizwe ku rutonde rw'ibitabo byemewe bya Bibiliya, kandi agasubirwamo ku iherezo ry'icyo gitero, si ukurwanya ibyo bikorwa gusa."}
+{"id": "government_policy.policy.046", "hyp": "Iyo gahunda yatumye intego irushaho kuba nziza, isobanura impamvu yikosora kandi ikagaragaza ko ari yo ikwiriye gukosorwa."}
+{"id": "government_policy.policy.047", "hyp": "Raporo y'uwo muyobozi mukuru ni iyo mu ruhame, kandi buri muryango witwaga muri raporo y'ukuntu uzakosora ibyo bagezeho."}
+{"id": "government_policy.policy.048", "hyp": "Incuro nyinshi, abayobozi b'iryo shyirahamwe mu mwanya wa mbere kuva mu mwaka wabanjirije uwo, babona ko ari cyo kintu cy'ingenzi cyari kuza mu mwanya wa mbere."}
+{"id": "government_policy.policy.049", "hyp": "Amafaranga akoreshwa mu buryo bwa rusange mu bihereranye n'intego yo gutora amafaranga mu buryo bw'amafaranga, kandi hagati y'imirongo irebana n'amafaranga, hakurikijwe amategeko y'Umurimo w'Ubwigenge."}
+{"id": "government_policy.policy.050", "hyp": "Umukuru w'ikigo cy'ubucuruzi ni we nyirabayazana w'ubuyobozi bw'icyo kigo."}
+{"id": "government_policy.policy.051", "hyp": "Hatangazwa imigambi y'ubwubatsi, kugira ngo abahanga mu by'ubwubatsi bashobore kubona icyo iryo tsinda ryitezeho."}
+{"id": "government_policy.policy.052", "hyp": "A ni Byakoreshejwe in i i Emera, na i Impamvu ni ku i Idosiye."}
+{"id": "government_policy.policy.053", "hyp": "Mu nyandiko z'ingenzi, usangamo ibintu by'ingenzi bivugwa muri izo nyandiko, kandi ibintu ntibirushaho kuzamba nyuma y'aho izo nyandiko zishyiriwe."}
+{"id": "government_policy.policy.054", "hyp": "Umwe mu bagize komite ikora ku mutima, akaba afite umuryango cyangwa amafaranga ajyanirana n'intambwe z'inzira zo mu buryo bw'umwuka ziterwa n'uwo mwanzuro."}
+{"id": "government_policy.policy.055", "hyp": "Amasezerano agenga abantu bose abuzanya ruswa, kandi amakimbirane ashingiye ku moko ashobora kuvanaho ayo masezerano."}
+{"id": "government_policy.policy.056", "hyp": "Kugira ngo ikigo cy'abihaye Imana gishyirwemo amasezerano menshi, gishobora gusaba ko bagiha amazina y'abagitunze by'ukuri bagengwa n'ayo masezerano arangwa n'ubwuzu."}
+{"id": "government_policy.policy.057", "hyp": "Huegue waheshejwe n'intara, ashyirwa mu mafaranga y'intara maze agahabwa komite y'intara."}
+{"id": "government_policy.policy.058", "hyp": "Amafaranga atangwa muri kasho cyangwa mu rwego rwo hejuru ni yo yimuriwe kandi akaba ari yo asaba amafaranga menshi."}
+{"id": "government_policy.policy.059", "hyp": "Iyo komite yahawe raporo ya kimwe cya kane ku birebana n'iyicwa ry'amafaranga, kandi ishobora no kuba yarabajije komite y'ubuyobozi kuri icyo kibazo."}
+{"id": "government_policy.policy.060", "hyp": "Abantu bashobora kujya mu materaniro ahuje inama, kandi iminota y'ayo materaniro ishyirwa kuri gahunda."}
+{"id": "government_policy.policy.061", "hyp": "Kugira ngo umuntu asimburwe n'itegeko, agomba kugira icyo akora gusa ku bibazo bye, urugero nk'ikibazo cy'ingorabahizi."}
+{"id": "government_policy.policy.062", "hyp": "Hari umuyobozi w'umudugudu wavuze ko hari umwanzuro ugira ingaruka ku bantu bo muri uwo mudugudu bose, kandi umuntu wo muri uwo mudugudu ashobora gusaba ko yafata umwanzuro ku birebana n'inshingano y'umuryango runaka."}
+{"id": "government_policy.policy.063", "hyp": "Hasomwa gahunda zo gufasha abantu mu rwego rw'imibereho, kugira ngo urugo rushobore guhangana n'ikibazo cy'ingorabahizi mbere y'uko urwo rutonde rumenyekana."}
+{"id": "government_policy.policy.064", "hyp": "Ikibazo cy'ingorabahizi ni ukumenya ibimenyetso biranga iyo porogaramu."}
+{"id": "government_policy.policy.065", "hyp": "A - Icyiciro ni Ryari: Byahinduwe, ikoresha i Bya hafi."}
+{"id": "government_policy.policy.066", "hyp": "Abo mu rugo babwirwa umutwe w'icyo kibazo n'aho bitotombera niba babona ko ari kibi."}
+{"id": "government_policy.policy.067", "hyp": "Koresha i Ibyiciro Gushyiraho i Ibya vuba Icyiciro."}
+{"id": "government_policy.policy.068", "hyp": "Abantu bafite ubumuga, bagera ku biro bya leta binyuriye ku bikorwa byo kubaka no gukora umurimo, hakubiyemo no gushyira ibintu by'ingenzi mu mwanya wa mbere mu gihe iryo hame ribivuga."}
+{"id": "government_policy.policy.069", "hyp": "Iyo inyigisho zitanzwe, zitangirwa amakuru mu buryo bw'uko umuntu afite agakaye, cyangwa se akaba afite ubumuga bwo kumva, iyo havutse ibiro mbere y'igihe."}
+{"id": "government_policy.policy.070", "hyp": "- Ururimi: Ku A public ni Ryari: i muri i Igihe ku i."}
+{"id": "government_policy.policy.071", "hyp": "Urugomo ruterwa n'ubugizi bwa nabi rufatwa nk'ubugizi bwa nabi, kandi ni nk'aho ari uburinzi, bityo umuntu w'umurashi akaba agomba gusuzuma uburyo bwo kuvura ntabanje kubuhuza n'abandi."}
+{"id": "government_policy.policy.072", "hyp": "Hari umukozi wakira raporo nk'iyo, maze akavuga ko uwo munsi ari na wo munsi ku nkengero z'iyo ntara."}
+{"id": "government_policy.policy.073", "hyp": "Ku bw'ibyo, nta muntu ukora muri iyo nzu y'imbohe ngo agire icyo akora mu buryo bufatiweho."}
+{"id": "government_policy.policy.074", "hyp": "Intambwe z'umugizi wa nabi, hakubiyemo n'iz'umuntu wari wimuriwe ku biro by'abapolisi, zisobanurwa mu rurimi rw'umuntu wafashwe n'abagizi ba nabi."}
+{"id": "government_policy.policy.075", "hyp": "- in i Imbibi i Amabwiriza, na i ni i."}
+{"id": "government_policy.policy.076", "hyp": "Ushobora kubona ubufasha bwemewe n'amategeko ku bantu bahura n'ikigeragezo, kandi porogaramu y'uwo murimo iboneka ku biro by'amategeko."}
+{"id": "government_policy.policy.077", "hyp": "Urukiko rufata imyanzuro irebana no kwita ku bantu bose, ruri mu mategeko agenga ibitabo."}
+{"id": "government_policy.policy.078", "hyp": "Iryo tegeko ritera abantu inkunga yo kugirana amakimbirane ashingiye ku moko, kandi ahantu hatuwe ni ku bushake."}
+{"id": "government_policy.policy.079", "hyp": "Umuntu wahagaritse abapolisi ashobora kumubaza impamvu."}
+{"id": "government_policy.policy.080", "hyp": "Ku bihereranye n'imyifatire y'abapolisi, hari ikibazo cy'umubyizi w'abaganga bakunze kwita umubiri w'abapolisi, kandi ibyo ntibisaba amafaranga."}
+{"id": "government_policy.policy.081", "hyp": "Amateraniro yo mu karere k'iwanyu ashobora gutuma havuka ibibazo, kandi nta bwo asimbura iperereza ryakozwe mu buryo butaziguye ry'ubugizi bwa nabi."}
+{"id": "government_policy.policy.082", "hyp": "Iyo ikirere gihuye n'akaga, gishobora kuyoyoka cyangwa kikagatangwa bitewe n'imimerere."}
+{"id": "government_policy.policy.083", "hyp": "Abantu bose bashobora kugira icyo bavuga ku birebana n'imihindagurikire y'ikirere igenda irushaho kuba mibi muri icyo gihe."}
+{"id": "government_policy.policy.084", "hyp": "Isambu cyangwa ishyamba ririndwa, nta bwo ryahabwa imbaraga zo kubaka ku masezerano yo mu karere k'iwabo mu buryo bufatiweho."}
+{"id": "government_policy.policy.085", "hyp": "Kugira ngo ikirere gihinduke, hakozwe gahunda z'iby'umwuka, harimo no gutema ibiti, n'amazu yo kubamo, kugira ngo adahura n'umwuzure uzwi."}
+{"id": "government_policy.policy.086", "hyp": "Ahantu hashya ho gutura, nta bwo ari ho ubutware bw'impanuka bwagaragaje ko buri mu kaga gakomeye, kandi muri iki gihe imiryango irimo ibwirwa ibihereranye n'uburyo bwo kongera kubaka."}
+{"id": "government_policy.policy.087", "hyp": "Iyo hatanzwe ubufasha, bisobanurwa mu nyandiko, hakubiyemo icyo abagize umuryango bazahabwa n'icyo bagomba gukora."}
+{"id": "government_policy.policy.088", "hyp": "Iyo umuhinzi wanze kujya mu mashyirahamwe y'ubwishingizi cyangwa amafaranga y'ubwishingizi, aba abwiwe ko nta cyo yagezeho."}
+{"id": "government_policy.policy.089", "hyp": "Abahanga mu by'amategeko bo mu bihugu bimwe na bimwe, bemera ko uwo murimo wo kubwiriza ari uw'agaciro kenshi, kandi ko uwakoze imirimo wo kubwiriza ari wo w'ingenzi cyane kuruta amafaranga y'amafaranga yashyizweho, ashobora kuva kuri urwo rutonde."}
+{"id": "government_policy.policy.090", "hyp": "Umukuru w'ikigo cy'abantu bose afite umudendezo wo kwakira abantu, kandi umusirikare mukuru ntagurisha amafaranga bakoresha kugira ngo asobanure."}
+{"id": "government_policy.policy.091", "hyp": "Umuntu ukiri muto ukora porogaramu y'akazi ashobora gushyira mu bikorwa ibyo abandi bakora, uko abantu batorawe, n'uko bahabwa imyitozo."}
+{"id": "government_policy.policy.092", "hyp": "Umuntu ukora muri gari ya moshi atanga amafaranga y'iminsi y'amategeko, kandi abayajemo barayishyurwa."}
+{"id": "government_policy.policy.093", "hyp": ", na i Igihe i public - Emera ni Cyangwa."}
+{"id": "government_policy.policy.094", "hyp": "i Icyabitswe na i i Iposita."}
+{"id": "government_policy.policy.095", "hyp": "Iyo amategeko agenga imirimo y'ubucuruzi akurikizwa, kandi akazi gahabanye n'ibarura ry'abantu bose ntikemewe."}
+{"id": "government_policy.policy.096", "hyp": "Abantu bakora ingendo zo mu rwego rw'ubutegetsi, ni abahanga mu by'ubukungu mbere y'igihe, kandi bakoresha amafaranga menshi kugira ngo babone amafaranga yo gutwara ibintu hamwe n'umubare w'amafaranga baba bahawe."}
+{"id": "government_policy.policy.097", "hyp": "Hari imodoka itwara abantu bose hamwe na lisansi ya leta ikora umurimo wa leta, hakaba hari urugendo rw'umuntu ku giti cye rwandikwa, kandi nk'uko amabwiriza abisabwa."}
+{"id": "government_policy.policy.098", "hyp": "Mu gihe cyo gufata imyanzuro, inyandiko z'iby'ubukungu n'iz'iby'ubukungu, zigomba gukorwa mu gihe amategeko ahereranye n'ubushakashatsi yashyizweho, kandi nta bwo zirimburwa bitewe n'uko ibiro runaka byimutse."}
+{"id": "government_policy.policy.099", "hyp": "A Kubaza... ya: Ibisobanuro: ni muri i Igihe i - Kuri - ITSINDA RY' IMIBARE C Gushyiraho, na A < Ikintu > < / Ikintu > Amazina i Irengayobora: ku."}
+{"id": "government_policy.policy.100", "hyp": "i Ibisobanuro: ni, i Subiza Utudomo Kuri i i Inyandiko Byabonetse."}

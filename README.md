@@ -1,56 +1,110 @@
 # Mateza English–Kinyarwanda evaluation
 
-This repository holds the domain test sources and the comparison used to judge the served English→Kinyarwanda model against smaller and earlier Mateza systems, and against public models of a similar size.
+Mateza translates between English and Kinyarwanda. This folder is where we check the models we serve against a mateza family of models.
 
-The general-domain number is chrF++ on [FLORES+](https://huggingface.co/datasets/openlanguagedata/flores_plus) devtest: 1,012 sentences, English (`eng_Latn`) into Kinyarwanda (`kin_Latn`). FLORES+ is the OLDI release of FLORES. It is not interchangeable with FLORES-200, and chrF++ is not interchangeable with spBLEU or with the chrF scores on OPUS test sets such as JW300 or Tatoeba.
+We look in both directions: English into Kinyarwanda (en→rw) and Kinyarwanda into English (rw→en). Each direction is judged in two ways.
 
-Score with sacrebleu chrF++:
+1. **General domain.** chrF++ on the [FLORES+](https://huggingface.co/datasets/openlanguagedata/flores_plus) devtest set: 1,012 sentences, `eng_Latn` and `kin_Latn`. FLORES+ is the OLDI release of FLORES. It is a different test from FLORES-200, and chrF++ is a different number from spBLEU, and from the chrF figures on OPUS sets such as JW300 and Tatoeba.
+2. **The work the models are actually asked to do.** 1,200 parallel sentences in health, education, finance, and government policy, 300 in each.
+
+This folder scores the domain set, in both directions. The FLORES+ numbers further down are the published general-domain table, beam 4, same chrF++ signature. They are not domain scores. v3 chose its checkpoint on FLORES+ dev and reported devtest once, so devtest stays unused for tuning.
+
+## The 1,200 sentences
+
+Each line has an English sentence (`en`), a curated Kinyarwanda sentence (`kin`), and a Google Translate draft (`kin_draft`) that curators started from. English→Kinyarwanda is scored against `kin`. Kinyarwanda→English is the same pairs turned around, scored against `en`. The draft stays in the file so you can see what was rewritten. It is never a system, and it is never the reference. The references are post-edited from Google Translate, so Google stays out of the results table.
+
+| Domain | What the 300 sentences cover |
+|---|---|
+| Health | Patient information, clinic instructions, public health |
+| Education | Classroom, assessment, policy |
+| Finance | Banking, mobile money, informal SMS |
+| Government policy | Notices, legal and admin text, policy |
+
+A health sentence looks like this. The reference is tighter than the draft, which is the point of curating it.
+
+> Take one tablet twice a day after meals for seven days.
+>
+> *kin:* Fata ikinini kimwe kabiri ku munsi nyuma yo kurya mu gihe cy'iminsi irindwi.
+
+A gap of one or two chrF++ inside a single domain of 300 sentences is too small to treat as a stable result.
+
+## How a score is made
+
+The metric is corpus chrF++ from sacrebleu 2.6.0, with word order 2. That is the same call as the FLORES+ table:
 
 ```bash
 sacrebleu ref.kin_Latn -i hyp.kin_Latn -m chrf --chrf-word-order 2
 ```
 
-The signature used for the published OPUS-FT v3 table is `nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0`, beam 4. Put a new model in that table only after it has been run the same way. A score on a 100-sentence sample, or with greedy decoding, is not the same result.
+The signature we lock to is `nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0`. If a different sacrebleu is installed, scoring stops. Decoding for a number in either table is beam 4. A 100-sentence sample, or greedy decoding, is not the same result.
+
+A hypothesis file is a JSON list of `{"id", "hyp"}`. Ids have to match the eval set. A domain is scored when all 300 of its sentences are present, and the full 1,200 is scored only when every domain is complete. Matching is by id, so the order of the file does not change the number.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+python score.py check
+python score.py self-check
+python score.py score --hyp hypotheses/opus-mt-en-rw.json --name opus-mt-en-rw
+python score.py score --hyp hypotheses/opus-mt-rw-en.json --name opus-mt-rw-en --reference en
+```
+
+`python -m unittest tests.test_score` covers a partial domain, an unknown id, an eval file handed over as a hypothesis, and the reversed direction.
+
+## Running the domain set
+
+Generation uses beam size 4. English→Kinyarwanda reads `en`. Kinyarwanda→English reads `kin`. The reference is never shown to the model. A run writes `hypotheses/<name>.jsonl` as it goes, so a stopped run continues from the last finished sentence, then writes `hypotheses/<name>.json` and a score under `results/domain/`.
+
+```bash
+pip install -r requirements-translate.txt
+
+# public baselines, English → Kinyarwanda
+python translate.py opus-mt-en-rw
+python translate.py nllb-200-distilled-600M
+
+# the same baselines, Kinyarwanda → English
+python translate.py opus-mt-rw-en
+python translate.py nllb-200-distilled-600M-rw-en
+
+# the published Mateza OPUS model, both directions
+python translate.py mateza-opus-ft-v3-en-rw
+python translate.py mateza-opus-ft-v3-rw-en
+```
+
+On a Mac the default device is Metal. Pass `--device cpu` to force the CPU. `python translate.py --all` runs the two public English→Kinyarwanda models.
+
+v1 and v2 are earlier rounds of this fine-tune. Their weights are not a separate checkpoint, so the domain run uses [mateza/mateza-opus-ft-v3](https://huggingface.co/mateza/mateza-opus-ft-v3): a 75M Marian model in `en-rw/` and another in `rw-en/`, continued from Helsinki-NLP OPUS-MT. That repo needs a Hugging Face token that can read it. [facebook/m2m100_418M](https://huggingface.co/facebook/m2m100_418M) has no Kinyarwanda language code, so it is not run.
+
+These are not peer systems for the 61M served model, and they are not in this run: NLLB-200 at 1.3B or 3.3B, MADLAD-400, and any commercial API.
 
 ## Models
 
-| Model | Parameters | What it is | en→rw chrF++ |
-|---|---:|---|---:|
-| mateza-marian-en-rw | 61M | Served model | 46.52 |
-| Mateza big Marian | 210M | Larger in-house Marian | 46.90 |
-| [mateza/mateza-opus-ft-v3](https://huggingface.co/mateza/mateza-opus-ft-v3) | 75M per direction | Earlier fine-tune of OPUS-MT. The published full-devtest beam-4 score is 42.60 en→rw and 40.69 rw→en (mean 41.65). | 42.60 |
+### FLORES+ devtest, beam 4
 
-On the numbers above, the served 61M model is 0.38 chrF++ below the 210M model and 3.92 chrF++ above the published v3 en→rw score. Treat the second gap as real only if 46.52 was measured on the full 1,012-sentence devtest with the same signature and beam size. v3 selected checkpoints on FLORES+ dev and reported devtest once, so devtest must stay unused for tuning.
+Published general-domain chrF++. The served 61M model is 0.38 below the 210M model and 3.92 above v3 on en→rw. Treat that second gap as the same setup only if 46.52 was the full 1,012 sentences with this signature and beam size.
 
-v3 is a Marian Transformer with 6 encoder layers, 6 decoder layers, and width 512, fine-tuned from Helsinki-NLP OPUS-MT. The 61M and 210M figures are the served and larger Marian systems in this evaluation.
+| Model | Size | What it is | en→rw | rw→en |
+|---|---|---|---:|---:|
+| mateza-marian-en-rw | 61M | Served model | 46.52 | |
+| Mateza big Marian | 210M | Larger in-house Marian | 46.90 | |
+| [mateza/mateza-opus-ft-v3](https://huggingface.co/mateza/mateza-opus-ft-v3) | 75M per direction | Published Mateza OPUS fine-tune | 42.60 | 40.69 |
+| Mateza OPUS-FT v2 | 75M | Continued from v1 with education data and screened NLLB bitext | 40.59 | 39.13 |
+| Mateza OPUS-FT v1 | 75M | First fine-tune, on Digital Umuganda data | 36.83 | 36.41 |
+| [Helsinki-NLP/opus-mt-en-rw](https://huggingface.co/Helsinki-NLP/opus-mt-en-rw) | about 75M | Untouched OPUS-MT, the model v3 was fine-tuned from | 32.77 | 33.58 |
+| [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M) | 600M | Open multilingual system, about ten times the served model. Score it here before putting a number in this column. | | |
 
-## Small models to compare against
+The rw→en figure on the OPUS-MT row is [Helsinki-NLP/opus-mt-rw-en](https://huggingface.co/Helsinki-NLP/opus-mt-rw-en). Report NLLB beside the 61M result, not instead of OPUS-MT. Do not copy an NLLB spBLEU from the FLORES-200 paper into this table.
 
-Use these as the external baselines. The first three already have a FLORES+ devtest chrF++ from the [v3 model card](https://huggingface.co/mateza/mateza-opus-ft-v3), beam 4, so they can sit in the same table. The last two are the open models a reader will expect to see, and they are larger than 75M, so leave the cell empty until you score them yourself. Do not copy an NLLB spBLEU from the FLORES-200 paper into this column.
+### Domain set, this folder, beam 4
 
-| Model | Size | Why it is here | en→rw chrF++ on this setup |
-|---|---|---|---:|
-| [Helsinki-NLP/opus-mt-en-rw](https://huggingface.co/Helsinki-NLP/opus-mt-en-rw) | Same Marian family as v3, about 75M | Public model v3 was fine-tuned from. This is the small-model baseline that matters. | 32.77 |
-| Mateza OPUS-FT v1 | 75M | Same model, first fine-tune, on Digital Umuganda data. Shows how much of the gain is data rather than size. | 36.83 |
-| Mateza OPUS-FT v2 | 75M | Continued from v1 with education data and screened NLLB bitext. | 40.59 |
-| [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M) | 600M | The usual open multilingual system for Kinyarwanda (`kin_Latn`). About ten times the served model. Report it beside the 61M result, not instead of OPUS-MT. | — |
-| [facebook/m2m100_418M](https://huggingface.co/facebook/m2m100_418M) | 418M | Older many-to-many model. Optional. Useful only if you want a second multilingual system that is still far smaller than NLLB-54B. | — |
+English→Kinyarwanda against `kin`. Empty cells are not scored yet.
 
-Skip these as peer systems for the 61M model: NLLB-200 at 1.3B or 3.3B, MADLAD-400, and any commercial API. They answer a different question. Also skip the chrF numbers printed on the OPUS-MT card for JW300 (33.3 BLEU, chrF 0.569) and Tatoeba. Those are a different metric and a different test set.
+| Model | Health | Education | Finance | Government | All |
+|---|---:|---:|---:|---:|---:|
+| Helsinki-NLP/opus-mt-en-rw | 35.45 | 34.65 | 25.36 | 29.96 | 31.53 |
+| facebook/nllb-200-distilled-600M | 49.82 | 48.70 | 42.54 | 47.59 | 47.32 |
+| mateza/mateza-opus-ft-v3 | | | | | |
 
-The rw→en column, when you need it, is already measured for the small OPUS line on the same devtest: untouched OPUS-MT 33.58, v1 36.41, v2 39.13, v3 40.69.
-
-## Domain test
-
-`data/eval/` is a separate English source set for health, education, finance, and government policy. It is not FLORES+, and it has no scores yet.
-
-| File | Sentences | Topics (100 each) |
-|---|---:|---|
-| `data/eval/health.json` | 300 | patient information, clinic instructions, public health |
-| `data/eval/education.json` | 300 | classroom, assessment, policy |
-| `data/eval/finance.json` | 300 | banking, mobile money, informal SMS |
-| `data/eval/government_policy.json` | 300 | public notices, legal and administrative text, policy |
-
-Each record has `id`, `domain`, `topic`, `en`, `kin_draft`, and `kin`. The 1,200 English sentences are unique (18,946 words, mean 15.8 words). `kin_draft` is a Google Translate draft. `kin` is empty until a curator rewrites or accepts that draft. Score models against `kin` only. Do not put Google Translate in the results table: the references were edited from its output, so a comparison with Google would favor Google. In the paper, say that the references are post-edited from Google Translate, not translations made from the English alone.
-
-After the references exist, score each domain on its own as well as the full 1,200 lines. A difference of one or two chrF++ points inside a single domain of 300 sentences is too small to treat as a stable result.
+OPUS-MT and NLLB were scored on Apple MPS. On this set, finance is the low end for both. For OPUS-MT it sits about ten points under health. Education sits with health, and government policy falls in between. NLLB is higher in every domain and still lowest on finance. That is a 600M multilingual model next to a 75M bilingual one, so the gap is not a size-matched verdict on the Mateza family. The family number is the v3 row, once that run is in.

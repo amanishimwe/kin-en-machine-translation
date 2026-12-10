@@ -1,0 +1,11 @@
+{
+  "name": "nllb-200-distilled-600M",
+  "repo": "facebook/nllb-200-distilled-600M",
+  "kind": "nllb",
+  "num_beams": 4,
+  "device": "mps",
+  "torch": "2.15.0",
+  "n": 1200,
+  "src_lang": "eng_Latn",
+  "tgt_lang": "kin_Latn"
+}

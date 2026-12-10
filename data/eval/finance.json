@@ -4,7 +4,7 @@
     "domain": "finance",
     "topic": "banking",
     "en": "To open a savings account, bring your national ID and a passport photo.",
-    "kin": " Kugira ngo ufungure konti yo kuzigama, zana indangamuntu yawe n'ifoto ya pasiporo.",
+    "kin": "Kugira ngo ufungure konti yo kuzigama, zana indangamuntu yawe n'ifoto ya pasiporo.",
     "kin_draft": "Gufungura konti yo kuzigama, zana indangamuntu yawe nifoto ya pasiporo."
   },
   {
@@ -1604,7 +1604,7 @@
     "domain": "finance",
     "topic": "sms_informal",
     "en": "Hi, did u receive the money I sent?",
-    "kin": " bite, wabonye amafaranga nohereje?",
+    "kin": "bite, wabonye amafaranga nohereje?",
     "kin_draft": "Muraho, wakiriye amafaranga nohereje?"
   },
   {
