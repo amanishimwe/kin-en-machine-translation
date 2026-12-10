@@ -55,6 +55,8 @@ python score.py score --hyp hypotheses/opus-mt-rw-en.json --name opus-mt-rw-en -
 
 ## Running the domain set
 
+Step-by-step instructions for running any model, reading the results and adding new models are in [HOW-TO-RUN.md](HOW-TO-RUN.md).
+
 Generation uses beam size 4. English→Kinyarwanda reads `en`. Kinyarwanda→English reads `kin`. The reference is never shown to the model. A run writes `hypotheses/<name>.jsonl` as it goes, so a stopped run continues from the last finished sentence, then writes `hypotheses/<name>.json` and a score under `results/domain/`. After every run, `report.py` rebuilds [`results/SUMMARY.md`](results/SUMMARY.md).
 
 ### The Mateza family, v3 to S6
@@ -85,7 +87,7 @@ python translate.py mateza-marian-s6-en-rw      # or one system at a time
 python report.py --baseline mateza-marian-s5    # rebuild SUMMARY.md against another baseline
 ```
 
-- **Device:** CUDA if there is one, then Apple Metal, then the CPU. `--device cpu` forces the CPU. On a 4-core CPU the full family takes about an hour; on a GPU it takes a few minutes.
+- **Device:** CUDA if there is one, then Apple Metal, then the CPU. `--device cpu` forces the CPU. On a 4-core CPU the full family takes about 1.5 hours; on a GPU it takes a few minutes.
 - **Disk:** the seven models are about 6 GB of downloads. Set `HF_HOME` to a disk with room if your home disk is small.
 - **The smoke check** writes to `out/smoke/` (ignored by git) and prints the first sentence of each system. It scores nothing.
 - **Re-running:** delete `hypotheses/<name>.jsonl` and `hypotheses/<name>.json` to translate a system again. Otherwise the finished sentences are reused.
