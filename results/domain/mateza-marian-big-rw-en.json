@@ -1,0 +1,32 @@
+{
+  "name": "mateza/mateza-marian-big-en-rw",
+  "reference": "en",
+  "metric": "chrF++",
+  "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+  "scores": {
+    "health": {
+      "n": 300,
+      "chrfpp": 52.76206045313507
+    },
+    "education": {
+      "n": 300,
+      "chrfpp": 47.79315208481597
+    },
+    "finance": {
+      "n": 300,
+      "chrfpp": 48.01881756125071
+    },
+    "government_policy": {
+      "n": 300,
+      "chrfpp": 49.165806284404226
+    },
+    "all": {
+      "n": 1200,
+      "chrfpp": 49.426116004247646
+    }
+  },
+  "system": "mateza-marian-big-rw-en",
+  "num_beams": 4,
+  "device": "cpu",
+  "hypotheses": "hypotheses/mateza-marian-big-rw-en.json"
+}

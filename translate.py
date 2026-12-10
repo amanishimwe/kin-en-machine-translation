@@ -4,6 +4,11 @@ Writes hypotheses/<name>.json as a list of {"id", "hyp"} for score.py.
 The reference field is never read. kin_draft is not a system.
 English→Kinyarwanda reads en and is scored against kin.
 Kinyarwanda→English reads kin and is scored against en.
+
+    python translate.py mateza-marian-s6-en-rw        # one system, one direction
+    python translate.py --mateza                      # every Mateza model, both directions
+    python translate.py --mateza --smoke 5            # 5 sentences per domain: checks access and setup, no score
+    python translate.py --list                        # the systems this script knows
 """
 
 from __future__ import annotations
@@ -23,32 +28,16 @@ import score
 ROOT = Path(__file__).resolve().parent
 HYP_DIR = ROOT / "hypotheses"
 RESULTS_DIR = ROOT / "results" / "domain"
+SMOKE_DIR = ROOT / "out" / "smoke"
 NUM_BEAMS = 4
+# Tagged models read at most this many source tokens and write at most this many target tokens.
+# Their checkpoints carry max_length 20 next to max_new_tokens 256, so the limit is passed explicitly.
+TAGGED_MAX_TOKENS = 256
 
-# The comparison is the Mateza OPUS family. v1 and v2 are earlier rounds of the
-# same fine-tune; the published weights are v3, one Marian checkpoint per
-# direction. M2M-100 has no Kinyarwanda code, so it is not a system here.
+# Public baselines. M2M-100 has no Kinyarwanda code, so it is not a system here.
 # --all stays on the two public English→Kinyarwanda models already in the table.
 PUBLIC_EN_RW = ("opus-mt-en-rw", "nllb-200-distilled-600M")
 MODELS = {
-    "mateza-opus-ft-v3-en-rw": {
-        "repo": "mateza/mateza-opus-ft-v3",
-        "kind": "marian",
-        "subfolder": "en-rw",
-        "source": "en",
-        "reference": "kin",
-        "batch_size": 16,
-        "gated": True,
-    },
-    "mateza-opus-ft-v3-rw-en": {
-        "repo": "mateza/mateza-opus-ft-v3",
-        "kind": "marian",
-        "subfolder": "rw-en",
-        "source": "kin",
-        "reference": "en",
-        "batch_size": 16,
-        "gated": True,
-    },
     "opus-mt-en-rw": {
         "repo": "Helsinki-NLP/opus-mt-en-rw",
         "kind": "marian",
@@ -83,8 +72,54 @@ MODELS = {
     },
 }
 
+# The Mateza family, oldest first. All repos are private: a Hugging Face token that can read
+# the mateza organisation is needed (hf auth login, or HF_TOKEN in the environment).
+#   opus-ft-v3: two 75M Marian models, en-rw/ and rw-en/, continued from Helsinki-NLP OPUS-MT.
+#   marian-*: one tagged Marian model for both directions. The input is <src_X> <tgt_Y> tokens </s>.
+MATEZA_FAMILY = (
+    # (short name, repo, kind, size, what it is)
+    ("mateza-opus-ft-v3", "mateza/mateza-opus-ft-v3", "marian", "75M per direction",
+     "OPUS-MT fine-tune, one model per direction"),
+    ("mateza-marian-61m", "mateza/mateza-marian-en-rw", "tagged", "61M", "Tagged Marian, both directions"),
+    ("mateza-marian-big", "mateza/mateza-marian-big-en-rw", "tagged", "210M", "Tagged Marian-big, stage 2"),
+    ("mateza-marian-s3", "mateza/mateza-marian-s3-big-en-rw", "tagged", "210M", "Marian-big, stage 3"),
+    ("mateza-marian-s4", "mateza/mateza-marian-s4-big-en-rw", "tagged", "210M", "Marian-big, stage 4"),
+    ("mateza-marian-s5", "mateza/mateza-marian-s5-big-en-rw", "tagged", "210M", "Marian-big, stage 5"),
+    ("mateza-marian-s6", "mateza/mateza-marian-s6-big-en-rw", "tagged", "210M", "Marian-big, stage 6"),
+)
+DIRECTIONS = {
+    # direction: (source field, reference field, src code, tgt code)
+    "en-rw": ("en", "kin", "en", "rw"),
+    "rw-en": ("kin", "en", "rw", "en"),
+}
+MATEZA = []
+for short, repo, kind, size, about in MATEZA_FAMILY:
+    for direction, (source, reference, src_code, tgt_code) in DIRECTIONS.items():
+        name = f"{short}-{direction}"
+        spec = {
+            "repo": repo,
+            "kind": kind,
+            "source": source,
+            "reference": reference,
+            "batch_size": 16,
+            "gated": True,
+            "family": "mateza",
+            "system": short,
+            "direction": direction,
+            "size": size,
+            "about": about,
+        }
+        if kind == "marian":
+            spec["subfolder"] = direction
+        else:
+            spec["src_code"], spec["tgt_code"] = src_code, tgt_code
+        MODELS[name] = spec
+        MATEZA.append(name)
+
 
 def pick_device() -> str:
+    if torch.cuda.is_available():
+        return "cuda"
     if torch.backends.mps.is_available():
         return "mps"
     return "cpu"
@@ -112,26 +147,50 @@ def load_model(spec: dict, device: str):
     except OSError as error:
         if spec.get("gated"):
             raise score.ScoreError(
-                f"{repo} is not reachable. Log in with a Hugging Face token that can read it."
+                f"{repo} could not be loaded: {str(error).splitlines()[0]}\n"
+                "It is private: use a Hugging Face token that can read the mateza organisation "
+                "(hf auth login, or set HF_TOKEN). A full disk or a broken download gives the same error; "
+                "set HF_HOME to a disk with ~6 GB free for the whole family."
             ) from error
         raise
+    if spec["kind"] == "tagged":
+        tags = [f"<src_{spec['src_code']}>", f"<tgt_{spec['tgt_code']}>"]
+        for tag in tags:
+            if tag not in tokenizer.get_vocab():
+                raise score.ScoreError(f"{repo} has no {tag} token; it is not a tagged Mateza model")
     model.eval()
     model.to(device)
     return tokenizer, model
 
 
+def tagged_input_ids(tokenizer, text: str, src_code: str, tgt_code: str) -> list[int]:
+    """<src_X> <tgt_Y> tokens </s>, as translator.py in every tagged Mateza repo."""
+    ids = tokenizer(text, add_special_tokens=False).input_ids[: TAGGED_MAX_TOKENS - 3]
+    tag = tokenizer.convert_tokens_to_ids
+    return [tag(f"<src_{src_code}>"), tag(f"<tgt_{tgt_code}>")] + ids + [tokenizer.eos_token_id]
+
+
 def translate_batch(tokenizer, model, texts: list[str], spec: dict, device: str) -> list[str]:
-    encoded = tokenizer(
-        texts,
-        return_tensors="pt",
-        padding=True,
-        truncation=True,
-        max_length=128,
-    )
-    encoded = {key: value.to(device) for key, value in encoded.items()}
-    # num_beams matches the published setup. max length stays on the checkpoint
-    # generation config (512 for OPUS-MT) so we do not override it.
-    generate_kwargs = {"num_beams": NUM_BEAMS}
+    if spec["kind"] == "tagged":
+        rows = [tagged_input_ids(tokenizer, t, spec["src_code"], spec["tgt_code"]) for t in texts]
+        width = max(len(r) for r in rows)
+        pad = tokenizer.pad_token_id
+        input_ids = torch.tensor([r + [pad] * (width - len(r)) for r in rows], device=device)
+        encoded = {"input_ids": input_ids, "attention_mask": (input_ids != pad).long()}
+        # Plain beam 4, as every other system here: no reranking, no repetition penalty.
+        generate_kwargs = {"num_beams": NUM_BEAMS, "do_sample": False, "max_new_tokens": TAGGED_MAX_TOKENS}
+    else:
+        encoded = tokenizer(
+            texts,
+            return_tensors="pt",
+            padding=True,
+            truncation=True,
+            max_length=128,
+        )
+        encoded = {key: value.to(device) for key, value in encoded.items()}
+        # num_beams matches the published setup. max length stays on the checkpoint
+        # generation config (512 for OPUS-MT) so we do not override it.
+        generate_kwargs = {"num_beams": NUM_BEAMS}
     if spec["kind"] == "nllb":
         bos = tokenizer.convert_tokens_to_ids(spec["tgt_lang"])
         if bos is None or bos == tokenizer.unk_token_id:
@@ -167,8 +226,8 @@ def write_outputs(name: str, spec: dict, records: list[dict], hypotheses: dict[s
         "device": device,
         "torch": torch.__version__,
         "n": len(payload),
-        "src_lang": spec.get("src_lang", spec.get("source", "en")),
-        "tgt_lang": spec.get("tgt_lang", "rw" if spec.get("reference") == "kin" else "en"),
+        "src_lang": spec.get("src_lang", spec.get("src_code", spec.get("source", "en"))),
+        "tgt_lang": spec.get("tgt_lang", spec.get("tgt_code", "rw" if spec.get("reference") == "kin" else "en")),
         "source": spec.get("source", "en"),
         "reference": spec.get("reference", "kin"),
         "subfolder": spec.get("subfolder"),
@@ -180,7 +239,33 @@ def write_outputs(name: str, spec: dict, records: list[dict], hypotheses: dict[s
     return hyp_path
 
 
-def run(name: str, device: str) -> None:
+def translate_items(name: str, spec: dict, items: list[dict], device: str, sink) -> dict[str, str]:
+    """Translate items in length order (fewer pad tokens), calling sink(item, hyp) for each."""
+    tokenizer, model = load_model(spec, device)
+    source = spec.get("source", "en")
+    ordered = sorted(items, key=lambda item: len(item[source]))
+    batch_size = spec["batch_size"]
+    out: dict[str, str] = {}
+    started = time.time()
+    for start in range(0, len(ordered), batch_size):
+        batch = ordered[start : start + batch_size]
+        outputs = translate_batch(tokenizer, model, [item[source] for item in batch], spec, device)
+        if len(outputs) != len(batch):
+            raise score.ScoreError("model returned a different number of sentences")
+        for item, output in zip(batch, outputs):
+            hypothesis = clean_hypothesis(output, item["id"])
+            out[item["id"]] = hypothesis
+            sink(item, hypothesis)
+        print(f"{name}: {start + len(batch)}/{len(ordered)} in {time.time() - started:.0f}s", flush=True)
+    del model
+    if device == "mps":
+        torch.mps.empty_cache()
+    elif device == "cuda":
+        torch.cuda.empty_cache()
+    return out
+
+
+def run(name: str, device: str) -> dict:
     if name not in MODELS:
         known = ", ".join(MODELS)
         raise score.ScoreError(f"unknown model {name}. Choose one of: {known}")
@@ -195,30 +280,12 @@ def run(name: str, device: str) -> None:
         flush=True,
     )
     if pending:
-        tokenizer, model = load_model(spec, device)
-        batch_size = spec["batch_size"]
-        started = time.time()
         with jsonl_path.open("a", encoding="utf-8") as handle:
-            for start in range(0, len(pending), batch_size):
-                batch = pending[start : start + batch_size]
-                texts = [item[spec.get("source", "en")] for item in batch]
-                outputs = translate_batch(tokenizer, model, texts, spec, device)
-                if len(outputs) != len(batch):
-                    raise score.ScoreError("model returned a different number of sentences")
-                for item, output in zip(batch, outputs):
-                    hypothesis = clean_hypothesis(output, item["id"])
-                    done[item["id"]] = hypothesis
-                    handle.write(
-                        json.dumps({"id": item["id"], "hyp": hypothesis}, ensure_ascii=False)
-                        + "\n"
-                    )
+            def sink(item: dict, hypothesis: str) -> None:
+                handle.write(json.dumps({"id": item["id"], "hyp": hypothesis}, ensure_ascii=False) + "\n")
                 handle.flush()
-                finished = len(done)
-                elapsed = time.time() - started
-                print(f"{name}: {finished}/{len(records)} in {elapsed:.0f}s", flush=True)
-        del model
-        if device == "mps":
-            torch.mps.empty_cache()
+
+            done.update(translate_items(name, spec, pending, device, sink))
 
     missing = [item["id"] for item in records if item["id"] not in done]
     if missing:
@@ -229,31 +296,67 @@ def run(name: str, device: str) -> None:
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     out_path = RESULTS_DIR / f"{name}.json"
     payload = score.result_payload(spec["repo"], result, reference)
+    payload["system"] = name
     payload["num_beams"] = NUM_BEAMS
     payload["device"] = device
-    payload["hypotheses"] = str(hyp_path.relative_to(ROOT))
+    payload["hypotheses"] = str(hyp_path.relative_to(ROOT)).replace("\\", "/")
     out_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print(score.format_report(spec["repo"], result, reference))
     print(f"wrote {hyp_path}")
     print(f"wrote {out_path}")
+    return payload
+
+
+def smoke(name: str, device: str, per_domain: int) -> None:
+    """Translate the first sentences of each domain. Checks model access and decoding; not a score."""
+    spec = MODELS[name]
+    records = score.load_references()
+    items = []
+    for domain in score.DOMAINS:
+        items += [item for item in records if item["domain"] == domain][:per_domain]
+    SMOKE_DIR.mkdir(parents=True, exist_ok=True)
+    out = translate_items(name, spec, items, device, lambda item, hyp: None)
+    path = SMOKE_DIR / f"{name}.json"
+    path.write_text(json.dumps([{"id": i["id"], "src": i[spec["source"]], "hyp": out[i["id"]]} for i in items],
+                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    first = items[0]
+    print(f"{name}: smoke ok, {len(items)} sentences -> {path}")
+    print(f"  {first[spec['source']]}\n  -> {out[first['id']]}")
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Translate the domain set with beam 4.")
-    parser.add_argument("model", nargs="?", choices=sorted(MODELS))
-    parser.add_argument(
-        "--all",
-        action="store_true",
-        help="run the public English→Kinyarwanda models",
-    )
-    parser.add_argument("--device", choices=("cpu", "mps"), default=pick_device())
+    parser.add_argument("model", nargs="*", help="one or more system names (see --list)")
+    parser.add_argument("--all", action="store_true", help="run the public English→Kinyarwanda models")
+    parser.add_argument("--mateza", action="store_true", help="run every Mateza model in both directions")
+    parser.add_argument("--list", action="store_true", help="print the known systems and stop")
+    parser.add_argument("--smoke", type=int, metavar="N",
+                        help="translate only N sentences per domain into out/smoke/ (no score)")
+    parser.add_argument("--device", choices=("cuda", "mps", "cpu"), default=pick_device())
     args = parser.parse_args(argv)
-    names = list(PUBLIC_EN_RW) if args.all or args.model is None else [args.model]
-    if args.model is None and not args.all:
-        parser.error("name a model or pass --all")
+    if args.list:
+        for name, spec in MODELS.items():
+            print(f"{name:34} {spec['repo']}{'/' + spec['subfolder'] if spec.get('subfolder') else ''}")
+        return 0
+    names = list(args.model)
+    if args.all:
+        names += list(PUBLIC_EN_RW)
+    if args.mateza:
+        names += MATEZA
+    if not names:
+        parser.error("name a model, or pass --mateza or --all")
+    unknown = [n for n in names if n not in MODELS]
+    if unknown:
+        parser.error(f"unknown model {unknown[0]}; see --list")
     try:
-        for name in names:
-            run(name, args.device)
+        for name in dict.fromkeys(names):
+            if args.smoke:
+                smoke(name, args.device, args.smoke)
+            else:
+                run(name, args.device)
+        if not args.smoke:
+            import report
+            report.main([])
         return 0
     except score.ScoreError as error:
         print(f"error: {error}", file=sys.stderr)

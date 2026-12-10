@@ -1,0 +1,14 @@
+{
+  "name": "mateza-marian-big-rw-en",
+  "repo": "mateza/mateza-marian-big-en-rw",
+  "kind": "tagged",
+  "num_beams": 4,
+  "device": "cpu",
+  "torch": "2.15.0+cu132",
+  "n": 1200,
+  "src_lang": "rw",
+  "tgt_lang": "en",
+  "source": "kin",
+  "reference": "en",
+  "subfolder": null
+}

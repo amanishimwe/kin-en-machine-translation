@@ -1,0 +1,14 @@
+{
+  "name": "mateza-opus-ft-v3-en-rw",
+  "repo": "mateza/mateza-opus-ft-v3",
+  "kind": "marian",
+  "num_beams": 4,
+  "device": "cpu",
+  "torch": "2.15.0+cu132",
+  "n": 1200,
+  "src_lang": "en",
+  "tgt_lang": "rw",
+  "source": "en",
+  "reference": "kin",
+  "subfolder": "en-rw"
+}

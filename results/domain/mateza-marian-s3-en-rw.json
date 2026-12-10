@@ -1,0 +1,32 @@
+{
+  "name": "mateza/mateza-marian-s3-big-en-rw",
+  "reference": "kin",
+  "metric": "chrF++",
+  "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+  "scores": {
+    "health": {
+      "n": 300,
+      "chrfpp": 56.721480340564035
+    },
+    "education": {
+      "n": 300,
+      "chrfpp": 53.260186937418354
+    },
+    "finance": {
+      "n": 300,
+      "chrfpp": 49.4059042044444
+    },
+    "government_policy": {
+      "n": 300,
+      "chrfpp": 52.38055282084293
+    },
+    "all": {
+      "n": 1200,
+      "chrfpp": 53.02091505815953
+    }
+  },
+  "system": "mateza-marian-s3-en-rw",
+  "num_beams": 4,
+  "device": "cpu",
+  "hypotheses": "hypotheses/mateza-marian-s3-en-rw.json"
+}

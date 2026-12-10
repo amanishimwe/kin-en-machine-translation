@@ -1,0 +1,4802 @@
+[
+  {
+    "id": "health.patient_info.001",
+    "hyp": "Take one pill twice a day after eating for seven days."
+  },
+  {
+    "id": "health.patient_info.002",
+    "hyp": "Don't stop taking antibiotics even if you start to feel better."
+  },
+  {
+    "id": "health.patient_info.003",
+    "hyp": "This medicine can make you feel sleep, so don't drive the vehicle after taking it."
+  },
+  {
+    "id": "health.patient_info.004",
+    "hyp": "Keep all the medicine where the children are not."
+  },
+  {
+    "id": "health.patient_info.005",
+    "hyp": "Your blood pressure is above normal, so we'll measure it again next week."
+  },
+  {
+    "id": "health.patient_info.006",
+    "hyp": "Drink plenty of clean water and relax at home for three days."
+  },
+  {
+    "id": "health.patient_info.007",
+    "hyp": "If the fever lasts more than two days, it returns to the health center."
+  },
+  {
+    "id": "health.patient_info.008",
+    "hyp": "You have malaria, and treatment will take three days."
+  },
+  {
+    "id": "health.patient_info.009",
+    "hyp": "Diabetes is a long-term disease, but it can be controlled by medications, proper diet and exercise."
+  },
+  {
+    "id": "health.patient_info.010",
+    "hyp": "Avoid sugary drinks and consume plenty of vegetables, beans and whole grains."
+  },
+  {
+    "id": "health.patient_info.011",
+    "hyp": "Your test results are normal."
+  },
+  {
+    "id": "health.patient_info.012",
+    "hyp": "The doctor will explain your blood test results to your next visit."
+  },
+  {
+    "id": "health.patient_info.013",
+    "hyp": "Pregnant women should attend at least four times of pregnancy."
+  },
+  {
+    "id": "health.patient_info.014",
+    "hyp": "Just look at your child, there's no other food or water, in the first six months."
+  },
+  {
+    "id": "health.patient_info.015",
+    "hyp": "Wash your hands with soap before feeding your child."
+  },
+  {
+    "id": "health.patient_info.016",
+    "hyp": "Symptoms of water deficiency in the body include dry mouth, low urination, and a feeling of dizziness."
+  },
+  {
+    "id": "health.patient_info.017",
+    "hyp": "Vanga one ORS package in one liter of fresh water and give him slowly."
+  },
+  {
+    "id": "health.patient_info.018",
+    "hyp": "Use condoms regularly to prevent HIV and other sexually transmitted diseases."
+  },
+  {
+    "id": "health.patient_info.019",
+    "hyp": "Regular intake of ARV medications allows the virus to stay moderate."
+  },
+  {
+    "id": "health.patient_info.020",
+    "hyp": "Tell a nurse if you have any treatment."
+  },
+  {
+    "id": "health.patient_info.021",
+    "hyp": "You can feel pain in the needle for one or two days."
+  },
+  {
+    "id": "health.patient_info.022",
+    "hyp": "Tuberculosis is curable when you have completed a full six months of treatment."
+  },
+  {
+    "id": "health.patient_info.023",
+    "hyp": "A cough that lasts for more than two weeks should be examined at the clinic."
+  },
+  {
+    "id": "health.patient_info.024",
+    "hyp": "Your child's weight is below normal for his age."
+  },
+  {
+    "id": "health.patient_info.025",
+    "hyp": "Give your child a balanced diet that includes eggs, milk, fruits and vegetables."
+  },
+  {
+    "id": "health.patient_info.026",
+    "hyp": "Don't give birth to children under the age of sixteen."
+  },
+  {
+    "id": "health.patient_info.027",
+    "hyp": "After the surgery, keep the wound clean and dry."
+  },
+  {
+    "id": "health.patient_info.028",
+    "hyp": "Turn bands every two days, or before."
+  },
+  {
+    "id": "health.patient_info.029",
+    "hyp": "Return right now if you see you're getting a lot of blood, extreme pain or high fever."
+  },
+  {
+    "id": "health.patient_info.030",
+    "hyp": "High blood pressure often has no symptoms, so go to the test regularly."
+  },
+  {
+    "id": "health.patient_info.031",
+    "hyp": "Mental health problems are common and treatable."
+  },
+  {
+    "id": "health.patient_info.032",
+    "hyp": "If you feel sad or depressed for more than two weeks, talk to a health worker."
+  },
+  {
+    "id": "health.patient_info.033",
+    "hyp": "Family planning is available free of charge at your health center."
+  },
+  {
+    "id": "health.patient_info.034",
+    "hyp": "The birth control pills prevent pregnancy up to three years of age."
+  },
+  {
+    "id": "health.patient_info.035",
+    "hyp": "Smoking increases the risk of lung infections and heart disease."
+  },
+  {
+    "id": "health.patient_info.036",
+    "hyp": "The nurse will show you how to use a breathing solution before you leave the screening room."
+  },
+  {
+    "id": "health.patient_info.037",
+    "hyp": "Take iron pills once a day with food, and continue to take them until the bottle is finished."
+  },
+  {
+    "id": "health.patient_info.038",
+    "hyp": "This mixture of cough medications is for your child, and the size depends on the weight written on the package."
+  },
+  {
+    "id": "health.patient_info.039",
+    "hyp": "If the dizziness or face swelling, stop the medicine and go back to the health center today."
+  },
+  {
+    "id": "health.patient_info.040",
+    "hyp": "Your wound is clean, and you have to come back two days later to consider it again."
+  },
+  {
+    "id": "health.patient_info.041",
+    "hyp": "The malaria test showed that the patient, so start the tablets tonight and take all the medications."
+  },
+  {
+    "id": "health.patient_info.042",
+    "hyp": "A malaria test shows that if you don't get sick it means that we will find another cause of fever."
+  },
+  {
+    "id": "health.patient_info.043",
+    "hyp": "Stop where the hand is injected for a few minutes, and continue to take the cotton where they are attacking."
+  },
+  {
+    "id": "health.patient_info.044",
+    "hyp": "You have a deficiency in water in the body, so drink a solution that increases water in the body after every time you have made water until the diarrhea is stopped."
+  },
+  {
+    "id": "health.patient_info.045",
+    "hyp": "Breast milk is enough for your child, and you don't need to add water or porridge now."
+  },
+  {
+    "id": "health.patient_info.046",
+    "hyp": "You will get pregnant next four weeks later, and bring your pregnancy test card."
+  },
+  {
+    "id": "health.patient_info.047",
+    "hyp": "Ultrasound shows that pregnancy is going well, and the midwife will explain the following steps."
+  },
+  {
+    "id": "health.patient_info.048",
+    "hyp": "If you have a severe head, look at the clouds, or swell your feet, come back to that day."
+  },
+  {
+    "id": "health.patient_info.049",
+    "hyp": "Your blood sugar is high this morning, so we will change the amount of medicine again."
+  },
+  {
+    "id": "health.patient_info.050",
+    "hyp": "It causes insulin at one time each day, and changes in the needle area."
+  },
+  {
+    "id": "health.patient_info.051",
+    "hyp": "Take one office a week and write down the number in the book the nurse gave you."
+  },
+  {
+    "id": "health.patient_info.052",
+    "hyp": "Blood pressure pills are taken every morning, even on days you feel better."
+  },
+  {
+    "id": "health.patient_info.053",
+    "hyp": "Limit salt in your food, and use medicinal herbs or lemons instead of placing a stone that is inhaled into the whole meal."
+  },
+  {
+    "id": "health.patient_info.054",
+    "hyp": "Your child is infected in the ear, and the droplets are placed in the ear twice a day for five days."
+  },
+  {
+    "id": "health.patient_info.055",
+    "hyp": "Don't put anything else in the ear except the droplets that the doctor wrote to you."
+  },
+  {
+    "id": "health.patient_info.056",
+    "hyp": "Eye oil is placed on the lower skin of the night for seven days."
+  },
+  {
+    "id": "health.patient_info.057",
+    "hyp": "Wash your hands before you touch the eye, and don't share these oil with someone else."
+  },
+  {
+    "id": "health.patient_info.058",
+    "hyp": "Your diet should be removed, and you don't have to eat until the sign is last."
+  },
+  {
+    "id": "health.patient_info.059",
+    "hyp": "Clean your mouth with clean water after meals, and avoid very hot drinks today."
+  },
+  {
+    "id": "health.patient_info.060",
+    "hyp": "The cover on your hand must remain dry; and if your hands are cold or blue, come back immediately."
+  },
+  {
+    "id": "health.patient_info.061",
+    "hyp": "Gender on the boundary as a medical doctor has shown to you, and put the office on the injured nose only if you are asked."
+  },
+  {
+    "id": "health.patient_info.062",
+    "hyp": "The stitches will be removed from the health center after ten days."
+  },
+  {
+    "id": "health.patient_info.063",
+    "hyp": "The low fever after this vaccine is common, and you can give the child a parasetamol if he is not well-being."
+  },
+  {
+    "id": "health.patient_info.064",
+    "hyp": "Return immediately if the child has a problem, it's hard to wake up, or he refuses to drink."
+  },
+  {
+    "id": "health.patient_info.065",
+    "hyp": "The growth table shows that your child is increasing weight, so keep that same way feeding him."
+  },
+  {
+    "id": "health.patient_info.066",
+    "hyp": "Give the baby an extra meal every day when it is healing, it increases the amount of milk."
+  },
+  {
+    "id": "health.patient_info.067",
+    "hyp": "The sputum test will indicate if the cough is tuberculosis, and the results will take two days."
+  },
+  {
+    "id": "health.patient_info.068",
+    "hyp": "While waiting for tuberculosis results, it covers the mouth when coughing and sneezing in a room with fresh air."
+  },
+  {
+    "id": "health.patient_info.069",
+    "hyp": "Today's HIV test is a test, and the answer shows that you are infected is confirmed by the second test."
+  },
+  {
+    "id": "health.patient_info.070",
+    "hyp": "You can take condoms in the pharmacy without a plan to meet."
+  },
+  {
+    "id": "health.patient_info.071",
+    "hyp": "The birth control vaccine lasts for three months, and the date of delivery next time it is written on your card."
+  },
+  {
+    "id": "health.patient_info.072",
+    "hyp": "If your period is delayed after starting this method, come to check if you are pregnant before taking another medicine."
+  },
+  {
+    "id": "health.patient_info.073",
+    "hyp": "The counselor will talk to you in a variety of ways to treat depression."
+  },
+  {
+    "id": "health.patient_info.074",
+    "hyp": "Take your mental health medications daily, and don't stop them suddenly even if you're feeling better."
+  },
+  {
+    "id": "health.patient_info.075",
+    "hyp": "Sleeping, eating on time, and avoiding alcohol will help the medicine to work better."
+  },
+  {
+    "id": "health.patient_info.076",
+    "hyp": "Your child needs a cure for vitamin A today, and another medicine will be given in six months."
+  },
+  {
+    "id": "health.patient_info.077",
+    "hyp": "The snake's pill is brown or drained by water, and one example is enough today."
+  },
+  {
+    "id": "health.patient_info.078",
+    "hyp": "We will send you to the district hospital because this disease cannot be fully monitored at the health center."
+  },
+  {
+    "id": "health.patient_info.079",
+    "hyp": "Bring this form of referral to the doctor, and go to the place where they treat the patients who are home before noon, if you can."
+  },
+  {
+    "id": "health.patient_info.080",
+    "hyp": "The laboratory needs a toilet in this bottle, and the pilot should be very well closed."
+  },
+  {
+    "id": "health.patient_info.081",
+    "hyp": "Don't start antibiotics until the doctor gets test results."
+  },
+  {
+    "id": "health.patient_info.082",
+    "hyp": "Mara zinki tablets in ten days even if diarrhea stopped."
+  },
+  {
+    "id": "health.patient_info.083",
+    "hyp": "Keep the baby warm and feed him often when he has the flu."
+  },
+  {
+    "id": "health.patient_info.084",
+    "hyp": "Shortness of breath much faster than usual for a young child should be considered today."
+  },
+  {
+    "id": "health.patient_info.085",
+    "hyp": "The doctor wrote signs of risk on your card, and each of them means you have to come back immediately."
+  },
+  {
+    "id": "health.patient_info.086",
+    "hyp": "Your spouse or child should be treated, otherwise the infection can return."
+  },
+  {
+    "id": "health.patient_info.087",
+    "hyp": "Avoid sexual intercourse or use condoms until both of you have completed treatment."
+  },
+  {
+    "id": "health.patient_info.088",
+    "hyp": "The medicine reduces the pain taken after the meal, and you don't have to take more than the number you wrote here."
+  },
+  {
+    "id": "health.patient_info.089",
+    "hyp": "Don't take this medicine to reduce pain and another medicine or other product that also includes parasetamol."
+  },
+  {
+    "id": "health.patient_info.090",
+    "hyp": "Save the water medicine in a cold place, wash the bottle before taking each example, and throw the rest after the end of its days."
+  },
+  {
+    "id": "health.patient_info.091",
+    "hyp": "The nurse measured your temperature and found it to be 38.6 degrees, so we'll measure it again after the first example."
+  },
+  {
+    "id": "health.patient_info.092",
+    "hyp": "Drink water for each meal, and add a piece of fruit if you can it this week."
+  },
+  {
+    "id": "health.patient_info.093",
+    "hyp": "Your child has reached the time to receive a vaccine vaccine in this visit, and we can get it before you go home."
+  },
+  {
+    "id": "health.patient_info.094",
+    "hyp": "The diet plan will provide you with food and oil this month because the rate of the child's hand is in the yellow area."
+  },
+  {
+    "id": "health.patient_info.095",
+    "hyp": "Return to nutritional service every two weeks until the rate reaches the green area."
+  },
+  {
+    "id": "health.patient_info.096",
+    "hyp": "The midwife advises you to give birth at the clinic, and you have to go to the health center once it is normal."
+  },
+  {
+    "id": "health.patient_info.097",
+    "hyp": "Prepare a bag with a pregnant card, clean clothes, and materials written on the mother's paper."
+  },
+  {
+    "id": "health.patient_info.098",
+    "hyp": "After giving birth, the baby should be placed in your chest and be breastfed in the first hour."
+  },
+  {
+    "id": "health.patient_info.099",
+    "hyp": "The mud should be cleaned and dry, and you don't have to leave it with ashes, ashes, or anything else."
+  },
+  {
+    "id": "health.patient_info.100",
+    "hyp": "If the child has a fever, stops eating, or has a disorder, go to the health center that day."
+  },
+  {
+    "id": "health.clinic_instructions.001",
+    "hyp": "Please bring your Mutuelle de Santé card to each visit."
+  },
+  {
+    "id": "health.clinic_instructions.002",
+    "hyp": "Don't eat or drink anything in the afternoon before the surgery."
+  },
+  {
+    "id": "health.clinic_instructions.003",
+    "hyp": "The pharmacy opens from 7am to 5pm, from Monday to Saturday."
+  },
+  {
+    "id": "health.clinic_instructions.004",
+    "hyp": "Please wait until they call your number."
+  },
+  {
+    "id": "health.clinic_instructions.005",
+    "hyp": "Give your letter to you on the table that would be given to people."
+  },
+  {
+    "id": "health.clinic_instructions.006",
+    "hyp": "Your next plan is on 14 March at 9:30 p.m."
+  },
+  {
+    "id": "health.clinic_instructions.007",
+    "hyp": "Children under the age of five should be accompanied by a parent or teacher."
+  },
+  {
+    "id": "health.clinic_instructions.008",
+    "hyp": "Visiting hours are from noon to 2 p.m. and from 5 p.m. to 7 p.m."
+  },
+  {
+    "id": "health.clinic_instructions.009",
+    "hyp": "Only one guest is allowed to visit the patient at the same time."
+  },
+  {
+    "id": "health.clinic_instructions.010",
+    "hyp": "Please turn off your mobile phone in the evaluation room."
+  },
+  {
+    "id": "health.clinic_instructions.011",
+    "hyp": "Take the urine sample from this container and return it to the laboratory."
+  },
+  {
+    "id": "health.clinic_instructions.012",
+    "hyp": "You don't have to eat for eight hours before you get tested in the blood."
+  },
+  {
+    "id": "health.clinic_instructions.013",
+    "hyp": "Patients with fever or cough should immediately go to the workplace."
+  },
+  {
+    "id": "health.clinic_instructions.014",
+    "hyp": "Non-payment services must be paid to the administrator."
+  },
+  {
+    "id": "health.clinic_instructions.015",
+    "hyp": "Save your medical book carefully and take it regularly."
+  },
+  {
+    "id": "health.clinic_instructions.016",
+    "hyp": "Children's vaccines are provided every Tuesday and Thursday."
+  },
+  {
+    "id": "health.clinic_instructions.017",
+    "hyp": "If you can't come to your schedule, call us at least one day before."
+  },
+  {
+    "id": "health.clinic_instructions.018",
+    "hyp": "Emergency issues will be addressed in advance."
+  },
+  {
+    "id": "health.clinic_instructions.019",
+    "hyp": "Wear a mask when you are in the hospital."
+  },
+  {
+    "id": "health.clinic_instructions.020",
+    "hyp": "Please sign on this copyright page before the transaction."
+  },
+  {
+    "id": "health.clinic_instructions.021",
+    "hyp": "The results of radiogarafi will be found tomorrow afternoon."
+  },
+  {
+    "id": "health.clinic_instructions.022",
+    "hyp": "You can take the medicine again written by a doctor in any pharmacy that accepts RSSB insurance."
+  },
+  {
+    "id": "health.clinic_instructions.023",
+    "hyp": "Don't take another medicine without asking a doctor."
+  },
+  {
+    "id": "health.clinic_instructions.024",
+    "hyp": "Sleep on the bed and remove anything of metal such as jewelry or belt."
+  },
+  {
+    "id": "health.clinic_instructions.025",
+    "hyp": "A dentist is only available on Wednesday."
+  },
+  {
+    "id": "health.clinic_instructions.026",
+    "hyp": "Parents should return with their babies after six weeks of birth."
+  },
+  {
+    "id": "health.clinic_instructions.027",
+    "hyp": "Please show your identity when you come to take your test results."
+  },
+  {
+    "id": "health.clinic_instructions.028",
+    "hyp": "On the reserve, call 912."
+  },
+  {
+    "id": "health.clinic_instructions.029",
+    "hyp": "Patients transferred to a hospital must bring a referral form."
+  },
+  {
+    "id": "health.clinic_instructions.030",
+    "hyp": "Save this vaccine in the refrigerator at the temperature between 2 and 8 degrees."
+  },
+  {
+    "id": "health.clinic_instructions.031",
+    "hyp": "Go to the parents' department every five minutes."
+  },
+  {
+    "id": "health.clinic_instructions.032",
+    "hyp": "Health counselors will visit your home to monitor your treatment."
+  },
+  {
+    "id": "health.clinic_instructions.033",
+    "hyp": "The health center will be closed on 4 July on the day of liberation."
+  },
+  {
+    "id": "health.clinic_instructions.034",
+    "hyp": "Please wash your hands at the gate before entering the patient's department."
+  },
+  {
+    "id": "health.clinic_instructions.035",
+    "hyp": "Ask a nurse if you don't understand how to take your medication."
+  },
+  {
+    "id": "health.clinic_instructions.036",
+    "hyp": "Please take a chair where they wait, and listen to listen to your name."
+  },
+  {
+    "id": "health.clinic_instructions.037",
+    "hyp": "The nurse in charge of receiving patients will measure your temperature, weight, and purpose before you see a doctor."
+  },
+  {
+    "id": "health.clinic_instructions.038",
+    "hyp": "If you're bleeding a lot, you've lost your breath, or you're losing your mind, tell the guard who's on the door to take care of them first."
+  },
+  {
+    "id": "health.clinic_instructions.039",
+    "hyp": "New patients open the file at the patient's data office and receive the patient's number."
+  },
+  {
+    "id": "health.clinic_instructions.040",
+    "hyp": "Bring a patient's card on your last visit so that the doctor can look at your medical history."
+  },
+  {
+    "id": "health.clinic_instructions.041",
+    "hyp": "Diagnostic expenses for uninsured patients are paid to the administrator before they enter the medical room."
+  },
+  {
+    "id": "health.clinic_instructions.042",
+    "hyp": "Mutuelle de Santé is paid when the contribution of your home is paid this year."
+  },
+  {
+    "id": "health.clinic_instructions.043",
+    "hyp": "If your Mutuelle card is at home, the receiver can check that you are a member using your identity."
+  },
+  {
+    "id": "health.clinic_instructions.044",
+    "hyp": "Laboratory tests that are not on the list of basic tests are paid to the administrator."
+  },
+  {
+    "id": "health.clinic_instructions.045",
+    "hyp": "Take your receipt and show it to the laboratory window before you give the test."
+  },
+  {
+    "id": "health.clinic_instructions.046",
+    "hyp": "The laboratory is closed and cleaned between 12:30 and 7 p.m."
+  },
+  {
+    "id": "health.clinic_instructions.047",
+    "hyp": "The results of the emergency are sent to the doctor that day."
+  },
+  {
+    "id": "health.clinic_instructions.048",
+    "hyp": "The normal results of blood tests are available after 3 p.m. on the day you gave the test."
+  },
+  {
+    "id": "health.clinic_instructions.049",
+    "hyp": "To take the results of another person, bring his patient's card and the text he played for."
+  },
+  {
+    "id": "health.clinic_instructions.050",
+    "hyp": "The pharmacy will replace the medicine only if the prescribed medicine is left and the doctor agrees."
+  },
+  {
+    "id": "health.clinic_instructions.051",
+    "hyp": "Ask the pharmacist to write the amount of medicine on the package if you don't know exactly how to take it."
+  },
+  {
+    "id": "health.clinic_instructions.052",
+    "hyp": "The medicine must remain cold and give it to you with a cold package, and you have to immediately come home without walking elsewhere."
+  },
+  {
+    "id": "health.clinic_instructions.053",
+    "hyp": "The clinic examines pregnant women working on Monday and Thursday morning, and women are examined as they arrive."
+  },
+  {
+    "id": "health.clinic_instructions.054",
+    "hyp": "The Vaccine room opens at 8am, and the cards are received at the door."
+  },
+  {
+    "id": "health.clinic_instructions.055",
+    "hyp": "Children are protected in different places so that infants who do not have a disease do not gather together and imitate it."
+  },
+  {
+    "id": "health.clinic_instructions.056",
+    "hyp": "A group of people with chronic diseases such as diabetes and high blood pressure meets on the first Wednesday of the month."
+  },
+  {
+    "id": "health.clinic_instructions.057",
+    "hyp": "Bring your blood sugar book and your pills left in the group to see the nurse."
+  },
+  {
+    "id": "health.clinic_instructions.058",
+    "hyp": "The dental department receives those with emergency problems in the morning and those who have plans are received in the afternoon."
+  },
+  {
+    "id": "health.clinic_instructions.059",
+    "hyp": "The examination of the eyes occurs every Tuesday, and you need to be sent by a doctor."
+  },
+  {
+    "id": "health.clinic_instructions.060",
+    "hyp": "The mental health department works on Tuesday afternoon, and you can go with one person in the family to be examined."
+  },
+  {
+    "id": "health.clinic_instructions.061",
+    "hyp": "Please don't talk about the other patient's condition where they are waiting."
+  },
+  {
+    "id": "health.clinic_instructions.062",
+    "hyp": "Photos of patients or medical records are not allowed inside the health center."
+  },
+  {
+    "id": "health.clinic_instructions.063",
+    "hyp": "If you need a medical certificate at work or school, ask the doctor when he is examining you."
+  },
+  {
+    "id": "health.clinic_instructions.064",
+    "hyp": "Decisions are signed by a medical doctor at work and stamped at the patient's office."
+  },
+  {
+    "id": "health.clinic_instructions.065",
+    "hyp": "It is appropriate to be sent to the district hospital for this question, and you have to go there when it is written on that paper."
+  },
+  {
+    "id": "health.clinic_instructions.066",
+    "hyp": "Asking for help from the community is done by calling 912, and the call must clearly explain where he is."
+  },
+  {
+    "id": "health.clinic_instructions.067",
+    "hyp": "Visitors wash their hands in a designated place at the patient's family and sign them in the book of visitors."
+  },
+  {
+    "id": "health.clinic_instructions.068",
+    "hyp": "The flowers and food from outside will not be brought to the parents' department."
+  },
+  {
+    "id": "health.clinic_instructions.069",
+    "hyp": "The newborn's parents and babies remain, and the child is not removed from the department without being accompanied by a nurse."
+  },
+  {
+    "id": "health.clinic_instructions.070",
+    "hyp": "Medicines are given when you are happy to explain it again in the pharmacy, and you come back with a written summary."
+  },
+  {
+    "id": "health.clinic_instructions.071",
+    "hyp": "If you have been hospitalized, answer the medicine and the patient's coat before taking your clothes."
+  },
+  {
+    "id": "health.clinic_instructions.072",
+    "hyp": "The health center does not keep a lot of money on the night, so pay the money you are required when you are on the administrator."
+  },
+  {
+    "id": "health.clinic_instructions.073",
+    "hyp": "Questions on the service are recorded in the book where they receive people or submitted to the director of the health center."
+  },
+  {
+    "id": "health.clinic_instructions.074",
+    "hyp": "The feedback box is opened every Friday by the medical quality team."
+  },
+  {
+    "id": "health.clinic_instructions.075",
+    "hyp": "Treatment is sent to the people in the villages following the timetable displayed at the sector office."
+  },
+  {
+    "id": "health.clinic_instructions.076",
+    "hyp": "Health counselors increase their medications in their box at the health center on Monday morning."
+  },
+  {
+    "id": "health.clinic_instructions.077",
+    "hyp": "Postpartum home visits are scheduled for the first three days, and the nurse confirms the day you will see each other."
+  },
+  {
+    "id": "health.clinic_instructions.078",
+    "hyp": "Please put your phone on how it doesn't talk once you get into the path to the evaluation room."
+  },
+  {
+    "id": "health.clinic_instructions.079",
+    "hyp": "Only the patient and the person who cares about him are allowed to enter the doctor's room unless the doctor calls the other."
+  },
+  {
+    "id": "health.clinic_instructions.080",
+    "hyp": "Children are weighed without wearing shoes, and the scales on the door enter the vaccination room."
+  },
+  {
+    "id": "health.clinic_instructions.081",
+    "hyp": "The dietary restrictions measure children under the age of five before they meet a doctor when they follow up with growth."
+  },
+  {
+    "id": "health.clinic_instructions.082",
+    "hyp": "If the circumference rate is in the red color, the child is examined before the normal line."
+  },
+  {
+    "id": "health.clinic_instructions.083",
+    "hyp": "The room for killing germs is only for employees."
+  },
+  {
+    "id": "health.clinic_instructions.084",
+    "hyp": "The used needles are placed in a dedicated yellow box, and you should tell the nurse if you see the open or full box."
+  },
+  {
+    "id": "health.clinic_instructions.085",
+    "hyp": "The hand washing medicine is next to each bathroom, and the staff will show you how to use it when you ask for it."
+  },
+  {
+    "id": "health.clinic_instructions.086",
+    "hyp": "In order to make a picture of radiografi at the district hospital, you need this form; take it in your hand and go to the line of those waiting for pictures."
+  },
+  {
+    "id": "health.clinic_instructions.087",
+    "hyp": "Remove the hair and short palms before being photographed, and tell the employee if you may be pregnant."
+  },
+  {
+    "id": "health.clinic_instructions.088",
+    "hyp": "Plans to be examined by the ekografi are provided at the reception site, and drink water before being examined in the womb when the paper requires it."
+  },
+  {
+    "id": "health.clinic_instructions.089",
+    "hyp": "The day of making mild medical care is Wednesday, and it arrives at 7am without eating."
+  },
+  {
+    "id": "health.clinic_instructions.090",
+    "hyp": "An adult who has a responsibility to accompany you after the operation of the drug is used."
+  },
+  {
+    "id": "health.clinic_instructions.091",
+    "hyp": "The company receives blood from those who provide it in the morning of the working days, and you must have eaten before blood."
+  },
+  {
+    "id": "health.clinic_instructions.092",
+    "hyp": "Tell a nurse to receive blood donors if you have been sick last week or if you take any medicine."
+  },
+  {
+    "id": "health.clinic_instructions.093",
+    "hyp": "The results of the tests from the blood supply are given in the area, not delivered on the window publicly."
+  },
+  {
+    "id": "health.clinic_instructions.094",
+    "hyp": "Health insurance offices treat family members when a child is born or when they are added to another person in the family."
+  },
+  {
+    "id": "health.clinic_instructions.095",
+    "hyp": "Bring a note that the child was born if you are writing him to Mutuelle de Santé."
+  },
+  {
+    "id": "health.clinic_instructions.096",
+    "hyp": "Patients returned to the health center from the hospital must come with a prescription to be followed up here."
+  },
+  {
+    "id": "health.clinic_instructions.097",
+    "hyp": "Medications that have been re-elected for a consistent illness can be taken on the date of re-examination in your chest."
+  },
+  {
+    "id": "health.clinic_instructions.098",
+    "hyp": "If you are arrested by the date of re-examination, come on the next day rather than waiting for the whole month."
+  },
+  {
+    "id": "health.clinic_instructions.099",
+    "hyp": "The center locks at 5:00 p.m., while those with emergency are hosted at the door of the night."
+  },
+  {
+    "id": "health.clinic_instructions.100",
+    "hyp": "The night staff receives parents and people with emergency problems, and the diagnosis is usually resumed at 7:00 a.m."
+  },
+  {
+    "id": "health.public_health.001",
+    "hyp": "Bring your child measles and rubella for nine months and fifteen months."
+  },
+  {
+    "id": "health.public_health.002",
+    "hyp": "It lives under a cure mosquito net every night to prevent malaria."
+  },
+  {
+    "id": "health.public_health.003",
+    "hyp": "Remove stagnant water near your home, as it is where mosquitoes breed."
+  },
+  {
+    "id": "health.public_health.004",
+    "hyp": "Cholera is transmitted through contaminated water and food, so make drinking water available."
+  },
+  {
+    "id": "health.public_health.005",
+    "hyp": "Wash your hands with soap and water after using the bathroom."
+  },
+  {
+    "id": "health.public_health.006",
+    "hyp": "The Ministry of Health launched a campaign across the country to protect girls from the HPV virus."
+  },
+  {
+    "id": "health.public_health.007",
+    "hyp": "HIV testing is free and is held in secret at all public hospitals."
+  },
+  {
+    "id": "health.public_health.008",
+    "hyp": "Find out how you stand: Take care of HIV today."
+  },
+  {
+    "id": "health.public_health.009",
+    "hyp": "The risk of the disease is caused by the Marburg virus, and the population is required to calm down and follow the guidelines of health agencies."
+  },
+  {
+    "id": "health.public_health.010",
+    "hyp": "Don't touch the body of a sick person."
+  },
+  {
+    "id": "health.public_health.011",
+    "hyp": "Anyone who has been in contact with a confirmed patient must hurry to the nearest clinic."
+  },
+  {
+    "id": "health.public_health.012",
+    "hyp": "The vaccine will be given from 10 to 14 June for all children under the age of five."
+  },
+  {
+    "id": "health.public_health.013",
+    "hyp": "Breastfeeding alone prevents infants from diarrhea and pneumonia."
+  },
+  {
+    "id": "health.public_health.014",
+    "hyp": "Growth stunting affects the child's growth and brain development, but it can be avoided."
+  },
+  {
+    "id": "health.public_health.015",
+    "hyp": "Eat a variety of fruits and vegetables every day."
+  },
+  {
+    "id": "health.public_health.016",
+    "hyp": "Exercise at least thirty minutes a day reduces the risk of heart disease."
+  },
+  {
+    "id": "health.public_health.017",
+    "hyp": "Drinking too much or badly damages your health, your family, and your neighbors."
+  },
+  {
+    "id": "health.public_health.018",
+    "hyp": "Alcohol Drive: Don't drive after drinking alcohol."
+  },
+  {
+    "id": "health.public_health.019",
+    "hyp": "Cover your mouth and nose with a elbow when coughing or sneezing."
+  },
+  {
+    "id": "health.public_health.020",
+    "hyp": "The rabies arerica, so treat your dogs and seek medical attention immediately after the dog bites you."
+  },
+  {
+    "id": "health.public_health.021",
+    "hyp": "A free cervical cancer test is available for women aged 30 to 49."
+  },
+  {
+    "id": "health.public_health.022",
+    "hyp": "Health counselors can measure and treat malaria in your village."
+  },
+  {
+    "id": "health.public_health.023",
+    "hyp": "It takes a public sport of a day that is not covered by a car on Sunday morning in Kigali."
+  },
+  {
+    "id": "health.public_health.024",
+    "hyp": "Pregnant women should sleep under mosquito nets to prevent themselves and pregnant children."
+  },
+  {
+    "id": "health.public_health.025",
+    "hyp": "Use clean toilets and stay covered."
+  },
+  {
+    "id": "health.public_health.026",
+    "hyp": "Adolescent pregnancy can be avoided through education and access to health services."
+  },
+  {
+    "id": "health.public_health.027",
+    "hyp": "Do not share with others the needles, razors or toothbrushes."
+  },
+  {
+    "id": "health.public_health.028",
+    "hyp": "Mental health is as valuable as physical health."
+  },
+  {
+    "id": "health.public_health.029",
+    "hyp": "Call 114 to get free information about the pandemic."
+  },
+  {
+    "id": "health.public_health.030",
+    "hyp": "Participate in the monthly community to clean your home and prevent the disease."
+  },
+  {
+    "id": "health.public_health.031",
+    "hyp": "Bring your baby at birth, for six weeks, for ten weeks, for fourteen weeks, and nine months, and bring a card regularly."
+  },
+  {
+    "id": "health.public_health.032",
+    "hyp": "A child who has been hit by a vaccine can be treated, so you will bring a card on the next day of the vaccine."
+  },
+  {
+    "id": "health.public_health.033",
+    "hyp": "Protecting the tetus for pregnant women follows the standard vaccines written on the pregnancy screening card."
+  },
+  {
+    "id": "health.public_health.034",
+    "hyp": "The HPV vaccine is given to girls who are in the age of age provided for by the vaccination program, whether they are in school or not."
+  },
+  {
+    "id": "health.public_health.035",
+    "hyp": "During the measles campaign, every child in his or her age has to be vaccinated even if he or she has seen another one before."
+  },
+  {
+    "id": "health.public_health.036",
+    "hyp": "Save the vaccination card in the plastic bag to keep the dates read."
+  },
+  {
+    "id": "health.public_health.037",
+    "hyp": "Sleeping under mosquito nets is also necessary during the dry season, as mosquitoes continue to bite at night."
+  },
+  {
+    "id": "health.public_health.038",
+    "hyp": "Doda the flaws in the nets with needles and threads, and play them under the elections."
+  },
+  {
+    "id": "health.public_health.039",
+    "hyp": "Indoor residual spraying is done by trained groups, and family members should stay outdoors until the walls are dry."
+  },
+  {
+    "id": "health.public_health.040",
+    "hyp": "Take all the antimalarial medications given by the health consultant, and go to the health center if the child vomits the medicine or sleeps a lot."
+  },
+  {
+    "id": "health.public_health.041",
+    "hyp": "A child under the age of five should be tested for malaria that day, even in the dry months."
+  },
+  {
+    "id": "health.public_health.042",
+    "hyp": "We cover water storage tanks, and you need rainwater from a glass, a glass and a flower pot."
+  },
+  {
+    "id": "health.public_health.043",
+    "hyp": "Teach the drinking water or use it with a certified health worker and share it with you, and then store it in a clean and closed jacket."
+  },
+  {
+    "id": "health.public_health.044",
+    "hyp": "Bring fruit and clean water, and cook food that is good before selling it or losing it."
+  },
+  {
+    "id": "health.public_health.045",
+    "hyp": "The bathroom must be a few miles from the kitchen, and the hole covers the time that is not used."
+  },
+  {
+    "id": "health.public_health.046",
+    "hyp": "Wash your hands with soap after turning the baby to a cloth before preparing food."
+  },
+  {
+    "id": "health.public_health.047",
+    "hyp": "It is easy to build a glass of soap and soap near the bathroom."
+  },
+  {
+    "id": "health.public_health.048",
+    "hyp": "Colera causes sudden diarrhea, and the first treatment is to replace water in the body using a drink when you go to the clinic."
+  },
+  {
+    "id": "health.public_health.049",
+    "hyp": "When informing people thatlera, I drink only processed water and eat hot and well-being food."
+  },
+  {
+    "id": "health.public_health.050",
+    "hyp": "Funeral rituals during a pandemic should follow the guidelines of health authorities, and sick people should not prepare food."
+  },
+  {
+    "id": "health.public_health.051",
+    "hyp": "If a neighbor has a high fever and goes by bleeding or bleeding, call a health center before you touch his clothes or beds."
+  },
+  {
+    "id": "health.public_health.052",
+    "hyp": "Health consultants can treat malaria without weight, diarrhea and pneumonia in children, and they talk about the symptoms of the risk that day."
+  },
+  {
+    "id": "health.public_health.053",
+    "hyp": "The circumference rate in the red color means that the child needs medical food and is taken to the health center this week."
+  },
+  {
+    "id": "health.public_health.054",
+    "hyp": "There is a medical porridge made of drinks for a child that is designed for yourself, and don't share these packs with others at home."
+  },
+  {
+    "id": "health.public_health.055",
+    "hyp": "Breastfeeding alone for six months protects the baby, and other drinks including water and tea are not needed before he has those months."
+  },
+  {
+    "id": "health.public_health.056",
+    "hyp": "From six months on, add simple food such as beans, vegetables, eggs and fruits, and continue to breastfeed him."
+  },
+  {
+    "id": "health.public_health.057",
+    "hyp": "A balanced meal for a school child consists of energy, beans or other protein-rich foods, and vegetables or fruits."
+  },
+  {
+    "id": "health.public_health.058",
+    "hyp": "High sugar in tea and drink increases weight and damages the teeth, but it doesn't feed the baby well."
+  },
+  {
+    "id": "health.public_health.059",
+    "hyp": "Adults should be tested at least once a year, even if they feel better."
+  },
+  {
+    "id": "health.public_health.060",
+    "hyp": "Blood pressure continues to be high in need of medication and reduced salt, not just for rest."
+  },
+  {
+    "id": "health.public_health.061",
+    "hyp": "Those with diabetes should check their eyes and feet for a program that the nurse writes in the chest."
+  },
+  {
+    "id": "health.public_health.062",
+    "hyp": "Smoking in the house destroys children, so let's smoke and make the house smoke."
+  },
+  {
+    "id": "health.public_health.063",
+    "hyp": "Drying on open fuels in a closed kitchen damages the lungs, so use clean edges or smoke pipes where possible."
+  },
+  {
+    "id": "health.public_health.064",
+    "hyp": "Don't sell alcohol to anyone under the age of eighteen."
+  },
+  {
+    "id": "health.public_health.065",
+    "hyp": "If you drink, don't drive a motorcycle or a car later, and don't use a machine at work."
+  },
+  {
+    "id": "health.public_health.066",
+    "hyp": "Wear a helmet designed for a motorcycle, and I'm traveling with a beer driver."
+  },
+  {
+    "id": "health.public_health.067",
+    "hyp": "Bring children in the back of the car, and don't throw the baby on the thigh in the front place."
+  },
+  {
+    "id": "health.public_health.068",
+    "hyp": "The owners of dogs protect their dogs from rabies every year, and the same place is given by soap and water for fifteen minutes before they go for treatment."
+  },
+  {
+    "id": "health.public_health.069",
+    "hyp": "Don't work on a vaccine or wild animal that behaves strangely, and inform the health center."
+  },
+  {
+    "id": "health.public_health.070",
+    "hyp": "Free HIV testing is available, and the tested person finds that he or she is immediately starting the medication to maintain a healthy life and protect the spouse or they live together."
+  },
+  {
+    "id": "health.public_health.071",
+    "hyp": "Pregnant women are tested for HIV to prevent the spread of the virus."
+  },
+  {
+    "id": "health.public_health.072",
+    "hyp": "The male circumcision for health reasons is voluntary, and the doctor first explains how it is done before you make a decision."
+  },
+  {
+    "id": "health.public_health.073",
+    "hyp": "Condoms are available free of charge at clinics and health advisors."
+  },
+  {
+    "id": "health.public_health.074",
+    "hyp": "Go to get a cervical cancer test when you are invited, because the changes are seen early are treated without cancer."
+  },
+  {
+    "id": "health.public_health.075",
+    "hyp": "When a new tumor is found in the breast, it should be examined at a health center that should not wait for someone to be at home."
+  },
+  {
+    "id": "health.public_health.076",
+    "hyp": "Each student should wash soap before eating and after leaving the bathroom."
+  },
+  {
+    "id": "health.public_health.077",
+    "hyp": "Schools should separate raw meat from cooked food and provide hot meals."
+  },
+  {
+    "id": "health.public_health.078",
+    "hyp": "The markets must have a bathroom and a place where traders wash their hands."
+  },
+  {
+    "id": "health.public_health.079",
+    "hyp": "Those who know it do not put meat on the ground, and they will cover it so that it does not fall by the flies."
+  },
+  {
+    "id": "health.public_health.080",
+    "hyp": "Join Mutuelle de Santé before anyone at home is sick, because treatment is very expensive without insurance."
+  },
+  {
+    "id": "health.public_health.081",
+    "hyp": "Poste de santé is in your cell that can treat simple diseases and send them to a higher level when the disease is beyond its capacity."
+  },
+  {
+    "id": "health.public_health.082",
+    "hyp": "The radio messages during the rainy season remind the households to use mosquito nets and remove water from the pool."
+  },
+  {
+    "id": "health.public_health.083",
+    "hyp": "A child who breathes quickly, breathes in a bar or is unable to drink needs attention today, not on the next market day."
+  },
+  {
+    "id": "health.public_health.084",
+    "hyp": "The baby has a yellow face, a bad smile, or a fever that should be taken to the clinic that day."
+  },
+  {
+    "id": "health.public_health.085",
+    "hyp": "Family planning services are provided to teenagers in secret, and the service provider first describes each method before they choose."
+  },
+  {
+    "id": "health.public_health.086",
+    "hyp": "Men are invited to go with their pregnant women to be able to work together to prepare well for childbirth and take care of the child."
+  },
+  {
+    "id": "health.public_health.087",
+    "hyp": "The final diagnosis of childbirth should be done in the first week after giving birth to both parents and children."
+  },
+  {
+    "id": "health.public_health.088",
+    "hyp": "A woman who comes out of the urine after giving birth should approach the district hospital, because often that problem can be corrected."
+  },
+  {
+    "id": "health.public_health.089",
+    "hyp": "Severe depression or postpartum depression, accidents or deaths are a health problem, and help is available at a health center."
+  },
+  {
+    "id": "health.public_health.090",
+    "hyp": "If you feel bad for yourself, go to the health center or call on the number that doesn't help your mental health."
+  },
+  {
+    "id": "health.public_health.091",
+    "hyp": "Epilepsy is treated, and a person who has problems with seizures and illness causes him or her to fall to the ground should not be excluded from school or work."
+  },
+  {
+    "id": "health.public_health.092",
+    "hyp": "Assessment of hearing and access to primary schools helps to identify children who need to be referred."
+  },
+  {
+    "id": "health.public_health.093",
+    "hyp": "Wash your teeth twice a day to prevent dental damage from being seen in students' children."
+  },
+  {
+    "id": "health.public_health.094",
+    "hyp": "Look at the new information from the Ministry of Health, not just a message provided on social media."
+  },
+  {
+    "id": "health.public_health.095",
+    "hyp": "During the pandemic, follow the instructions given in your region related to meetings and travel."
+  },
+  {
+    "id": "health.public_health.096",
+    "hyp": "Health workers visit them at home to track affected people who will show their identification documents, and there is no money to give them."
+  },
+  {
+    "id": "health.public_health.097",
+    "hyp": "Wear a mask at the clinic when they ask for it, especially if you're coughing."
+  },
+  {
+    "id": "health.public_health.098",
+    "hyp": "The mask and cleaning paper were used to be thrown into the garbage onion, and the hands were washed away thereafter."
+  },
+  {
+    "id": "health.public_health.099",
+    "hyp": "Older adults need to be tested at least once a year for the amount of medication to continue to meet their health."
+  },
+  {
+    "id": "health.public_health.100",
+    "hyp": "A home where a person is treated with tuberculosis should help him take all the medications as prescribed, as prematurely stopping the medication that causes the disease to come back."
+  },
+  {
+    "id": "education.classroom.001",
+    "hyp": "The school day starts at 7:30am and ends at 4:15 p.m."
+  },
+  {
+    "id": "education.classroom.002",
+    "hyp": "Students should wear school uniforms and closed shoes every day."
+  },
+  {
+    "id": "education.classroom.003",
+    "hyp": "Bring your practice notebook, pen, pencil and shirt for each lesson."
+  },
+  {
+    "id": "education.classroom.004",
+    "hyp": "Bring your hand and wait until the teacher calls your name before you speak."
+  },
+  {
+    "id": "education.classroom.005",
+    "hyp": "The tax should be completed at the beginning of the next lesson."
+  },
+  {
+    "id": "education.classroom.006",
+    "hyp": "If the student does not come to school, the parent or educator must send a written message to the school teacher."
+  },
+  {
+    "id": "education.classroom.007",
+    "hyp": "The library opens from Monday to Friday, and books can be booked within one week."
+  },
+  {
+    "id": "education.classroom.008",
+    "hyp": "Answer the books of the library on time, or you will not be allowed to book another book."
+  },
+  {
+    "id": "education.classroom.009",
+    "hyp": "Clean the school room and put waste in the garbage on the garbage can."
+  },
+  {
+    "id": "education.classroom.010",
+    "hyp": "Don't turn on the path that connects the rooms between the course."
+  },
+  {
+    "id": "education.classroom.011",
+    "hyp": "Students eat lunch at school between 12:30am and 1:15 p.m."
+  },
+  {
+    "id": "education.classroom.012",
+    "hyp": "Drinking water is found on the robin next to the school kitchen."
+  },
+  {
+    "id": "education.classroom.013",
+    "hyp": "Tell the teacher right away if you're not feeling well on the school day."
+  },
+  {
+    "id": "education.classroom.014",
+    "hyp": "Parents were invited to the school's parents' meeting on Saturday."
+  },
+  {
+    "id": "education.classroom.015",
+    "hyp": "The results are given to parents at the end of each quarter."
+  },
+  {
+    "id": "education.classroom.016",
+    "hyp": "A parent or guardian must sign a report and answer it within a week."
+  },
+  {
+    "id": "education.classroom.017",
+    "hyp": "Students' groups at school meet on Wednesday afternoon after the course."
+  },
+  {
+    "id": "education.classroom.018",
+    "hyp": "The sports course is held every Friday afternoon at the school stadium."
+  },
+  {
+    "id": "education.classroom.019",
+    "hyp": "Students who arrive after 2:00 a.m. should show themselves in the school manager's office."
+  },
+  {
+    "id": "education.classroom.020",
+    "hyp": "Mobile phones should be stored in school bags during the course."
+  },
+  {
+    "id": "education.classroom.021",
+    "hyp": "The violence is not allowed, and the student who sees it must tell the teacher he hopes."
+  },
+  {
+    "id": "education.classroom.022",
+    "hyp": "The school will close early on Friday because the teachers have a staff meeting."
+  },
+  {
+    "id": "education.classroom.023",
+    "hyp": "Each category uses a scientific laboratory once a week."
+  },
+  {
+    "id": "education.classroom.024",
+    "hyp": "The work in the laboratory is approved by the teacher."
+  },
+  {
+    "id": "education.classroom.025",
+    "hyp": "Children in nursery schools should be driven by a parent or teacher who is registered in the school book."
+  },
+  {
+    "id": "education.classroom.026",
+    "hyp": "The school garden is used in agricultural courses, and each stage is taken care of the same field."
+  },
+  {
+    "id": "education.classroom.027",
+    "hyp": "The school teacher will call you if your child's attendance is less than 90 percent."
+  },
+  {
+    "id": "education.classroom.028",
+    "hyp": "Schools to help students who need additional help are provided on Tuesday and Thursday."
+  },
+  {
+    "id": "education.classroom.029",
+    "hyp": "Please write your child's name on his school dress, on his books and on his bottle of water."
+  },
+  {
+    "id": "education.classroom.030",
+    "hyp": "The head of the school meets parents in the morning of Thursday."
+  },
+  {
+    "id": "education.classroom.031",
+    "hyp": "The math course in this season is studying shares, and students have to come up with the vaccine and the vaccine."
+  },
+  {
+    "id": "education.classroom.032",
+    "hyp": "English reading is used in a loud voice in groups, and each student reads at least one page in each lesson."
+  },
+  {
+    "id": "education.classroom.033",
+    "hyp": "Kinyarwanda text is written in full sentences, and the teacher corrects the font as well as the main idea."
+  },
+  {
+    "id": "education.classroom.034",
+    "hyp": "The scientific course uses materials from the school garden when the topic is plants or land."
+  },
+  {
+    "id": "education.classroom.035",
+    "hyp": "Social education this month is looking at the map of Rwanda, and students learn the names of the province and their districts."
+  },
+  {
+    "id": "education.classroom.036",
+    "hyp": "Members of the entrepreneurship team keep a simple record of revenues and expenditures from the school project."
+  },
+  {
+    "id": "education.classroom.037",
+    "hyp": "The ICT room is supported by the teacher, and students do not eat or pass by the computer."
+  },
+  {
+    "id": "education.classroom.038",
+    "hyp": "Save your job on the school computer before you go out, and don't change the file of another student."
+  },
+  {
+    "id": "education.classroom.039",
+    "hyp": "Exercise uniforms are brought from home on Friday, and students go back to school uniforms before they go home."
+  },
+  {
+    "id": "education.classroom.040",
+    "hyp": "A teacher at work stands at the gate in the morning and writes the names of students who arrive late."
+  },
+  {
+    "id": "education.classroom.041",
+    "hyp": "The academy starts at 7:45 a.m., and the school's staff report to the teacher at work."
+  },
+  {
+    "id": "education.classroom.042",
+    "hyp": "The school's Perefe collects the homework book and puts it on the teacher's table before the lesson starts."
+  },
+  {
+    "id": "education.classroom.043",
+    "hyp": "Students lose the school room and change at the end of the day, and the list of the change is on the wall."
+  },
+  {
+    "id": "education.classroom.044",
+    "hyp": "The chairs are designed to ensure that each student gets on the board, and the students are not always sitting behind."
+  },
+  {
+    "id": "education.classroom.045",
+    "hyp": "If you can't see well on the board, tell the teacher to sit around or be sent to check your eyes."
+  },
+  {
+    "id": "education.classroom.046",
+    "hyp": "A student can sit at the end of the chair so that there is a time to write."
+  },
+  {
+    "id": "education.classroom.047",
+    "hyp": "The school provides cleaning equipment in the girls' room, and the girl can go out of school to use the room without giving a long explanation."
+  },
+  {
+    "id": "education.classroom.048",
+    "hyp": "Both boys and girls participate in school talks, and the teacher calls them to take turns."
+  },
+  {
+    "id": "education.classroom.049",
+    "hyp": "A student using a wheelchair enters the side door, where the steps have been removed."
+  },
+  {
+    "id": "education.classroom.050",
+    "hyp": "A student is gradually given the same point as others but is given short work."
+  },
+  {
+    "id": "education.classroom.051",
+    "hyp": "The teacher writes the lesson's purpose on the board at the beginning and examines it again before the lesson ends."
+  },
+  {
+    "id": "education.classroom.052",
+    "hyp": "Group work is done in groups of three, and each member says before the group reports to the school."
+  },
+  {
+    "id": "education.classroom.053",
+    "hyp": "The noise in the process connects the rooms that interfere with other schools, so the students are quiet when they move from one room to another."
+  },
+  {
+    "id": "education.classroom.054",
+    "hyp": "The laboratory jackets are displayed on appropriate metal, and the student who damaged the device informs that day."
+  },
+  {
+    "id": "education.classroom.055",
+    "hyp": "The laboratory chemicals are used by the teacher, and students are only working on the things that the teacher has posted."
+  },
+  {
+    "id": "education.classroom.056",
+    "hyp": "After the homework, glasses and equipment are given and then returned to the chamber that wrote that stage."
+  },
+  {
+    "id": "education.classroom.057",
+    "hyp": "The lesson in the library teaches students how to find a book according to the lesson logo on the gatebo."
+  },
+  {
+    "id": "education.classroom.058",
+    "hyp": "The books of stories can be saved and taken home on Thursday and returned to the next Thursday."
+  },
+  {
+    "id": "education.classroom.059",
+    "hyp": "The printed paper informs the library officer, and students do not repair books using a large skotisi."
+  },
+  {
+    "id": "education.classroom.060",
+    "hyp": "The school is trained on Monday after the course, and members come up with songs of the past week."
+  },
+  {
+    "id": "education.classroom.061",
+    "hyp": "A group of debates meet on Thursday, and the theme of this week's debate is posted on the board of advertisements."
+  },
+  {
+    "id": "education.classroom.062",
+    "hyp": "The students who were educated eat dinner at 6:30 p.m. and are in their lodge at 9 p.m."
+  },
+  {
+    "id": "education.classroom.063",
+    "hyp": "The lodge lights will be stolen at 9:30 p.m. and then return to the course after that time in the night learning room."
+  },
+  {
+    "id": "education.classroom.064",
+    "hyp": "The guests leave money and phone for the person in charge of the living of the lodges, and the valuable things left in the lodges the student is asked personally if they are missing."
+  },
+  {
+    "id": "education.classroom.065",
+    "hyp": "A night sick guest tells the perefe, who also calls a teacher at work."
+  },
+  {
+    "id": "education.classroom.066",
+    "hyp": "The day of the visit is the last week of the month, and guests register on the gate."
+  },
+  {
+    "id": "education.classroom.067",
+    "hyp": "The next students do not stay in the school after 5pm except when they are in the group."
+  },
+  {
+    "id": "education.classroom.068",
+    "hyp": "The school feeding program provides lunch, and students wash their hands before they enter the dining area."
+  },
+  {
+    "id": "education.classroom.069",
+    "hyp": "The plates are returned to the place where they were collected, and the food is not thrown down."
+  },
+  {
+    "id": "education.classroom.070",
+    "hyp": "A student with food allergies gives a message from home to cook at the beginning of the semester."
+  },
+  {
+    "id": "education.classroom.071",
+    "hyp": "The list of food for the week is posted outside the kitchen on Monday morning."
+  },
+  {
+    "id": "education.classroom.072",
+    "hyp": "Teachers write those who come to school in the book of participants in the first lesson and in the afternoon."
+  },
+  {
+    "id": "education.classroom.073",
+    "hyp": "A student who goes out of school during the day needs permission to go out with the signature of the behaviorist."
+  },
+  {
+    "id": "education.classroom.074",
+    "hyp": "A mother who wants to take her child before talking to a school manager or assistant, doesn't just talk to a guard."
+  },
+  {
+    "id": "education.classroom.075",
+    "hyp": "A box of items picked up is opened every Friday, while items that are not labeled are kept within one month."
+  },
+  {
+    "id": "education.classroom.076",
+    "hyp": "The school rules are read aloud at the beginning of each quarter, and a copy is given to each new family."
+  },
+  {
+    "id": "education.classroom.077",
+    "hyp": "The student breaks the window glass and informs it, and the school determines whether the repair contribution is needed."
+  },
+  {
+    "id": "education.classroom.078",
+    "hyp": "Fighting in the next way is considered a school problem when it involves students in school uniforms."
+  },
+  {
+    "id": "education.classroom.079",
+    "hyp": "The teacher will talk to the parent when the student continues to come without books or pencils."
+  },
+  {
+    "id": "education.classroom.080",
+    "hyp": "The lack of practice is pushed, and the lesson and the name of the student is written inside."
+  },
+  {
+    "id": "education.classroom.081",
+    "hyp": "The schedule changes on Wednesday as teachers have training in the afternoon."
+  },
+  {
+    "id": "education.classroom.082",
+    "hyp": "The practice of vacationing is given on the last day and it will be restored on the first day of the next quarter."
+  },
+  {
+    "id": "education.classroom.083",
+    "hyp": "Each round of wood care is set on a day fixed on the school calendar."
+  },
+  {
+    "id": "education.classroom.084",
+    "hyp": "A group of environments distinguish between paper and plastic, and waste onions are written in Kinyarwanda and English."
+  },
+  {
+    "id": "education.classroom.085",
+    "hyp": "The guest comes to the school room waiting for the family until the teacher welcomes him to enter."
+  },
+  {
+    "id": "education.classroom.086",
+    "hyp": "The students introduce themselves in school and follow the lesson plan agreed with the teacher of the school."
+  },
+  {
+    "id": "education.classroom.087",
+    "hyp": "The student's mind box is opened once a month by the disciplinary officer and two perefe."
+  },
+  {
+    "id": "education.classroom.088",
+    "hyp": "Perefe meetings take place on Friday morning before the meeting."
+  },
+  {
+    "id": "education.classroom.089",
+    "hyp": "The school approach starts and completes the course, and students don't go to the teacher."
+  },
+  {
+    "id": "education.classroom.090",
+    "hyp": "During fire fighting exercises, students come out according to the way shown in the classroom, and then meet at the airport to be killed."
+  },
+  {
+    "id": "education.classroom.091",
+    "hyp": "The first aid box was in the staff room, and the teacher treated a little bit before the student returned to school."
+  },
+  {
+    "id": "education.classroom.092",
+    "hyp": "A serious injury is communicated to the head of the school, and the mother is immediately summoned."
+  },
+  {
+    "id": "education.classroom.093",
+    "hyp": "The school does not send home to a sick student alone."
+  },
+  {
+    "id": "education.classroom.094",
+    "hyp": "In the morning of the rainy season, the academy is conducted in the meeting room and schools enter the way the teacher is at work."
+  },
+  {
+    "id": "education.classroom.095",
+    "hyp": "The mud is wiped out of the shoes at the entrance door to stay in the classroom and stay safe."
+  },
+  {
+    "id": "education.classroom.096",
+    "hyp": "The teacher brings back the corrected tests today and explains two questions that many students have not been able to answer well."
+  },
+  {
+    "id": "education.classroom.097",
+    "hyp": "Students write in their anger the process used to be corrected, not just the final answer."
+  },
+  {
+    "id": "education.classroom.098",
+    "hyp": "A home tax requires a phone or computer that has other ways for students who don't have any of them at home."
+  },
+  {
+    "id": "education.classroom.099",
+    "hyp": "School students will be on foot at the sector library on Tuesday in school uniforms and walk two."
+  },
+  {
+    "id": "education.classroom.100",
+    "hyp": "Bring a bottle of water on a library visit, and then leave some food to eat at home because the food is not allowed in the dining room."
+  },
+  {
+    "id": "education.assessment.001",
+    "hyp": "Regular assessment of knowledge is calculated in the previous quarter."
+  },
+  {
+    "id": "education.assessment.002",
+    "hyp": "The public exam concludes primary school in the sixth year organized by the Institute of Tests and Schools."
+  },
+  {
+    "id": "education.assessment.003",
+    "hyp": "Candidates should bring their test card and a pen to each test."
+  },
+  {
+    "id": "education.assessment.004",
+    "hyp": "Take at least thirty minutes before the test starts."
+  },
+  {
+    "id": "education.assessment.005",
+    "hyp": "You can't enter the test room once you start."
+  },
+  {
+    "id": "education.assessment.006",
+    "hyp": "Mobile phones and written documents are not allowed in the test room."
+  },
+  {
+    "id": "education.assessment.007",
+    "hyp": "Write your candidate number on each page of the book."
+  },
+  {
+    "id": "education.assessment.008",
+    "hyp": "Don't write your name on the reprinted book."
+  },
+  {
+    "id": "education.assessment.009",
+    "hyp": "Read all the questions before you start writing."
+  },
+  {
+    "id": "education.assessment.010",
+    "hyp": "If you finish early, consider your results and stay sitting until the papers are collected."
+  },
+  {
+    "id": "education.assessment.011",
+    "hyp": "Talking to another candidate during the test will lead to a withdrawal from the exam."
+  },
+  {
+    "id": "education.assessment.012",
+    "hyp": "Bring your hand if you need an extra piece of paper or if the question sheet is missing."
+  },
+  {
+    "id": "education.assessment.013",
+    "hyp": "State examinations are posted on the NESA website and sent to schools."
+  },
+  {
+    "id": "education.assessment.014",
+    "hyp": "A candidate who fails to take the exam due to illness must issue a medical certificate."
+  },
+  {
+    "id": "education.assessment.015",
+    "hyp": "Training tests are conducted in the last two weeks of the second quarter."
+  },
+  {
+    "id": "education.assessment.016",
+    "hyp": "The success score for this course is 50 percent."
+  },
+  {
+    "id": "education.assessment.017",
+    "hyp": "Teachers must write the evaluation score in the school score book within three days of the exam."
+  },
+  {
+    "id": "education.assessment.018",
+    "hyp": "Parents can ask the school teacher to explain how the grade was calculated."
+  },
+  {
+    "id": "education.assessment.019",
+    "hyp": "The third and sixth year of high school candidates conduct public examinations at the end of the school year."
+  },
+  {
+    "id": "education.assessment.020",
+    "hyp": "The public exam will be displayed on the school's notice board."
+  },
+  {
+    "id": "education.assessment.021",
+    "hyp": "Test inspectors check the identity of each candidate before the test starts."
+  },
+  {
+    "id": "education.assessment.022",
+    "hyp": "The books should not be published in the test room."
+  },
+  {
+    "id": "education.assessment.023",
+    "hyp": "A disabled candidate may apply for an additional period of time or other formal means."
+  },
+  {
+    "id": "education.assessment.024",
+    "hyp": "The scientific tests are conducted in one week before writing tests."
+  },
+  {
+    "id": "education.assessment.025",
+    "hyp": "The language language test lasts for about ten minutes for each candidate."
+  },
+  {
+    "id": "education.assessment.026",
+    "hyp": "The submission of another candidate is notified to the authority in charge of exams."
+  },
+  {
+    "id": "education.assessment.027",
+    "hyp": "Schools must keep well-founded test papers until the supervisor opens in front of the candidates."
+  },
+  {
+    "id": "education.assessment.028",
+    "hyp": "Application for a review of the score must be made in the published period with the score."
+  },
+  {
+    "id": "education.assessment.029",
+    "hyp": "Putting the student in the next phase is based on a regular assessment and a public exam."
+  },
+  {
+    "id": "education.assessment.030",
+    "hyp": "Go back to the course a little bit every week rather than waiting for the night before the exam."
+  },
+  {
+    "id": "education.assessment.031",
+    "hyp": "Each lesson has three regular assessment tasks this season: a school test, a homework, and a homework or a speech test."
+  },
+  {
+    "id": "education.assessment.032",
+    "hyp": "The school test lasts for forty minutes, and the students write using a blue or black game."
+  },
+  {
+    "id": "education.assessment.033",
+    "hyp": "It is not used for a solution that is used, but a mistake is made of one line."
+  },
+  {
+    "id": "education.assessment.034",
+    "hyp": "On the school test, students write all their names and class, which they don't do on the government test."
+  },
+  {
+    "id": "education.assessment.035",
+    "hyp": "The teacher reads the instructions in a loud voice before the exam starts."
+  },
+  {
+    "id": "education.assessment.036",
+    "hyp": "A student who is given a school exam may do it only if its time is not more than a third."
+  },
+  {
+    "id": "education.assessment.037",
+    "hyp": "The teacher keeps additional pens, and it is not allowed to delay another student during the exam."
+  },
+  {
+    "id": "education.assessment.038",
+    "hyp": "You can answer any questions in any way and then come back to the previous question if there is a time left."
+  },
+  {
+    "id": "education.assessment.039",
+    "hyp": "Show the process you used in numbers, because the rule of law can give you a grade even if the last number is not."
+  },
+  {
+    "id": "education.assessment.040",
+    "hyp": "The drawings are painted in a pencil, and the logo is written in wino."
+  },
+  {
+    "id": "education.assessment.041",
+    "hyp": "The answer to the question has a lot of options is one letter that is clearly visible, and two letters on one issue are given zero."
+  },
+  {
+    "id": "education.assessment.042",
+    "hyp": "The teacher collects questions as well as answers papers."
+  },
+  {
+    "id": "education.assessment.043",
+    "hyp": "The corrected papers are returned within a period not exceeding one week, and the teacher signs the mark."
+  },
+  {
+    "id": "education.assessment.044",
+    "hyp": "A student who thinks the grades are wrongly gathered asks the teacher within two days after receiving his spreadsheet."
+  },
+  {
+    "id": "education.assessment.045",
+    "hyp": "The quarterly score brings together a regular assessment and a final examination of the quarter in accordance with the standards provided for by the school's evaluation regulations."
+  },
+  {
+    "id": "education.assessment.046",
+    "hyp": "The score shows how the score has been collected, it doesn't only show the final percentage."
+  },
+  {
+    "id": "education.assessment.047",
+    "hyp": "The concept written on the score shows what the student can do and says one thing that should improve."
+  },
+  {
+    "id": "education.assessment.048",
+    "hyp": "The position the student has in school is shown only that the school has decided to show it, and it is explained in the parent's meeting."
+  },
+  {
+    "id": "education.assessment.049",
+    "hyp": "A student below the score of success in three or more courses is evaluated at a teacher's meeting."
+  },
+  {
+    "id": "education.assessment.050",
+    "hyp": "The teachers' council of the school can ask for additional lessons, be changed, or call for parents."
+  },
+  {
+    "id": "education.assessment.051",
+    "hyp": "The transfer of a student in the following year follows the national law and the content of the student's books."
+  },
+  {
+    "id": "education.assessment.052",
+    "hyp": "A student who is not transferred is given a written explanation that a parent can discuss with the school manager."
+  },
+  {
+    "id": "education.assessment.053",
+    "hyp": "The placement of a student in the second cycle of secondary education is based on the score of a public exam and school advice."
+  },
+  {
+    "id": "education.assessment.054",
+    "hyp": "Scientific departments require the results to be announced in a statement that puts students in the departments of the same year."
+  },
+  {
+    "id": "education.assessment.055",
+    "hyp": "Technical and vocational students are examined on the homework as well as on the written test, and the instructions of the homework are given that day."
+  },
+  {
+    "id": "education.assessment.056",
+    "hyp": "The evaluation of the location of the profession controls security, the quality of the activity, and the time it took."
+  },
+  {
+    "id": "education.assessment.057",
+    "hyp": "A student who has been killed by a homework because the place where it is done is given another date."
+  },
+  {
+    "id": "education.assessment.058",
+    "hyp": "The student's file in entrepreneurship includes a business project, a book of revenue and expenditures, and a short summary of his achievements."
+  },
+  {
+    "id": "education.assessment.059",
+    "hyp": "The teacher writes the date and signs each activity in the file at the time it is given."
+  },
+  {
+    "id": "education.assessment.060",
+    "hyp": "The test score of speech in the language looks at the speech, the knowledge of words, and the ability to answer the question."
+  },
+  {
+    "id": "education.assessment.061",
+    "hyp": "The theme of talking is one for each candidate in that category, and it's not shown before."
+  },
+  {
+    "id": "education.assessment.062",
+    "hyp": "Candidates are waiting for the speaking exam and stay in a special room so that they do not listen to the student who is taking the exam."
+  },
+  {
+    "id": "education.assessment.063",
+    "hyp": "The test checkers arrive thirty minutes before they check that the chairs are separated as expected."
+  },
+  {
+    "id": "education.assessment.064",
+    "hyp": "The hour must be visible to each candidate, and the supervisor writes on the opening hour and the end of the hour."
+  },
+  {
+    "id": "education.assessment.065",
+    "hyp": "The exit to the bathroom during the test is done by one candidate at the same time, accompanied by another adult when the law requires it."
+  },
+  {
+    "id": "education.assessment.066",
+    "hyp": "If the candidate is sick during the test, the hour and the next are recorded in the report of the supervisor."
+  },
+  {
+    "id": "education.assessment.067",
+    "hyp": "The report is returned with the results in the closed-end envelope."
+  },
+  {
+    "id": "education.assessment.068",
+    "hyp": "The results are not corrected inside the test room."
+  },
+  {
+    "id": "education.assessment.069",
+    "hyp": "The teacher does not take a public exam in the course of teaching at the center there are many other staff."
+  },
+  {
+    "id": "education.assessment.070",
+    "hyp": "The manager of the company keeps the paper of problems in the closed, and two employees are present when the package is opened."
+  },
+  {
+    "id": "education.assessment.071",
+    "hyp": "A damaged or miswritten paper is replaced by an additional one, while the damaged property is returned to the envelope."
+  },
+  {
+    "id": "education.assessment.072",
+    "hyp": "Candidates sign on the list of participants, and the candidate who did not come is said to have not come to be empty."
+  },
+  {
+    "id": "education.assessment.073",
+    "hyp": "The school sends a list of participants to the test organ in accordance with the method described in the notice."
+  },
+  {
+    "id": "education.assessment.074",
+    "hyp": "A score sheet is given to a candidate or a parent, and the student does not take another student."
+  },
+  {
+    "id": "education.assessment.075",
+    "hyp": "The lost score sheet is replaced after requesting in writing and verifying the identity."
+  },
+  {
+    "id": "education.assessment.076",
+    "hyp": "The test schedule is displayed at least two weeks before the first test."
+  },
+  {
+    "id": "education.assessment.077",
+    "hyp": "The coincidence of two tests at the same time is notified to the manager of the company immediately after the publication."
+  },
+  {
+    "id": "education.assessment.078",
+    "hyp": "A candidate with two tests at the same time follows the specific hours set up on such issues of the forum."
+  },
+  {
+    "id": "education.assessment.079",
+    "hyp": "The machine color, if accepted, does not have to be treated and should not have a banknote package, and the supervisor checks it."
+  },
+  {
+    "id": "education.assessment.080",
+    "hyp": "Mathematical tables, when approved, are provided by the company, and candidates do not bring their own personal ones with additional words."
+  },
+  {
+    "id": "education.assessment.081",
+    "hyp": "The process remains in the reprinted and curated book, while the braille paper is not out of the room."
+  },
+  {
+    "id": "education.assessment.082",
+    "hyp": "The additional book is selected by the first one, and the candidate's number is written on each one."
+  },
+  {
+    "id": "education.assessment.083",
+    "hyp": "With five minutes to complete the exam, the supervisor announces the rest of the time."
+  },
+  {
+    "id": "education.assessment.084",
+    "hyp": "Candidates stopped writing and were told that at the end of the period, they put pens on the ground."
+  },
+  {
+    "id": "education.assessment.085",
+    "hyp": "The candidate continues to write after the order is announced."
+  },
+  {
+    "id": "education.assessment.086",
+    "hyp": "The school keeps copies of the regular assessment work within the period prescribed by the inspectorate."
+  },
+  {
+    "id": "education.assessment.087",
+    "hyp": "The auditor may request to look at the correct documents, the score book, and someakaye of the practice."
+  },
+  {
+    "id": "education.assessment.088",
+    "hyp": "The score is in the form of a scorebook, and the manager controls some of it every month."
+  },
+  {
+    "id": "education.assessment.089",
+    "hyp": "A teacher who will be absent on the day of the exam leaves the exam and how to correct it for the course manager."
+  },
+  {
+    "id": "education.assessment.090",
+    "hyp": "The test is not disclosed to students."
+  },
+  {
+    "id": "education.assessment.091",
+    "hyp": "After correcting, the teacher explains to the students how to correct it so that they can see how the score was given."
+  },
+  {
+    "id": "education.assessment.092",
+    "hyp": "The practice between students is only used in training, and the official score of the semester is given by the teacher."
+  },
+  {
+    "id": "education.assessment.093",
+    "hyp": "The District Examination is conducted on the date the District has established, and the school does not open the packaging ahead of time."
+  },
+  {
+    "id": "education.assessment.094",
+    "hyp": "The district test score is used to prepare for the help given to students, and it is not the only one to be moved."
+  },
+  {
+    "id": "education.assessment.095",
+    "hyp": "A candidate with a broken hand informs the director of the exam that has not yet begun to be appointed registrar or given an additional time if the law allows it."
+  },
+  {
+    "id": "education.assessment.096",
+    "hyp": "The author only records what the candidate says, and the supervisor stays in the room."
+  },
+  {
+    "id": "education.assessment.097",
+    "hyp": "Additional time is a fixed part of the test period, and it is written on the results sheet."
+  },
+  {
+    "id": "education.assessment.098",
+    "hyp": "The school offers a special application for a test before the deadline is on the test announcement."
+  },
+  {
+    "id": "education.assessment.099",
+    "hyp": "The practice tests follow the same laws and government tests to ensure that candidates know what happens."
+  },
+  {
+    "id": "education.assessment.100",
+    "hyp": "Each student keeps a list of points that have not been able to do the exercise test, and the teacher uses that list in the review course."
+  },
+  {
+    "id": "education.policy.001",
+    "hyp": "Public basic education lasts for twelve years, from the first year of primary education to the second cycle of secondary education."
+  },
+  {
+    "id": "education.policy.002",
+    "hyp": "A student in a public school can't be fired from home so that the school fees are not paid."
+  },
+  {
+    "id": "education.policy.003",
+    "hyp": "Schools must follow the language policy established by the Ministry of Education."
+  },
+  {
+    "id": "education.policy.004",
+    "hyp": "Every child who has access to school has the right to enroll in a school near their home."
+  },
+  {
+    "id": "education.policy.005",
+    "hyp": "A pregnant girl should be helped to continue her education."
+  },
+  {
+    "id": "education.policy.006",
+    "hyp": "Physical punishment is not allowed in schools."
+  },
+  {
+    "id": "education.policy.007",
+    "hyp": "The curriculum is based on the ability of students to implement what they learn, not just to memorize it."
+  },
+  {
+    "id": "education.policy.008",
+    "hyp": "Public schools are provided with the support of each student to buy materials and learning materials."
+  },
+  {
+    "id": "education.policy.009",
+    "hyp": "The school feeding program provides food to students in public schools who meet the requirements."
+  },
+  {
+    "id": "education.policy.010",
+    "hyp": "Children with disabilities should be imitated by other students when these methods are consistent with their needs."
+  },
+  {
+    "id": "education.policy.011",
+    "hyp": "Technical and vocational education prepares students to go to the labor market and continue training."
+  },
+  {
+    "id": "education.policy.012",
+    "hyp": "Pre-primary education prepares young children to start primary school."
+  },
+  {
+    "id": "education.policy.013",
+    "hyp": "A teacher who teaches in a public school must have a degree required for the teaching phase."
+  },
+  {
+    "id": "education.policy.014",
+    "hyp": "The in charge of education in the sector helps the school leaders and controls the performance and success of the school."
+  },
+  {
+    "id": "education.policy.015",
+    "hyp": "Each school must keep a register of registered and daily attendance."
+  },
+  {
+    "id": "education.policy.016",
+    "hyp": "A student can be transferred to another public school if the school decides that there is a position."
+  },
+  {
+    "id": "education.policy.017",
+    "hyp": "Public schools should also be able to be used by students with visual impairments."
+  },
+  {
+    "id": "education.policy.018",
+    "hyp": "Parents and caregivers are expected to monitor their children's learning and attend school meetings."
+  },
+  {
+    "id": "education.policy.019",
+    "hyp": "Schools have to use technology in the course where equipment and electricity are available."
+  },
+  {
+    "id": "education.policy.020",
+    "hyp": "The school can teach in two categories if there are not enough classrooms for each student who is enrolled."
+  },
+  {
+    "id": "education.policy.021",
+    "hyp": "The Office of Education in the District puts teachers in schools in the region."
+  },
+  {
+    "id": "education.policy.022",
+    "hyp": "Each teacher is required to attend regular training to increase his or her professional skills."
+  },
+  {
+    "id": "education.policy.023",
+    "hyp": "Safe schools offer classrooms, separate toilets for girls and boys, and clean drinking water."
+  },
+  {
+    "id": "education.policy.024",
+    "hyp": "State examinations ensure the knowledge that students have and help them put them in the next phase."
+  },
+  {
+    "id": "education.policy.025",
+    "hyp": "Local education institutions should monitor when the school declares that attendance has been significantly reduced."
+  },
+  {
+    "id": "education.policy.026",
+    "hyp": "Literacy courses for adults are offered for people who have not completed basic education."
+  },
+  {
+    "id": "education.policy.027",
+    "hyp": "Young children's development companies should follow a formal curriculum and staff rules."
+  },
+  {
+    "id": "education.policy.028",
+    "hyp": "The head of the school leads the day-to-day school activities and is responsible for the safety of the students."
+  },
+  {
+    "id": "education.policy.029",
+    "hyp": "The registration and attendance numbers are provided by the schools used to prepare classrooms, teachers and equipment."
+  },
+  {
+    "id": "education.policy.030",
+    "hyp": "The support provided by parents, faith-based organizations and private stakeholders continues to be controlled by the education sector."
+  },
+  {
+    "id": "education.policy.031",
+    "hyp": "The school calendar is published by the Ministry of Education which determines the day of opening, holidays, and the duration of the test."
+  },
+  {
+    "id": "education.policy.032",
+    "hyp": "The school must be closed in an urgent way and inform the district education office on that day."
+  },
+  {
+    "id": "education.policy.033",
+    "hyp": "Public schools do not require registration fees to prevent a child from going to school."
+  },
+  {
+    "id": "education.policy.034",
+    "hyp": "The voluntary contribution is explained to parents ahead of time, and the child is not punished because the family does not have the ability to pay."
+  },
+  {
+    "id": "education.policy.035",
+    "hyp": "The support of each student is only used for the items that are approved by the instructions of the support, and the head of the school keeps the receipt."
+  },
+  {
+    "id": "education.policy.036",
+    "hyp": "The school finance committee, including parents, examines how the support was used in each quarter."
+  },
+  {
+    "id": "education.policy.037",
+    "hyp": "Academic books have been purchased for public funds that are stamped by the school property and delivered to students for a year."
+  },
+  {
+    "id": "education.policy.038",
+    "hyp": "When the lesson book is lost, the school first examines the family's ability before asking for it to be replaced."
+  },
+  {
+    "id": "education.policy.039",
+    "hyp": "Public schools teach a curriculum based on the legal capacity at that level."
+  },
+  {
+    "id": "education.policy.040",
+    "hyp": "Teachers follow the annual curriculum and write the ability they have achieved for students."
+  },
+  {
+    "id": "education.policy.041",
+    "hyp": "The academic officer examines the curriculum at the beginning of each semester."
+  },
+  {
+    "id": "education.policy.042",
+    "hyp": "When the supervisor visits the school, the school shows the course plan, the student book, and the evaluation documents."
+  },
+  {
+    "id": "education.policy.043",
+    "hyp": "The audit report shows what the school is doing well and what should be improved, and the school manager writes down what it says."
+  },
+  {
+    "id": "education.policy.044",
+    "hyp": "The school is weak in the control of the help of the education provider in the sector, not only to be given a warning."
+  },
+  {
+    "id": "education.policy.045",
+    "hyp": "Private schools register students in public examinations that must be written and follow the national curriculum for those tests."
+  },
+  {
+    "id": "education.policy.046",
+    "hyp": "A private school shows how it is written and a school budget where parents can read it."
+  },
+  {
+    "id": "education.policy.047",
+    "hyp": "Where a public school provides accommodation, the accommodation funds are different from basic education."
+  },
+  {
+    "id": "education.policy.048",
+    "hyp": "The bursary positions are allocated based on the published criteria, including the test scores and the family's lifestyle."
+  },
+  {
+    "id": "education.policy.049",
+    "hyp": "The family who is not satisfied with the decision on the scholarship may request the organ that submitted it to return to the document."
+  },
+  {
+    "id": "education.policy.050",
+    "hyp": "Teachers of public schools are appointed through the planned and published channels."
+  },
+  {
+    "id": "education.policy.051",
+    "hyp": "A new teacher sent to school submits a letter to send him or her and is informed of his or her education."
+  },
+  {
+    "id": "education.policy.052",
+    "hyp": "The district monitors the number of students per teacher in order for large schools to be divided into groups when positions are available."
+  },
+  {
+    "id": "education.policy.053",
+    "hyp": "Children over the normal age of the class are written, and the school prepares courses to help them buy so that they can follow."
+  },
+  {
+    "id": "education.policy.054",
+    "hyp": "The purchase after a long time of deletion starts with reading, writing, and mathematics, because the following lessons are based on that knowledge."
+  },
+  {
+    "id": "education.policy.055",
+    "hyp": "A student who had left school may repeat, and the school takes care of his or her age and knowledge."
+  },
+  {
+    "id": "education.policy.056",
+    "hyp": "Pregnant students and young parents can do tests and go back to school in an agreement with the school."
+  },
+  {
+    "id": "education.policy.057",
+    "hyp": "Hygiene equipment during menstruation and special restrooms are some of the things that help girls stay in school."
+  },
+  {
+    "id": "education.policy.058",
+    "hyp": "The school informs the violence that is suspected of the institutions provided for by the child protection regulations and does not conduct the only investigation on the matter."
+  },
+  {
+    "id": "education.policy.059",
+    "hyp": "Courtesy measures replace physical sanctions, and are defined in school rules."
+  },
+  {
+    "id": "education.policy.060",
+    "hyp": "The temporary suspension is approved by the head of the school, written, and has a deadline for the law."
+  },
+  {
+    "id": "education.policy.061",
+    "hyp": "The final dismissal from public school follows the instructions of education, including giving the mother the time to defend herself."
+  },
+  {
+    "id": "education.policy.062",
+    "hyp": "The parent committee meets at least once a quarter and can advise on the feeding, safety, and welfare of the school."
+  },
+  {
+    "id": "education.policy.063",
+    "hyp": "Members of the parents' committee are not paid wages, and they do not receive the money that the school is not allowed to pay."
+  },
+  {
+    "id": "education.policy.064",
+    "hyp": "The school land and its buildings are public property and are not leased to personal interests without the permission."
+  },
+  {
+    "id": "education.policy.065",
+    "hyp": "The new school room follows pictures and standards that are allowed to have enough light, good air, and safe roof."
+  },
+  {
+    "id": "education.policy.066",
+    "hyp": "A non-electric school can teach ICT skills using printed exercises and visit a computer-based institution."
+  },
+  {
+    "id": "education.policy.067",
+    "hyp": "The technology provided to the school is recorded in the school property register and used for learning."
+  },
+  {
+    "id": "education.policy.068",
+    "hyp": "Teachers use the technology manuals that are approved for schools rather than using files that have not been examined from the website individually."
+  },
+  {
+    "id": "education.policy.069",
+    "hyp": "Teachers can explain a complex topic in Kinyarwanda and then continue the lesson in the language of instruction."
+  },
+  {
+    "id": "education.policy.070",
+    "hyp": "The evaluation tax uses the language to teach, except when the lesson itself is a language."
+  },
+  {
+    "id": "education.policy.071",
+    "hyp": "The ideas are written on the score that is written in a way that the mother can hear, and the school explains it in the meeting the mother asks for."
+  },
+  {
+    "id": "education.policy.072",
+    "hyp": "Nursery schools comply with the number of children in the group and how to teach through games as provided for by the early childhood curriculum."
+  },
+  {
+    "id": "education.policy.073",
+    "hyp": "Nurses in nursery schools have training provided for in the instructions governing young children's education."
+  },
+  {
+    "id": "education.policy.074",
+    "hyp": "A child who is not preparing to go to primary school can last another year in nursery schools, and that decision is discussed by parents."
+  },
+  {
+    "id": "education.policy.075",
+    "hyp": "The special needs of a student in education are recorded on his file, and the assistance he is given is reviewed on a quarterly basis."
+  },
+  {
+    "id": "education.policy.076",
+    "hyp": "Specialist teachersūra schools have deaf or blind students, according to the program the District has planned."
+  },
+  {
+    "id": "education.policy.077",
+    "hyp": "Braille or sign language manuals are required through the District Education Office when a student needs it."
+  },
+  {
+    "id": "education.policy.078",
+    "hyp": "The specific method of conducting the exam is required early, accompanied by the evidence that the testator requires."
+  },
+  {
+    "id": "education.policy.079",
+    "hyp": "TVET courses follow the occupations needed by employers in the area, and vocational equipment is updated when the curriculum changes."
+  },
+  {
+    "id": "education.policy.080",
+    "hyp": "Industrial professionals agree in writing with the employer, including security-controlled methods."
+  },
+  {
+    "id": "education.policy.081",
+    "hyp": "A student is still a student, and the school is visiting his workplace during a professional career."
+  },
+  {
+    "id": "education.policy.082",
+    "hyp": "Literacy courses for adults use hours that allow day-to-day workers to attend."
+  },
+  {
+    "id": "education.policy.083",
+    "hyp": "Literacy instructors report attendance and the steps in which students take place at the Sector Office."
+  },
+  {
+    "id": "education.policy.084",
+    "hyp": "The report is issued on the date of the school, and the numbers are in line with the books of schools."
+  },
+  {
+    "id": "education.policy.085",
+    "hyp": "Providing the number of students that have been wrongly added is a big mistake because support, teachers' positions, and food to feed depends on these numbers."
+  },
+  {
+    "id": "education.policy.086",
+    "hyp": "Foods to feed students at school are stored on top of the ground in a closed room, and the cook writes what is used every day."
+  },
+  {
+    "id": "education.policy.087",
+    "hyp": "The gap between food received and the food provided is notified to the head of the school that week."
+  },
+  {
+    "id": "education.policy.088",
+    "hyp": "Each year, the district oversees the use of financial and operational resources of some schools for support, student feeding, and teacher participation."
+  },
+  {
+    "id": "education.policy.089",
+    "hyp": "The lack of a teacher is written, and the license must be formalized rather than only find a substitute and his/her partner."
+  },
+  {
+    "id": "education.policy.090",
+    "hyp": "The lessons are suspended because the teacher is not educated or re-elected according to the school plan."
+  },
+  {
+    "id": "education.policy.091",
+    "hyp": "Participating in professional skills development training is recorded and based on the annual evaluation of the teacher."
+  },
+  {
+    "id": "education.policy.092",
+    "hyp": "A teacher who completes a formal course of increasing knowledge informs the District for his or her file to be updated."
+  },
+  {
+    "id": "education.policy.093",
+    "hyp": "The head of the school is evaluated based on education and teaching, security, management and financial documents, and support for teachers."
+  },
+  {
+    "id": "education.policy.094",
+    "hyp": "The new head of the school is informed of the financial and rights management guidelines of the child and the education provider in the sector."
+  },
+  {
+    "id": "education.policy.095",
+    "hyp": "Teachers' code of conduct prevents them from having sex with a student."
+  },
+  {
+    "id": "education.policy.096",
+    "hyp": "A teacher's complaint is filed with the head of the school, and the case is related to the head of the school and handed over to the Office of Education."
+  },
+  {
+    "id": "education.policy.097",
+    "hyp": "A student or employee who provides information on a problem with a good heart cannot be punished for providing that information."
+  },
+  {
+    "id": "education.policy.098",
+    "hyp": "Schools in the border area register children the district has called for registration, including refugee children."
+  },
+  {
+    "id": "education.policy.099",
+    "hyp": "A refugee student is placed in a category using a school paper or, if he or she does not have it, is examined in a simple way to read and calculate."
+  },
+  {
+    "id": "education.policy.100",
+    "hyp": "Entry to higher education depends on the score of a public exam that concludes high school and the instructions of welcoming students to the institution before the request for positions starts."
+  },
+  {
+    "id": "finance.banking.001",
+    "hyp": "To open a savings account, bring your identity and passport photo."
+  },
+  {
+    "id": "finance.banking.002",
+    "hyp": "The minimum fee for account opening is 5,000 RWF."
+  },
+  {
+    "id": "finance.banking.003",
+    "hyp": "The profit paid for money is on a savings account that is more than 100,000 RWF."
+  },
+  {
+    "id": "finance.banking.004",
+    "hyp": "Your credit application is accepted."
+  },
+  {
+    "id": "finance.banking.005",
+    "hyp": "The loan will be paid in 24 categories of each month."
+  },
+  {
+    "id": "finance.banking.006",
+    "hyp": "The interest rate for this loan is 16% per year."
+  },
+  {
+    "id": "finance.banking.007",
+    "hyp": "The delay will be paid if the part of the loan is not paid on time."
+  },
+  {
+    "id": "finance.banking.008",
+    "hyp": "The loan is more than 5 million Rwandan francs."
+  },
+  {
+    "id": "finance.banking.009",
+    "hyp": "Please provide information on the use of your bank account three months ago."
+  },
+  {
+    "id": "finance.banking.010",
+    "hyp": "Your salary was placed on your account."
+  },
+  {
+    "id": "finance.banking.011",
+    "hyp": "Never tell anyone about PIN or your password, including bank staff."
+  },
+  {
+    "id": "finance.banking.012",
+    "hyp": "The bank will never ask for your phone or text message."
+  },
+  {
+    "id": "finance.banking.013",
+    "hyp": "Your bank card will end next month; please take your new card to your department."
+  },
+  {
+    "id": "finance.banking.014",
+    "hyp": "You immediately introduce a lost or stolen card to call our customer care line that works 24 hours."
+  },
+  {
+    "id": "finance.banking.015",
+    "hyp": "The transfer of money to other banks is done in one day of work."
+  },
+  {
+    "id": "finance.banking.016",
+    "hyp": "You can look at the remaining money on the account and pay the bill using our phone app."
+  },
+  {
+    "id": "finance.banking.017",
+    "hyp": "The monthly account management fee of 1,000 RWF is applicable."
+  },
+  {
+    "id": "finance.banking.018",
+    "hyp": "Your request for a cheque book is being processed."
+  },
+  {
+    "id": "finance.banking.019",
+    "hyp": "The branch will close at 3 p.m. on Saturday."
+  },
+  {
+    "id": "finance.banking.020",
+    "hyp": "SACCO provides saving and lending services to its members in each sector."
+  },
+  {
+    "id": "finance.banking.021",
+    "hyp": "Open the future account so that you can live well in the old age."
+  },
+  {
+    "id": "finance.banking.022",
+    "hyp": "The government provides support to your tomorrow's savings due to your stage."
+  },
+  {
+    "id": "finance.banking.023",
+    "hyp": "The money is deposited for a certain time at a higher rate compared to these regular savings accounts."
+  },
+  {
+    "id": "finance.banking.024",
+    "hyp": "The remaining loan amount is 1,250,000 RWF."
+  },
+  {
+    "id": "finance.banking.025",
+    "hyp": "To change your phone number, bring any branch with your identity."
+  },
+  {
+    "id": "finance.banking.026",
+    "hyp": "The money is negotiable on the bank at the rate of today."
+  },
+  {
+    "id": "finance.banking.027",
+    "hyp": "Entrepreneurs with small projects can apply for a loan without collateral through a mortgage fund."
+  },
+  {
+    "id": "finance.banking.028",
+    "hyp": "Your account was suspended for security reasons."
+  },
+  {
+    "id": "finance.banking.029",
+    "hyp": "Please update your information as a customer, to prevent the service from stopping."
+  },
+  {
+    "id": "finance.banking.030",
+    "hyp": "The National Bank of Rwanda has retained the interest rate at its current location."
+  },
+  {
+    "id": "finance.banking.031",
+    "hyp": "Keep a note of your income and expenses to manage your business effectively."
+  },
+  {
+    "id": "finance.banking.032",
+    "hyp": "Determine your use of money: put aside the savings before discharging."
+  },
+  {
+    "id": "finance.banking.033",
+    "hyp": "The insurance protects your family from the effects of unexpected money."
+  },
+  {
+    "id": "finance.banking.034",
+    "hyp": "The withdrawal of more than 2,000,000 RWF requires prior notification."
+  },
+  {
+    "id": "finance.banking.035",
+    "hyp": "Thank you for working with us in the bank."
+  },
+  {
+    "id": "finance.banking.036",
+    "hyp": "In order to open a permanent micro-enterprise account, it brings a certificate of registration, a taxpayer's certificate, and a identity card of signatories."
+  },
+  {
+    "id": "finance.banking.037",
+    "hyp": "A joint account can be used by one of the owners or both of them, and you choose that law when you sign a form."
+  },
+  {
+    "id": "finance.banking.038",
+    "hyp": "A child's account is opened by a parent or guardian, and a child can use it at the age of his or her consent and account."
+  },
+  {
+    "id": "finance.banking.039",
+    "hyp": "A bank will ask you to decide where you live if your identity is not where you are now."
+  },
+  {
+    "id": "finance.banking.040",
+    "hyp": "An account that does not include the customer’s business within the prescribed period in the price plan is considered to be inactive, and you can return it to the branch of the company with your identity."
+  },
+  {
+    "id": "finance.banking.041",
+    "hyp": "The monthly report is sent to the SMS or the app, and it was published on a paper available to the department upon request."
+  },
+  {
+    "id": "finance.banking.042",
+    "hyp": "Check out the report and see if there is no payment that you don't know about it, and show it in the days provided by the regulations."
+  },
+  {
+    "id": "finance.banking.043",
+    "hyp": "A permanent law shall transfer the same amount of money to another account on the date of your choice until it is suspended in writing."
+  },
+  {
+    "id": "finance.banking.044",
+    "hyp": "You can stop the law before the next payment date, and the money has already been sent is not returned immediately."
+  },
+  {
+    "id": "finance.banking.045",
+    "hyp": "The withdrawal from the ATM has a daily limit provided in the price book, and you can ask for a discount of that limit."
+  },
+  {
+    "id": "finance.banking.046",
+    "hyp": "When an ATM holds your card, call the number behind the card, and don't accept the help of someone who doesn't know about the machine."
+  },
+  {
+    "id": "finance.banking.047",
+    "hyp": "Hide your booking point, and get up if someone is standing nearby can see it."
+  },
+  {
+    "id": "finance.banking.048",
+    "hyp": "A cheque is valid when it is written, and a cheque with a future date is not paid before that date."
+  },
+  {
+    "id": "finance.banking.049",
+    "hyp": "A bank may return a cheque that is not signed, modified without your signature on the change, or written without enough money on the account."
+  },
+  {
+    "id": "finance.banking.050",
+    "hyp": "The suspension of the cheque must be requested for a cheque that has not been submitted to the bank, and the bank will tell you if the application is late."
+  },
+  {
+    "id": "finance.banking.051",
+    "hyp": "Loans are assessed based on your income, existing liabilities, and what you are going to use."
+  },
+  {
+    "id": "finance.banking.052",
+    "hyp": "The decision on the full loan application is given in the working days provided for the form."
+  },
+  {
+    "id": "finance.banking.053",
+    "hyp": "When the loan is rejected, the bank shows the main reason and returns the original paper you requested to be returned."
+  },
+  {
+    "id": "finance.banking.054",
+    "hyp": "The insurer must pay the classes if the borrower does not pay them, so read the insurance contract before signing it."
+  },
+  {
+    "id": "finance.banking.055",
+    "hyp": "You can ask for a schedule that shows the part of the profit for each category and the reduction of the foundation debt."
+  },
+  {
+    "id": "finance.banking.056",
+    "hyp": "Timely pre-credit payments are allowed, and the bank tells you if there is any charge on your loan."
+  },
+  {
+    "id": "finance.banking.057",
+    "hyp": "If you will not be able to pay a half on time, talk to the branch before the deadline to ask for it."
+  },
+  {
+    "id": "finance.banking.058",
+    "hyp": "Any amendment is made in writing, and the terms deal on the box is not enough."
+  },
+  {
+    "id": "finance.banking.059",
+    "hyp": "The bank provides information on how you pay in the credit agency that collects the credit information mentioned in the agreement."
+  },
+  {
+    "id": "finance.banking.060",
+    "hyp": "You can ask for your report and correct the error that may be involved."
+  },
+  {
+    "id": "finance.banking.061",
+    "hyp": "The land allocated by mortgage is valued by a licensed expert and may be required to provide insurance."
+  },
+  {
+    "id": "finance.banking.062",
+    "hyp": "When a bank holds a certificate of your land, it gives you a document that confirms that it has received it."
+  },
+  {
+    "id": "finance.banking.063",
+    "hyp": "When the loan is fully paid, the bank releases the mortgage and gives you a letter that confirms that it has been completed."
+  },
+  {
+    "id": "finance.banking.064",
+    "hyp": "Business loans can be paid in categories as the equipment bills are being delivered."
+  },
+  {
+    "id": "finance.banking.065",
+    "hyp": "The loan is given to the savings group that requires the basic rules of the group, the list of members, and the report of the meeting that confirms the loan."
+  },
+  {
+    "id": "finance.banking.066",
+    "hyp": "The withdrawal of money from the group's account requires two signatures."
+  },
+  {
+    "id": "finance.banking.067",
+    "hyp": "The decision to save a certain period of time shows the rate of interest and punishment that is suspended when you leave it before the deadline."
+  },
+  {
+    "id": "finance.banking.068",
+    "hyp": "The profit of the savings is calculated on the basis of the money held on the account and the time provided for in the account regulations, and the tax is removed when it is provided for by the law."
+  },
+  {
+    "id": "finance.banking.069",
+    "hyp": "The price book shows the money of the account, the money, and the ATM, and its copy is placed on the branch and in the app."
+  },
+  {
+    "id": "finance.banking.070",
+    "hyp": "The bank first informs you before raising the money he had been shown to be able to change."
+  },
+  {
+    "id": "finance.banking.071",
+    "hyp": "Foreign currency accounts are provided in the currency currency that the department accepts, and hand deposits in these species follow the rules governing the source of money."
+  },
+  {
+    "id": "finance.banking.072",
+    "hyp": "The transfer of international funds requires the names of the receiver, account number, bank, and code required for the form, and the error can delay money."
+  },
+  {
+    "id": "finance.banking.073",
+    "hyp": "The exchange rate for money transfer is what the bank uses when it processes, unless there is a consensus of the document."
+  },
+  {
+    "id": "finance.banking.074",
+    "hyp": "The authorized bank’s agent may deposit and withdraw, and shall issue a receipt for each transaction."
+  },
+  {
+    "id": "finance.banking.075",
+    "hyp": "They spend money before you get out of the toilet, because when there is a shortage it's hard to fix it later."
+  },
+  {
+    "id": "finance.banking.076",
+    "hyp": "The bank will not send a person to your home to take a PIN or your card."
+  },
+  {
+    "id": "finance.banking.077",
+    "hyp": "An employee visiting a business client has a staff identification card, and you can call the company branch to confirm the visit."
+  },
+  {
+    "id": "finance.banking.078",
+    "hyp": "If your signature has changed, update it to the branch, and bring the identity you used to open the account."
+  },
+  {
+    "id": "finance.banking.079",
+    "hyp": "The powers of the representative of another person are only accepted in a manner approved by the bank."
+  },
+  {
+    "id": "finance.banking.080",
+    "hyp": "When the only owner appears to God, the branch temporarily suspends the use of the account and explains the paper that the family has to bring."
+  },
+  {
+    "id": "finance.banking.081",
+    "hyp": "The complaint is given a number that leads its criminal proceedings, and the bank responds in writing within the period provided for by the law to protect customers."
+  },
+  {
+    "id": "finance.banking.082",
+    "hyp": "If you are not satisfied with the response, you can file a complaint to the National Bank of Rwanda through the statement."
+  },
+  {
+    "id": "finance.banking.083",
+    "hyp": "The qualified savings shall be protected until the maximum amount is disclosed by the deposit guarantee fund."
+  },
+  {
+    "id": "finance.banking.084",
+    "hyp": "That insurance does not look at all investment activities, and employees will tell you the product that is not part of the plan."
+  },
+  {
+    "id": "finance.banking.085",
+    "hyp": "Don't write your PIN on the card or click it with the card."
+  },
+  {
+    "id": "finance.banking.086",
+    "hyp": "A replacement card is issued after the lost card is suspended, and a new card has a new number."
+  },
+  {
+    "id": "finance.banking.087",
+    "hyp": "The bank's online services start working after confirming your phone number."
+  },
+  {
+    "id": "finance.banking.088",
+    "hyp": "Get out of the app on a shared phone, and don't save the password in the phone documents."
+  },
+  {
+    "id": "finance.banking.089",
+    "hyp": "The transfer of funds that are not completed can be suspended, but once the receiving bank has deposited them into the account, it is not possible."
+  },
+  {
+    "id": "finance.banking.090",
+    "hyp": "The salary plan for employees is governed by a specific contract with the employer."
+  },
+  {
+    "id": "finance.banking.091",
+    "hyp": "A savings account does not have the option to use more money than it is on an account automatically, so if there is something to be paid that would make the balance on the account less than zero, that activity is characterized."
+  },
+  {
+    "id": "finance.banking.092",
+    "hyp": "A regular account can have additional money and a deadline mentioned in the contract letter."
+  },
+  {
+    "id": "finance.banking.093",
+    "hyp": "More than the money in the account is not very expensive, so put money before you can get rid of money if you can."
+  },
+  {
+    "id": "finance.banking.094",
+    "hyp": "A certificate indicating the amount of money on a visa account or a market is written to the authority that you said, and the money is paid in the price book."
+  },
+  {
+    "id": "finance.banking.095",
+    "hyp": "A bank does not give such a decision to a person who does not have the right to that account."
+  },
+  {
+    "id": "finance.banking.096",
+    "hyp": "A large amount of money in your hand may require a report in accordance with the law against money laundering, and the employee may ask you where the money came from."
+  },
+  {
+    "id": "finance.banking.097",
+    "hyp": "You can walk instead of answering, and the bank can also refuse to receive the money."
+  },
+  {
+    "id": "finance.banking.098",
+    "hyp": "A closed-end account shall be given a final report, and all the remaining funds shall be paid to you after the removal of the existing funds."
+  },
+  {
+    "id": "finance.banking.099",
+    "hyp": "The number of closed accounts is not given to a new customer."
+  },
+  {
+    "id": "finance.banking.100",
+    "hyp": "The phone number you have changed today will be sent to the account message from now on."
+  },
+  {
+    "id": "finance.mobile_money.001",
+    "hyp": "Click *182# to send money, pay the bill or buy the money."
+  },
+  {
+    "id": "finance.mobile_money.002",
+    "hyp": "You received 15,000 RWF from Jean Bosco Habimana (078XXXXXX). The remaining money: 47,500 RWF."
+  },
+  {
+    "id": "finance.mobile_money.003",
+    "hyp": "You sent 10,000 RWF to Diane Uwase. The transaction fee: 100 RWF. The remaining amount: 23,400 RWF."
+  },
+  {
+    "id": "finance.mobile_money.004",
+    "hyp": "Activity: money on the account is not enough."
+  },
+  {
+    "id": "finance.mobile_money.005",
+    "hyp": "Enter your PIN to confirm payment."
+  },
+  {
+    "id": "finance.mobile_money.006",
+    "hyp": "You can borrow money from your hand in your own hand."
+  },
+  {
+    "id": "finance.mobile_money.007",
+    "hyp": "Your PIN of MoMo has been well modified."
+  },
+  {
+    "id": "finance.mobile_money.008",
+    "hyp": "Never tell anyone your MoMo PIN."
+  },
+  {
+    "id": "finance.mobile_money.009",
+    "hyp": "You bought an electric power of 5,000 RWF. Token: 1234-5678-9012-3456-7890. Inite: 24.5 kWh."
+  },
+  {
+    "id": "finance.mobile_money.010",
+    "hyp": "The payment of 3,000 RWF for the sales code 123456 went well."
+  },
+  {
+    "id": "finance.mobile_money.011",
+    "hyp": "It pays using MoMo Pay and is not paid for what you buy."
+  },
+  {
+    "id": "finance.mobile_money.012",
+    "hyp": "Do you send money to the wrong number? Call the customer care providers immediately to help you."
+  },
+  {
+    "id": "finance.mobile_money.013",
+    "hyp": "Your request for refund has been received and is being processed."
+  },
+  {
+    "id": "finance.mobile_money.014",
+    "hyp": "Your account was temporarily suspended. Please bring the service department with your identity."
+  },
+  {
+    "id": "finance.mobile_money.015",
+    "hyp": "Airtel Money: You've received 2,000 RWF."
+  },
+  {
+    "id": "finance.mobile_money.016",
+    "hyp": "Send money from your phone to any bank account."
+  },
+  {
+    "id": "finance.mobile_money.017",
+    "hyp": "Save money and get a small loan using MoKash."
+  },
+  {
+    "id": "finance.mobile_money.018",
+    "hyp": "Your MoKash loan of 20,000 RWF should be paid on 15/03. Payments on time to increase the amount you can get."
+  },
+  {
+    "id": "finance.mobile_money.019",
+    "hyp": "Prosecutors are not allowed to charge you extra money on the withdrawal."
+  },
+  {
+    "id": "finance.mobile_money.020",
+    "hyp": "To look at the remaining money, click *182# and choose my account."
+  },
+  {
+    "id": "finance.mobile_money.021",
+    "hyp": "Pay your Mutuelle de Santé contribution via mobile money."
+  },
+  {
+    "id": "finance.mobile_money.022",
+    "hyp": "Take your SIM card on your personal identity."
+  },
+  {
+    "id": "finance.mobile_money.023",
+    "hyp": "You have reached the maximum amount of money you are allowed to send in the month."
+  },
+  {
+    "id": "finance.mobile_money.024",
+    "hyp": "Read the QR code to pay."
+  },
+  {
+    "id": "finance.mobile_money.025",
+    "hyp": "Pay your WASAC water bill via mobile money."
+  },
+  {
+    "id": "finance.mobile_money.026",
+    "hyp": "It pays school fees immediately through mobile money using the student's code."
+  },
+  {
+    "id": "finance.mobile_money.027",
+    "hyp": "Don't leave your phone without being closed when someone else takes it."
+  },
+  {
+    "id": "finance.mobile_money.028",
+    "hyp": "Check the names of the receiver before you send the money."
+  },
+  {
+    "id": "finance.mobile_money.029",
+    "hyp": "You received 50,000 RWF from Bank of Kigali. Ref: 8834721."
+  },
+  {
+    "id": "finance.mobile_money.030",
+    "hyp": "Application for withdrawal: 30,000 RWF. Cost: 700 RWF. Confirmation using your PIN."
+  },
+  {
+    "id": "finance.mobile_money.031",
+    "hyp": "Buy an online version of 1 GB for 1,000 RWF."
+  },
+  {
+    "id": "finance.mobile_money.032",
+    "hyp": "The amount of money left by the amainite is low. Guza amainites now will pay for it later."
+  },
+  {
+    "id": "finance.mobile_money.033",
+    "hyp": "Pay your RRA taxes using mobile money and write your personal identification number."
+  },
+  {
+    "id": "finance.mobile_money.034",
+    "hyp": "The transfer of money to Airtel Money was successful."
+  },
+  {
+    "id": "finance.mobile_money.035",
+    "hyp": "Be a staff member of MoMo and get a commission for each activity."
+  },
+  {
+    "id": "finance.mobile_money.036",
+    "hyp": "The time to use the list was over because it was left open, so click the code again and start a new one."
+  },
+  {
+    "id": "finance.mobile_money.037",
+    "hyp": "The names that appeared on that phone number were not expected, so stop going back and check the number before sending."
+  },
+  {
+    "id": "finance.mobile_money.038",
+    "hyp": "The money that is written for processing has not yet reached another account, so wait before sending the money again."
+  },
+  {
+    "id": "finance.mobile_money.039",
+    "hyp": "If the money appears to be paid after the written period in the message, call the customer care providers with the number of the transaction."
+  },
+  {
+    "id": "finance.mobile_money.040",
+    "hyp": "The refund is only possible if the recipient does not withdraw it or use the money, and the customer care providers will tell you if of course."
+  },
+  {
+    "id": "finance.mobile_money.041",
+    "hyp": "Don't pay the employee for money to try to return the money back."
+  },
+  {
+    "id": "finance.mobile_money.042",
+    "hyp": "If the employee doesn't have enough money to give you in this withdrawal, look for another employee or expect it to be available."
+  },
+  {
+    "id": "finance.mobile_money.043",
+    "hyp": "No commission gives the employee more than the cost shown on your phone."
+  },
+  {
+    "id": "finance.mobile_money.044",
+    "hyp": "Count the notes that you are on the employee before you agree to withdraw them using your PIN."
+  },
+  {
+    "id": "finance.mobile_money.045",
+    "hyp": "Confirm to withdraw it only when the number on the glass meets the money ahead of you."
+  },
+  {
+    "id": "finance.mobile_money.046",
+    "hyp": "The deposit is confirmed by a text message, and the handwritten paper by the employee does not show that the money has reached the account."
+  },
+  {
+    "id": "finance.mobile_money.047",
+    "hyp": "If you give the employee money you don't see SMS, stay there and call the customer care providers before you go."
+  },
+  {
+    "id": "finance.mobile_money.048",
+    "hyp": "The transfer of money would make the account more than the maximum amount allowed to have would not like."
+  },
+  {
+    "id": "finance.mobile_money.049",
+    "hyp": "A new account has a small amount of money to send a day, and that number goes up when you're fully registered using your identity."
+  },
+  {
+    "id": "finance.mobile_money.050",
+    "hyp": "The account is written on the identity of another person that can be closed, and the service department explains what happens to the rest of the money."
+  },
+  {
+    "id": "finance.mobile_money.051",
+    "hyp": "PIN forget is returned to the service department that you have found your identity, and it's not done on the phone."
+  },
+  {
+    "id": "finance.mobile_money.052",
+    "hyp": "The customer care staff will never ask you to read PIN or short-term code."
+  },
+  {
+    "id": "finance.mobile_money.053",
+    "hyp": "The SIM card replacement is only done after checking the requirements for the communication company's branch, and you have to refuse to be replaced without a request."
+  },
+  {
+    "id": "finance.mobile_money.054",
+    "hyp": "If your phone is stolen, use a SIM card and your account before you want another phone."
+  },
+  {
+    "id": "finance.mobile_money.055",
+    "hyp": "Money on mobile money is not the same as the bank's savings, and the instructions explain how to protect it."
+  },
+  {
+    "id": "finance.mobile_money.056",
+    "hyp": "Remove money from mobile money to your bank, and bring it back, both of which have the cost."
+  },
+  {
+    "id": "finance.mobile_money.057",
+    "hyp": "The transfer of money to the bank account requires the account number and the name of the bank, and it can reach the next working day when you send it a deadline."
+  },
+  {
+    "id": "finance.mobile_money.058",
+    "hyp": "The glass of approval shows the name of the businessman, and you stop if that name is not correct."
+  },
+  {
+    "id": "finance.mobile_money.059",
+    "hyp": "The return of money and the merchant starts with the merchant and returns to the account you paid for."
+  },
+  {
+    "id": "finance.mobile_money.060",
+    "hyp": "Save text messages until you get the product, because the merchant will ask you the number of the transaction."
+  },
+  {
+    "id": "finance.mobile_money.061",
+    "hyp": "When you pay using QR, include the amount of money yourself when the code doesn't have it."
+  },
+  {
+    "id": "finance.mobile_money.062",
+    "hyp": "Don't read the code above the other, and ask the merchant to show you the code on the phone if the sign looks like a problem."
+  },
+  {
+    "id": "finance.mobile_money.063",
+    "hyp": "The payment of electricity, water, and school fees uses the company's code or the student's code on the bill."
+  },
+  {
+    "id": "finance.mobile_money.064",
+    "hyp": "An incorrect student's code pays for another student, so read the names on the screen before you confirm it."
+  },
+  {
+    "id": "finance.mobile_money.065",
+    "hyp": "Enter the power of electricity on the power as it is sent."
+  },
+  {
+    "id": "finance.mobile_money.066",
+    "hyp": "If the hotel refuses token, compare the number of hotels you pay for it to your hotel."
+  },
+  {
+    "id": "finance.mobile_money.067",
+    "hyp": "The purchases of the purchases are sometimes returned in a short time, and the customer care providers will tell you if that time is gone."
+  },
+  {
+    "id": "finance.mobile_money.068",
+    "hyp": "The online purchase starts to operate when you decide, and the one you do not use ends on the date written in its description."
+  },
+  {
+    "id": "finance.mobile_money.069",
+    "hyp": "The amainite loan has the cost, and it is deducted from the following revenues on the account."
+  },
+  {
+    "id": "finance.mobile_money.070",
+    "hyp": "In case the loan is not paid, the transfer of money may be suspended if the instructions determine that the loan is first paid."
+  },
+  {
+    "id": "finance.mobile_money.071",
+    "hyp": "The savings bag is on a profit account at the rate shown in the list."
+  },
+  {
+    "id": "finance.mobile_money.072",
+    "hyp": "The bag is not a permanent savings, and the interest rate can change after being informed in the list or in a short message."
+  },
+  {
+    "id": "finance.mobile_money.073",
+    "hyp": "The money collected by the wedding or ikimina is kept on the account of one member of the company as a personal account."
+  },
+  {
+    "id": "finance.mobile_money.074",
+    "hyp": "The group should agree and keep it, and that person keeps the message as a group document."
+  },
+  {
+    "id": "finance.mobile_money.075",
+    "hyp": "The money sent to a non-profit member of the group can only be returned to the person or the customer."
+  },
+  {
+    "id": "finance.mobile_money.076",
+    "hyp": "The transfer of money to another level of mobile money uses the cost shown before it is approved, and it is different from what to send on the same line."
+  },
+  {
+    "id": "finance.mobile_money.077",
+    "hyp": "The recipient at another level is given a message from his or her communication agency, and your message is not a certificate of payment."
+  },
+  {
+    "id": "finance.mobile_money.078",
+    "hyp": "Instead of sending international money as much as possible, the number that you receive will be shown before you confirm it."
+  },
+  {
+    "id": "finance.mobile_money.079",
+    "hyp": "The exchange rate on the glass is applicable, and it doesn't change after you confirm it."
+  },
+  {
+    "id": "finance.mobile_money.080",
+    "hyp": "If the network is standing, you don't get a message that confirms that it has loved it, first check that the remaining money is not reduced before trying again."
+  },
+  {
+    "id": "finance.mobile_money.081",
+    "hyp": "If the money is reduced, there is no message that confirms that it has been loved, call the customer care providers and tell them the hour and the amount of money."
+  },
+  {
+    "id": "finance.mobile_money.082",
+    "hyp": "Stay with your phone in your hand, and don't let the bow take it to the back room to complete the activity."
+  },
+  {
+    "id": "finance.mobile_money.083",
+    "hyp": "Enter the PIN yourself, and I want to tell the employee."
+  },
+  {
+    "id": "finance.mobile_money.084",
+    "hyp": "The service department is the only one that can raise money that you are allowed to use after controlling your identity, and a small shop cannot do it on the phone."
+  },
+  {
+    "id": "finance.mobile_money.085",
+    "hyp": "The payment of the tax uses the number provided by the tax administration, and the message confirming that it is paid is part of your documents."
+  },
+  {
+    "id": "finance.mobile_money.086",
+    "hyp": "Paying health insurance should indicate the duration, and see that it was the purpose of it."
+  },
+  {
+    "id": "finance.mobile_money.087",
+    "hyp": "The payment in categories through the account only occurs when the deal is provided for, and the dates appear before you agree."
+  },
+  {
+    "id": "finance.mobile_money.088",
+    "hyp": "Failure to pay a fixed part of the phone or solar system can lead to a living device until you pay, according to the agreement."
+  },
+  {
+    "id": "finance.mobile_money.089",
+    "hyp": "If the product sends a message to remind you, you are given it before the money is removed from its tree."
+  },
+  {
+    "id": "finance.mobile_money.090",
+    "hyp": "Stop to be removed from the list or the service department before the next date."
+  },
+  {
+    "id": "finance.mobile_money.091",
+    "hyp": "The message that requires you to send money to the personal number to get the reward is not from the communication center."
+  },
+  {
+    "id": "finance.mobile_money.092",
+    "hyp": "The actual message uses the name of the sender you already know, and the informal name is a reason to call a known customer number."
+  },
+  {
+    "id": "finance.mobile_money.093",
+    "hyp": "Never send a short-term code to someone who calls, even if he says he's leaving the bank or mobile money."
+  },
+  {
+    "id": "finance.mobile_money.094",
+    "hyp": "Recent activities are evident in the list, and a detailed report is required for the service department."
+  },
+  {
+    "id": "finance.mobile_money.095",
+    "hyp": "The report is given to the owner after verifying his identity, no one is given to his relative who comes alone."
+  },
+  {
+    "id": "finance.mobile_money.096",
+    "hyp": "When the family publishes a death statement with the documents required by the communication agency, the account is suspended temporarily."
+  },
+  {
+    "id": "finance.mobile_money.097",
+    "hyp": "The communication agency immediately describes the person who is allowed to receive the balance and the paper that the person has to bring."
+  },
+  {
+    "id": "finance.mobile_money.098",
+    "hyp": "The Umu-agent writes the money he received and what he gave, and the difference is found on the evening looking at the student to adapt the numbers."
+  },
+  {
+    "id": "finance.mobile_money.099",
+    "hyp": "You can report on the-agent by charging additional funds or asking for PIN, and he can be deprived of the right to work."
+  },
+  {
+    "id": "finance.mobile_money.100",
+    "hyp": "The receipt for this activity should indicate the amount of money, the cost, the number of money, and the hour."
+  },
+  {
+    "id": "finance.sms_informal.001",
+    "hyp": "How did you get the money I sent?"
+  },
+  {
+    "id": "finance.sms_informal.002",
+    "hyp": "Please send you 5k of the ticket, I'll pay you tomorrow."
+  },
+  {
+    "id": "finance.sms_informal.003",
+    "hyp": "Mom, the school's money must be paid on Friday."
+  },
+  {
+    "id": "finance.sms_informal.004",
+    "hyp": "I'm on the ground but I'm missing."
+  },
+  {
+    "id": "finance.sms_informal.005",
+    "hyp": "I stop once you get this message."
+  },
+  {
+    "id": "finance.sms_informal.006",
+    "hyp": "I'm sorry, I'm wrong with the number, please answer me."
+  },
+  {
+    "id": "finance.sms_informal.007",
+    "hyp": "Okay, I send. Look at your account."
+  },
+  {
+    "id": "finance.sms_informal.008",
+    "hyp": "How about 20,000 to the end of the month?"
+  },
+  {
+    "id": "finance.sms_informal.009",
+    "hyp": "The meeting is tomorrow at 4 p.m., and you will pay your contribution."
+  },
+  {
+    "id": "finance.sms_informal.010",
+    "hyp": "The buyer paid the potatoes?"
+  },
+  {
+    "id": "finance.sms_informal.011",
+    "hyp": "I will send the rent on Monday, my salary is late."
+  },
+  {
+    "id": "finance.sms_informal.012",
+    "hyp": "Thank you, I saw it!"
+  },
+  {
+    "id": "finance.sms_informal.013",
+    "hyp": "How much is the ticket to Huye?"
+  },
+  {
+    "id": "finance.sms_informal.014",
+    "hyp": "Please confirm the account number before I send it."
+  },
+  {
+    "id": "finance.sms_informal.015",
+    "hyp": "Does your cousin need 50 at the hospital, can we help him?"
+  },
+  {
+    "id": "finance.sms_informal.016",
+    "hyp": "Don't send it to that number, it's a referee."
+  },
+  {
+    "id": "finance.sms_informal.017",
+    "hyp": "I lost my phone, so please shut down my wallet."
+  },
+  {
+    "id": "finance.sms_informal.018",
+    "hyp": "I came to the bank at 10 p.m."
+  },
+  {
+    "id": "finance.sms_informal.019",
+    "hyp": "We collected 120,000 of the wedding support."
+  },
+  {
+    "id": "finance.sms_informal.020",
+    "hyp": "Get a fire, the power has created it."
+  },
+  {
+    "id": "finance.sms_informal.021",
+    "hyp": "Have you bought the compost? The price has risen."
+  },
+  {
+    "id": "finance.sms_informal.022",
+    "hyp": "A good birthday! I sent you a little bit."
+  },
+  {
+    "id": "finance.sms_informal.023",
+    "hyp": "The loan officer said they needed a copy of your identity."
+  },
+  {
+    "id": "finance.sms_informal.024",
+    "hyp": "It's 10k and it's left with others."
+  },
+  {
+    "id": "finance.sms_informal.025",
+    "hyp": "Rezo is bad here, I call you later."
+  },
+  {
+    "id": "finance.sms_informal.026",
+    "hyp": "I've bought 3k, would you add it?"
+  },
+  {
+    "id": "finance.sms_informal.027",
+    "hyp": "Does the $500 bonus, is it normal?"
+  },
+  {
+    "id": "finance.sms_informal.028",
+    "hyp": "This is the first and last time they have been rewarded! I pay lunch."
+  },
+  {
+    "id": "finance.sms_informal.029",
+    "hyp": "You will remember paying me Mutuelle this week."
+  },
+  {
+    "id": "finance.sms_informal.030",
+    "hyp": "Okay we'll see you tomorrow."
+  },
+  {
+    "id": "finance.sms_informal.031",
+    "hyp": "In addition, the market player has no money. Would you receive money on your number instead of withdrawing it?"
+  },
+  {
+    "id": "finance.sms_informal.032",
+    "hyp": "I sent 8,500. Is there the name of Claudine before you look at the number?"
+  },
+  {
+    "id": "finance.sms_informal.033",
+    "hyp": "Rezo immediately broke in the middle. If they reached out twice, I would answer one."
+  },
+  {
+    "id": "finance.sms_informal.034",
+    "hyp": "My mother needs Mutuelle to be paid before Friday."
+  },
+  {
+    "id": "finance.sms_informal.035",
+    "hyp": "Please don't send money in your hand to a bus driver. He went through the mobile money."
+  },
+  {
+    "id": "finance.sms_informal.036",
+    "hyp": "The buyer paid half. I will send the rest from Kimironko."
+  },
+  {
+    "id": "finance.sms_informal.037",
+    "hyp": "Your fire token came to my phone and was wrong. Please call me and write it."
+  },
+  {
+    "id": "finance.sms_informal.038",
+    "hyp": "The game is 4,000 this week, not 3,000. We agreed on the previous month."
+  },
+  {
+    "id": "finance.sms_informal.039",
+    "hyp": "If you buy 2,200 fruit, would you add it, and answer it on Sunday?"
+  },
+  {
+    "id": "finance.sms_informal.040",
+    "hyp": "Don't take that number 079. They asked me PIN."
+  },
+  {
+    "id": "finance.sms_informal.041",
+    "hyp": "The salary is slower again. I will pay the rent on Wednesday. Please tell the owner of the house."
+  },
+  {
+    "id": "finance.sms_informal.042",
+    "hyp": "At the doctor they want today's security. I put 30,000 and you put 20,000."
+  },
+  {
+    "id": "finance.sms_informal.043",
+    "hyp": "Dad's medicine is 12,400 on the pharmacy. I'm here now."
+  },
+  {
+    "id": "finance.sms_informal.044",
+    "hyp": "Send to Airtel, not to MTN. I changed the number last week."
+  },
+  {
+    "id": "finance.sms_informal.045",
+    "hyp": "I received 15,000 of the names I didn't know. Do you send them?"
+  },
+  {
+    "id": "finance.sms_informal.046",
+    "hyp": "The Umu-agent has 1,000 for withdrawal of 10,000. I'm still at the store."
+  },
+  {
+    "id": "finance.sms_informal.047",
+    "hyp": "Please confirm that the names on your identity are in line with these accounts from the bank."
+  },
+  {
+    "id": "finance.sms_informal.048",
+    "hyp": "The SACCO meeting was relocated at 6:00 p.m. due to rain."
+  },
+  {
+    "id": "finance.sms_informal.049",
+    "hyp": "I bought cement for 42,000. Your part is 21,000 you will send it when you can."
+  },
+  {
+    "id": "finance.sms_informal.050",
+    "hyp": "The school trip is 3,500 for each child, and the two of us leave."
+  },
+  {
+    "id": "finance.sms_informal.051",
+    "hyp": "Do you wear 50,000 to Monday? I'm sending it now."
+  },
+  {
+    "id": "finance.sms_informal.052",
+    "hyp": "I've seen it. I'll give my mother 7,000 tonight."
+  },
+  {
+    "id": "finance.sms_informal.053",
+    "hyp": "I'm sorry, I'm wrong with someone. Please answer me. I used old numbers."
+  },
+  {
+    "id": "finance.sms_informal.054",
+    "hyp": "Cashpower is still dead after I put in the sign. I call REG."
+  },
+  {
+    "id": "finance.sms_informal.055",
+    "hyp": "The line of compost is long. If you come, bring paper from the cooperative."
+  },
+  {
+    "id": "finance.sms_informal.056",
+    "hyp": "The potatoes were issued at 380 kilograms. Not much, but I accepted that price."
+  },
+  {
+    "id": "finance.sms_informal.057",
+    "hyp": "The buyer only wants mobile money. He will not pay in his hand on the field."
+  },
+  {
+    "id": "finance.sms_informal.058",
+    "hyp": "I will be in the Bank of Kigali in the city at 9 p.m. Come with a stamp."
+  },
+  {
+    "id": "finance.sms_informal.059",
+    "hyp": "They fired a child because of a broken shirt, not because of school fees."
+  },
+  {
+    "id": "finance.sms_informal.060",
+    "hyp": "The test fee for independent candidates is 10,000. I pay it to the gate if you send all the names."
+  },
+  {
+    "id": "finance.sms_informal.061",
+    "hyp": "Don't give that code for a while. You call it a bottle."
+  },
+  {
+    "id": "finance.sms_informal.062",
+    "hyp": "The list of wedding support is closed on Thursday. We have 80,000 for 150,000."
+  },
+  {
+    "id": "finance.sms_informal.063",
+    "hyp": "I borrowed Eric 5,000 from the group box. He said he would pay for it on Friday."
+  },
+  {
+    "id": "finance.sms_informal.064",
+    "hyp": "The team's money is on my number now. I'll show the message at the meeting."
+  },
+  {
+    "id": "finance.sms_informal.065",
+    "hyp": "The ticket to Musanze tomorrow is 3,200. Do you take two seats?"
+  },
+  {
+    "id": "finance.sms_informal.066",
+    "hyp": "I am in Huye to Sunday. I sent a photo of the receipt. I can't open the email."
+  },
+  {
+    "id": "finance.sms_informal.067",
+    "hyp": "The owner says there are 18,000 left, and there is water."
+  },
+  {
+    "id": "finance.sms_informal.068",
+    "hyp": "A water bill has been high because it was funny. I will show you the WASAC message."
+  },
+  {
+    "id": "finance.sms_informal.069",
+    "hyp": "Please raise the powder's flour next way. Two offices are enough."
+  },
+  {
+    "id": "finance.sms_informal.070",
+    "hyp": "The cow's medicine was 6,000. Veterineri has already gone."
+  },
+  {
+    "id": "finance.sms_informal.071",
+    "hyp": "The insurance company wants a photo of the roof damaged by the contract number."
+  },
+  {
+    "id": "finance.sms_informal.072",
+    "hyp": "I sent a photo. Tell if he got it."
+  },
+  {
+    "id": "finance.sms_informal.073",
+    "hyp": "The lady needs 2,000 airtime on the phone where we work."
+  },
+  {
+    "id": "finance.sms_informal.074",
+    "hyp": "The customer paid the bill. I will give you your share the money once I have reached the account."
+  },
+  {
+    "id": "finance.sms_informal.075",
+    "hyp": "It has been updated for an hour. I call the number on their sign."
+  },
+  {
+    "id": "finance.sms_informal.076",
+    "hyp": "If my number is not on the line, use my wife's name. There will be Aline Uwimana's names."
+  },
+  {
+    "id": "finance.sms_informal.077",
+    "hyp": "I changed the SIM. The old one is no longer on the line, don't send money."
+  },
+  {
+    "id": "finance.sms_informal.078",
+    "hyp": "The bus goes to Kigali and leaves at eight o'clock. The money did not arrive and left me."
+  },
+  {
+    "id": "finance.sms_informal.079",
+    "hyp": "I arrived. I pulled it 20,000 and left others."
+  },
+  {
+    "id": "finance.sms_informal.080",
+    "hyp": "ATM took my card. I am outside the Bank of Kigali branch in Nyabugogo."
+  },
+  {
+    "id": "finance.sms_informal.081",
+    "hyp": "They said I would come back tomorrow with a identity card. Can you send me 8,000 to use this evening?"
+  },
+  {
+    "id": "finance.sms_informal.082",
+    "hyp": "Thank you, I have done it. I will pay you for it, not before."
+  },
+  {
+    "id": "finance.sms_informal.083",
+    "hyp": "When the loan is small on the phone it looks expensive. I wait."
+  },
+  {
+    "id": "finance.sms_informal.084",
+    "hyp": "Don't take airtime debt. The group can pay it."
+  },
+  {
+    "id": "finance.sms_informal.085",
+    "hyp": "The church's offer can wait. First pay for a nurse."
+  },
+  {
+    "id": "finance.sms_informal.086",
+    "hyp": "The receipt at the clinic is in my bag. I send 11,600 contacts."
+  },
+  {
+    "id": "finance.sms_informal.087",
+    "hyp": "Our cousin in Rubavu needs about 15,000 dollars of ticket from the doctor."
+  },
+  {
+    "id": "finance.sms_informal.088",
+    "hyp": "I can send 10,000. Ask Patrick for the rest. He said he would help."
+  },
+  {
+    "id": "finance.sms_informal.089",
+    "hyp": "Patrick says he has already sent to the old number. Tell her to look good."
+  },
+  {
+    "id": "finance.sms_informal.090",
+    "hyp": "We should write these clothes. A lot of people promise to pay this month."
+  },
+  {
+    "id": "finance.sms_informal.091",
+    "hyp": "The day of the market in Nyagatare is tomorrow. If you want beans, send money before 8am."
+  },
+  {
+    "id": "finance.sms_informal.092",
+    "hyp": "The beans are 900 kilograms here. Last month was 750."
+  },
+  {
+    "id": "finance.sms_informal.093",
+    "hyp": "I take 20 pounds if you send me 18,000. I have no money on the return number."
+  },
+  {
+    "id": "finance.sms_informal.094",
+    "hyp": "I pay it. You just send money for beans."
+  },
+  {
+    "id": "finance.sms_informal.095",
+    "hyp": "I got 18,000. I'm buying it now."
+  },
+  {
+    "id": "finance.sms_informal.096",
+    "hyp": "One bag was wet, so I let it go. I answer 1,800."
+  },
+  {
+    "id": "finance.sms_informal.097",
+    "hyp": "Put that 1,800 in the vaccine money so that we will not forget it."
+  },
+  {
+    "id": "finance.sms_informal.098",
+    "hyp": "We will see at the sector office at noon. Bring your land paper and identity."
+  },
+  {
+    "id": "finance.sms_informal.099",
+    "hyp": "They want both couples. Don't come alone or we'll take a row in vain."
+  },
+  {
+    "id": "finance.sms_informal.100",
+    "hyp": "I will tell Chantal he doesn't go home early."
+  },
+  {
+    "id": "government_policy.notices.001",
+    "hyp": "A public statement: The sector office will be closed on Friday, June 5, due to staff training."
+  },
+  {
+    "id": "government_policy.notices.002",
+    "hyp": "All the people are reminded that the community will be on Saturday of the last month from 8:00am to 11 p.m."
+  },
+  {
+    "id": "government_policy.notices.003",
+    "hyp": "The deadline for declaration and payment of immovable property tax is March 31."
+  },
+  {
+    "id": "government_policy.notices.004",
+    "hyp": "The delay in paying taxes will be followed by penalties and interests."
+  },
+  {
+    "id": "government_policy.notices.005",
+    "hyp": "The rwanda revenue authority informs all taxpayers that the e-tax system will not be available on Sunday from 6:00 a.m. to 12 p.m. because of the maintenance of the system."
+  },
+  {
+    "id": "government_policy.notices.006",
+    "hyp": "Registration in state tests is open to independent candidates."
+  },
+  {
+    "id": "government_policy.notices.007",
+    "hyp": "The National Electoral Commission encourages all citizens who meet the requirements to check their names on the voter’s register."
+  },
+  {
+    "id": "government_policy.notices.008",
+    "hyp": "The election will be completed on April 20."
+  },
+  {
+    "id": "government_policy.notices.009",
+    "hyp": "Road lock: Kigali–Musanze road will be closed to repair between 9:00 p.m. and 5:00 a.m. for two weeks."
+  },
+  {
+    "id": "government_policy.notices.010",
+    "hyp": "Residents of endangered areas are advised to move before the rainy season."
+  },
+  {
+    "id": "government_policy.notices.011",
+    "hyp": "The district invites candidates who meet the requirements to apply for the position of accountant."
+  },
+  {
+    "id": "government_policy.notices.012",
+    "hyp": "Those who wish should send their files through the website to find employees on the internet by September 15."
+  },
+  {
+    "id": "government_policy.notices.013",
+    "hyp": "Candidates selected on the list will not be summoned."
+  },
+  {
+    "id": "government_policy.notices.014",
+    "hyp": "People are warned to avoid fraudulent people who ask for money to find jobs or services."
+  },
+  {
+    "id": "government_policy.notices.015",
+    "hyp": "Government services are provided at the gate that is paid only through legal procedures; never send money to an individual."
+  },
+  {
+    "id": "government_policy.notices.016",
+    "hyp": "Registration to receive identity card for 16-year-olds will begin on Monday next day in all sectors."
+  },
+  {
+    "id": "government_policy.notices.017",
+    "hyp": "The lost identity is replaced at the nearest NIDA office or online through the gate."
+  },
+  {
+    "id": "government_policy.notices.018",
+    "hyp": "Water will be lost in Kicukiro District on Thursday due to pipeline repair."
+  },
+  {
+    "id": "government_policy.notices.019",
+    "hyp": "Electrical users are reminded to buy fire only from retailers with the right."
+  },
+  {
+    "id": "government_policy.notices.020",
+    "hyp": "The general assembly will be held at the cell office to discuss security in the village."
+  },
+  {
+    "id": "government_policy.notices.021",
+    "hyp": "Parents are reminded that the new school session starts on January 12."
+  },
+  {
+    "id": "government_policy.notices.022",
+    "hyp": "School fees must be paid before students go to school."
+  },
+  {
+    "id": "government_policy.notices.023",
+    "hyp": "The census will be conducted from August 16 to 30, and you will be asked to welcome the census porters in your homes."
+  },
+  {
+    "id": "government_policy.notices.024",
+    "hyp": "All motorists must wear a designated helmet and give one to the passenger who is driving."
+  },
+  {
+    "id": "government_policy.notices.025",
+    "hyp": "Domestic and residential waste is prohibited."
+  },
+  {
+    "id": "government_policy.notices.026",
+    "hyp": "The bags were cut in Rwanda."
+  },
+  {
+    "id": "government_policy.notices.027",
+    "hyp": "Building without permission is illegal, and the building can be destroyed."
+  },
+  {
+    "id": "government_policy.notices.028",
+    "hyp": "People are encouraged to register for medical care for the new financial year before June 30."
+  },
+  {
+    "id": "government_policy.notices.029",
+    "hyp": "The President of the Republic will address the people on Tuesday evening."
+  },
+  {
+    "id": "government_policy.notices.030",
+    "hyp": "The government announced three days of national mourning."
+  },
+  {
+    "id": "government_policy.notices.031",
+    "hyp": "The time to remember at the national level of the Genocide against the Tutsi starts on April 7."
+  },
+  {
+    "id": "government_policy.notices.032",
+    "hyp": "State examinations will be posted on the NESA website."
+  },
+  {
+    "id": "government_policy.notices.033",
+    "hyp": "The law ceremony is held every Thursday."
+  },
+  {
+    "id": "government_policy.notices.034",
+    "hyp": "The Ministry of Infrastructure informs the public that a new bus route was launched between Nyabugogo and Kabuga."
+  },
+  {
+    "id": "government_policy.notices.035",
+    "hyp": "Any person who has information about this offence is required to approach the nearest police station or call at 112."
+  },
+  {
+    "id": "government_policy.notices.036",
+    "hyp": "The office will only provide birth certificates on Wednesday morning, as the machines are being made in the rest of the week."
+  },
+  {
+    "id": "government_policy.notices.037",
+    "hyp": "People who don't take their identity are asked to come to the cell office with a receipt."
+  },
+  {
+    "id": "government_policy.notices.038",
+    "hyp": "A group of staff to write the people will be at the office from 8 to 16 May to write for the first time and replace the lost ones."
+  },
+  {
+    "id": "government_policy.notices.039",
+    "hyp": "Make sure that the identity card is lost before applying for another one, so that the lost one is suspended."
+  },
+  {
+    "id": "government_policy.notices.040",
+    "hyp": "The second part of the tax on immovable property must be paid on June 30, and the payment is carried out in the published tax procedures."
+  },
+  {
+    "id": "government_policy.notices.041",
+    "hyp": "If you pay using the wrong tax number, talk to the tax and peace agency who has a message that confirms that you paid before you pay again."
+  },
+  {
+    "id": "government_policy.notices.042",
+    "hyp": "The website will be closed on Saturday from 8 p.m. to Sunday at 6:00 a.m."
+  },
+  {
+    "id": "government_policy.notices.043",
+    "hyp": "The market taxes are paid to the regional custodian or using the code on the market door."
+  },
+  {
+    "id": "government_policy.notices.044",
+    "hyp": "A businessman who fails to pay the market tax by 10th of the month can be moved to the next week."
+  },
+  {
+    "id": "government_policy.notices.045",
+    "hyp": "The District Council will discuss the budget project at the open meeting on May 12th in the district building, starting at 9:00 a.m."
+  },
+  {
+    "id": "government_policy.notices.046",
+    "hyp": "The comments on the budget project can be reviewed at the office of the sector until May 5."
+  },
+  {
+    "id": "government_policy.notices.047",
+    "hyp": "The search for primary school teachers is open, and the application is made online on May 28."
+  },
+  {
+    "id": "government_policy.notices.048",
+    "hyp": "The file submitted to the employee is not received."
+  },
+  {
+    "id": "government_policy.notices.049",
+    "hyp": "The names of the selected candidates will be posted on the website of the district, and no money is required in any category."
+  },
+  {
+    "id": "government_policy.notices.050",
+    "hyp": "No one is a member of the selection committee who is allowed to receive money to put a person on the list of selected people."
+  },
+  {
+    "id": "government_policy.notices.051",
+    "hyp": "Children who are infected with vaccines will usually be given to the cell office on Tuesday from 9:00am to 1:00 p.m."
+  },
+  {
+    "id": "government_policy.notices.052",
+    "hyp": "Let's bring a child's vaccine card and his mother's identity in the process."
+  },
+  {
+    "id": "government_policy.notices.053",
+    "hyp": "The water will be lost on Thursday from 9:00 a.m. to 4 p.m. in the sectors listed on the office, because there is a replacement of the pipeline."
+  },
+  {
+    "id": "government_policy.notices.054",
+    "hyp": "You are asked to take drinking water and cook before it is suspended."
+  },
+  {
+    "id": "government_policy.notices.055",
+    "hyp": "The power stations in the commercial hotel will be suspended on Sunday between 6:00 a.m. and 12 p.m. due to maintenance work."
+  },
+  {
+    "id": "government_policy.notices.056",
+    "hyp": "Large trucks are not allowed to use the road from the sector office to the health center from May 20, while the bridge is being repaired."
+  },
+  {
+    "id": "government_policy.notices.057",
+    "hyp": "Small vehicles can break into the temporary path with signs through a flat cell."
+  },
+  {
+    "id": "government_policy.notices.058",
+    "hyp": "Motorists must reduce the speed of the work and comply with the instructions of the managers."
+  },
+  {
+    "id": "government_policy.notices.059",
+    "hyp": "The collection of waste was transferred to Friday this week because Thursday is a public holiday."
+  },
+  {
+    "id": "government_policy.notices.060",
+    "hyp": "Get home waste at 7:00 a.m., and don't put it on the evening of the day before."
+  },
+  {
+    "id": "government_policy.notices.061",
+    "hyp": "The burning of waste, including plastic, is still prohibited, and the one who saw it informs the cell office."
+  },
+  {
+    "id": "government_policy.notices.062",
+    "hyp": "Bring a dog or keep it at home during the vaccination of rabies on May 18."
+  },
+  {
+    "id": "government_policy.notices.063",
+    "hyp": "A group of pilots will protect the dog free of charge in the areas we will be announced by the village leader."
+  },
+  {
+    "id": "government_policy.notices.064",
+    "hyp": "The registration of voters ends on the date of publication, and is done at the cell office."
+  },
+  {
+    "id": "government_policy.notices.065",
+    "hyp": "Let's bring your identity, and check how your names are written from where they're writing."
+  },
+  {
+    "id": "government_policy.notices.066",
+    "hyp": "Candidates' files are received at the district office during working hours, and incomplete files are returned."
+  },
+  {
+    "id": "government_policy.notices.067",
+    "hyp": "The advertising billboards are only allowed to be placed in a district designated by the district."
+  },
+  {
+    "id": "government_policy.notices.068",
+    "hyp": "The votes must stop at the time determined by the region, as well as during the campaign."
+  },
+  {
+    "id": "government_policy.notices.069",
+    "hyp": "Candidates in the sector conduct public examinations at the school's written receipt."
+  },
+  {
+    "id": "government_policy.notices.070",
+    "hyp": "The gates for the place where the exam is conducted are opened at 7 a.m., and the candidate who is late follows the test rules."
+  },
+  {
+    "id": "government_policy.notices.071",
+    "hyp": "The registration of marriage will not be done on the days that employees will be in the movable court."
+  },
+  {
+    "id": "government_policy.notices.072",
+    "hyp": "Those who had plans on June 14 will arrive on June 21 an hour, and they don't need to ask for another plan again."
+  },
+  {
+    "id": "government_policy.notices.073",
+    "hyp": "Providing land documents to the villages mentioned in a statement will begin on Monday, and landowners will bring identity."
+  },
+  {
+    "id": "government_policy.notices.074",
+    "hyp": "A person who comes to take another person's document brings a written authorization signed by a copy of the land owner's identity."
+  },
+  {
+    "id": "government_policy.notices.075",
+    "hyp": "The district's land office receives boundary issues on Monday of each month."
+  },
+  {
+    "id": "government_policy.notices.076",
+    "hyp": "Both neighbors should be found, and everyone brings all the papers he has."
+  },
+  {
+    "id": "government_policy.notices.077",
+    "hyp": "The application for a building permit has already been issued will be decided upon in writing on the receipt."
+  },
+  {
+    "id": "government_policy.notices.078",
+    "hyp": "The work starts without a license that can be suspended by the supervisor."
+  },
+  {
+    "id": "government_policy.notices.079",
+    "hyp": "The construction service provider will not receive new construction files on Friday afternoon due to training."
+  },
+  {
+    "id": "government_policy.notices.080",
+    "hyp": "The reservations for the study are published on the board of the district and its website, and the application forms are available at the sector office."
+  },
+  {
+    "id": "government_policy.notices.081",
+    "hyp": "The date he wrote on the statement of the scholarship is the deadline, and the other date would be distributed on social media."
+  },
+  {
+    "id": "government_policy.notices.082",
+    "hyp": "The market to provide school chairs is on the public market, and the price will not be opened."
+  },
+  {
+    "id": "government_policy.notices.083",
+    "hyp": "The opening of bids will be held in public in the district building on the hour written in the procurement notice."
+  },
+  {
+    "id": "government_policy.notices.084",
+    "hyp": "Residents of cells working on the river should move livestock and put it in the top of the area tonight because the water is rising."
+  },
+  {
+    "id": "government_policy.notices.085",
+    "hyp": "The school will be used as a temporary refuge if the river is to the extent determined by the disaster prevention team."
+  },
+  {
+    "id": "government_policy.notices.086",
+    "hyp": "Listen to the announcements on the sound, and do not expect to be called on the phone if you are already in the area that has been shown to be dangerous."
+  },
+  {
+    "id": "government_policy.notices.087",
+    "hyp": "The memory journey in this sector will cause the movement to stop as an hour, and the plan was posted at the office of the cells."
+  },
+  {
+    "id": "government_policy.notices.088",
+    "hyp": "Drivers must follow the directions given to them by the police and do not enter the closed section."
+  },
+  {
+    "id": "government_policy.notices.089",
+    "hyp": "The community of this month will focus on deletion and cleaning of the fish on the main road, and the people should carry a shed or a sickle."
+  },
+  {
+    "id": "government_policy.notices.090",
+    "hyp": "The head of the village writes to the participants, and the citizen who can't come for a reasonable reason informs the leader ahead of time."
+  },
+  {
+    "id": "government_policy.notices.091",
+    "hyp": "Goats are required to bring children under the age of five to be tested at a health center on Friday morning."
+  },
+  {
+    "id": "government_policy.notices.092",
+    "hyp": "Measuring is free, and children should bring a growth card."
+  },
+  {
+    "id": "government_policy.notices.093",
+    "hyp": "A meeting to explain the new water costs will be held at the cell office on Monday at 4 p.m."
+  },
+  {
+    "id": "government_policy.notices.094",
+    "hyp": "The prices have already been set up by a decision, and the meeting is only intended to explain it."
+  },
+  {
+    "id": "government_policy.notices.095",
+    "hyp": "The documents summons people in the movable court are issued by the village leader, and the recipient must sign that he/she has received them."
+  },
+  {
+    "id": "government_policy.notices.096",
+    "hyp": "A person who cannot attend a case must inform the court registrar of the hearing before the commencement of the hearing."
+  },
+  {
+    "id": "government_policy.notices.097",
+    "hyp": "Issues related to services may be submitted to the district where they call on the number written on this announcement."
+  },
+  {
+    "id": "government_policy.notices.098",
+    "hyp": "During the census, the office will be closed at six o'clock in the evening, and the census porters will be wearing a map."
+  },
+  {
+    "id": "government_policy.notices.099",
+    "hyp": "Any person who pretends to be a census toilet and asks for money to be informed to the police at 112."
+  },
+  {
+    "id": "government_policy.notices.100",
+    "hyp": "The announcement replaces that May 2 had the same theme, and the dates above should be followed."
+  },
+  {
+    "id": "government_policy.legal_admin.001",
+    "hyp": "This agreement is made between the seller and the buyer on the date below."
+  },
+  {
+    "id": "government_policy.legal_admin.002",
+    "hyp": "The client will pay the rent not later than the fifth day of each month."
+  },
+  {
+    "id": "government_policy.legal_admin.003",
+    "hyp": "Each party may terminate this contract by giving a thirty-day notice in writing."
+  },
+  {
+    "id": "government_policy.legal_admin.004",
+    "hyp": "All disputes that will arise in this agreement shall be settled amicably; otherwise, they shall be referred to the competent court."
+  },
+  {
+    "id": "government_policy.legal_admin.005",
+    "hyp": "The employee has the right to eighteen days of annual leave."
+  },
+  {
+    "id": "government_policy.legal_admin.006",
+    "hyp": "The probation period cannot exceed six months."
+  },
+  {
+    "id": "government_policy.legal_admin.007",
+    "hyp": "Everyone has the right to own, individually or in collaboration with others."
+  },
+  {
+    "id": "government_policy.legal_admin.008",
+    "hyp": "The land owner must register the land in the competent authority."
+  },
+  {
+    "id": "government_policy.legal_admin.009",
+    "hyp": "Any person who destroys another person is required to repair it."
+  },
+  {
+    "id": "government_policy.legal_admin.010",
+    "hyp": "This law comes into force on the date of its publication in the official gazette of the Republic of Rwanda."
+  },
+  {
+    "id": "government_policy.legal_admin.011",
+    "hyp": "All prior legal provisions contrary to this law are hereby repealed."
+  },
+  {
+    "id": "government_policy.legal_admin.012",
+    "hyp": "Any person convicted of corruption shall be liable to imprisonment for a term of not less than five years and not more than seven years."
+  },
+  {
+    "id": "government_policy.legal_admin.013",
+    "hyp": "The applicant must issue a certificate of residence issued by the Secretary of the cell."
+  },
+  {
+    "id": "government_policy.legal_admin.014",
+    "hyp": "A document authorizing another person must be signed before the notary."
+  },
+  {
+    "id": "government_policy.legal_admin.015",
+    "hyp": "A copy of the case will be given to both parties."
+  },
+  {
+    "id": "government_policy.legal_admin.016",
+    "hyp": "The appeal must be filed within thirty days from the date of pronouncement of the judgement."
+  },
+  {
+    "id": "government_policy.legal_admin.017",
+    "hyp": "The mediation committees are responsible for mediation and conflict resolution at the cell and sector level."
+  },
+  {
+    "id": "government_policy.legal_admin.018",
+    "hyp": "Heritage will be distributed equally to all children, without sexual discrimination."
+  },
+  {
+    "id": "government_policy.legal_admin.019",
+    "hyp": "Couples will manage the property of the family."
+  },
+  {
+    "id": "government_policy.legal_admin.020",
+    "hyp": "A child born outside the marriage has the same rights as a child born in marriage."
+  },
+  {
+    "id": "government_policy.legal_admin.021",
+    "hyp": "The minutes of the meeting must be signed by the chairperson of the meeting and its secretary."
+  },
+  {
+    "id": "government_policy.legal_admin.022",
+    "hyp": "The company will keep accounting records for at least ten years."
+  },
+  {
+    "id": "government_policy.legal_admin.023",
+    "hyp": "The average age of work is sixteen years."
+  },
+  {
+    "id": "government_policy.legal_admin.024",
+    "hyp": "Personal information will be processed in accordance with the law, in a fair and transparent manner."
+  },
+  {
+    "id": "government_policy.legal_admin.025",
+    "hyp": "In the above, you asked for a letter on May 3."
+  },
+  {
+    "id": "government_policy.legal_admin.026",
+    "hyp": "I'm writing to you for a certificate that shows where I live to get an account in the bank."
+  },
+  {
+    "id": "government_policy.legal_admin.027",
+    "hyp": "Your request has been reviewed and opened."
+  },
+  {
+    "id": "government_policy.legal_admin.028",
+    "hyp": "We are sorry to let you know that your application doesn't meet the requirements."
+  },
+  {
+    "id": "government_policy.legal_admin.029",
+    "hyp": "It was held in Kigali on 20 October."
+  },
+  {
+    "id": "government_policy.legal_admin.030",
+    "hyp": "Sector Executive Secretary"
+  },
+  {
+    "id": "government_policy.legal_admin.031",
+    "hyp": "The agreement is written in English, and a copy of Kinyarwanda has the same value when both sides signed for both copies."
+  },
+  {
+    "id": "government_policy.legal_admin.032",
+    "hyp": "The purchase is paid in the categories provided for in the schedule, and delay to pay the part that is more likely to sell the right to give a notice provided for by this deal."
+  },
+  {
+    "id": "government_policy.legal_admin.033",
+    "hyp": "The right to be the owner of the product is transferred to the buyer once the total price is paid and the product has already been delivered."
+  },
+  {
+    "id": "government_policy.legal_admin.034",
+    "hyp": "The seller ensures that the product does not have any debt that would interfere with the sale."
+  },
+  {
+    "id": "government_policy.legal_admin.035",
+    "hyp": "If the damaged goods are not handed over to the buyer, the seller informs the buyer immediately, and both parties agree whether they are replaced or if the deal is suspended."
+  },
+  {
+    "id": "government_policy.legal_admin.036",
+    "hyp": "The initial funds are deducted from the total cost, and retained or reimbursed only in accordance with the provisions of this agreement."
+  },
+  {
+    "id": "government_policy.legal_admin.037",
+    "hyp": "The modification of the provisions of this agreement is valid only if both parties are concerned."
+  },
+  {
+    "id": "government_policy.legal_admin.038",
+    "hyp": "The remaining responsibilities apply to the heirs of each side."
+  },
+  {
+    "id": "government_policy.legal_admin.039",
+    "hyp": "The combination of these agreements is given in hand and signed, or sent to the address that each party has given."
+  },
+  {
+    "id": "government_policy.legal_admin.040",
+    "hyp": "The ordinary message on the phone is not considered as a formal notice unless this agreement provides for it to be accepted."
+  },
+  {
+    "id": "government_policy.legal_admin.041",
+    "hyp": "The pilot uses a house as a family home and does not rent another without a written permission from the owner."
+  },
+  {
+    "id": "government_policy.legal_admin.042",
+    "hyp": "The pilot reports the damage within seven days, and the owner of the house repaired the damage that was not caused by the pilot's misuse."
+  },
+  {
+    "id": "government_policy.legal_admin.043",
+    "hyp": "The owner of the house enters the repair when it is agreed with the pilot, except in emergencies such as when the water channel comes from."
+  },
+  {
+    "id": "government_policy.legal_admin.044",
+    "hyp": "At the end of the rent, the widow returns the keys and leaves the house as it was starting, except for normal aging."
+  },
+  {
+    "id": "government_policy.legal_admin.045",
+    "hyp": "The list of the first day of the house shows what it was."
+  },
+  {
+    "id": "government_policy.legal_admin.046",
+    "hyp": "The renewal of rent follows the period of issuance of a notice in this agreement and the rules governing the rent of residential houses."
+  },
+  {
+    "id": "government_policy.legal_admin.047",
+    "hyp": "The receipt is issued for each payment of rent, and the mobile money message is considered as a receipt when it shows the month it is paid."
+  },
+  {
+    "id": "government_policy.legal_admin.048",
+    "hyp": "The salary is paid at the end of the month on the account of the employee in writing."
+  },
+  {
+    "id": "government_policy.legal_admin.049",
+    "hyp": "The deductions from the salary are limited to legal recognition and the benefits of the employee in writing."
+  },
+  {
+    "id": "government_policy.legal_admin.050",
+    "hyp": "The employee is given a document explaining the responsibilities of the job and where he will work before the first day of work."
+  },
+  {
+    "id": "government_policy.legal_admin.051",
+    "hyp": "Working hours are determined in the code of conduct of the company, and overtime hours are agreed upon in advance except in emergency."
+  },
+  {
+    "id": "government_policy.legal_admin.052",
+    "hyp": "A sick leave is granted based on a medical certificate when the company's law requires it."
+  },
+  {
+    "id": "government_policy.legal_admin.053",
+    "hyp": "The annual leave is required first, and the user can determine the dates when the work is asked, after talking about it with the employee."
+  },
+  {
+    "id": "government_policy.legal_admin.054",
+    "hyp": "Each party may terminate this employment contract on the basis of legal reasons and give a notice provided for by the labor law for this type of contract."
+  },
+  {
+    "id": "government_policy.legal_admin.055",
+    "hyp": "The dismissal without notice is limited to the reasons provided for by the labor law, and the employer writes in the document."
+  },
+  {
+    "id": "government_policy.legal_admin.056",
+    "hyp": "At the end of the work, the employee responds to the equipment, the cards that characterize the employees, and the user's documents."
+  },
+  {
+    "id": "government_policy.legal_admin.057",
+    "hyp": "The employer gives a job certificate indicating the date the employee worked and his or her position."
+  },
+  {
+    "id": "government_policy.legal_admin.058",
+    "hyp": "The probation period report is written at the end of the period, and the employee can comment on it."
+  },
+  {
+    "id": "government_policy.legal_admin.059",
+    "hyp": "The work rules are placed in a place where employees can read it, and a new law is explained before it comes into force."
+  },
+  {
+    "id": "government_policy.legal_admin.060",
+    "hyp": "A representative of employees is given the opportunity to perform duties assigned to him or her by the labor code."
+  },
+  {
+    "id": "government_policy.legal_admin.061",
+    "hyp": "An accident in the workplace is recorded in the appropriate register on that day and reported to the insurer within the period provided for by the contract."
+  },
+  {
+    "id": "government_policy.legal_admin.062",
+    "hyp": "The employee follows safety and hygiene instructions at work, and the user provides the protective equipment required by the job."
+  },
+  {
+    "id": "government_policy.legal_admin.063",
+    "hyp": "The employer does not pay the employee's salary the amount of equipment needed for the workplace."
+  },
+  {
+    "id": "government_policy.legal_admin.064",
+    "hyp": "This document gives the power to the person mentioned to make a decision and sign a receipt, and does not give you the right to sell any property."
+  },
+  {
+    "id": "government_policy.legal_admin.065",
+    "hyp": "It ends on the date he wrote here, or before if the issuer stops it in writing."
+  },
+  {
+    "id": "government_policy.legal_admin.066",
+    "hyp": "The suspension shall come into force upon the receipt of the file by the office."
+  },
+  {
+    "id": "government_policy.legal_admin.067",
+    "hyp": "The applicant confirms that the documents accompanying the application are alive and true, while the fictional documents will lead to the rejection and legal proceedings."
+  },
+  {
+    "id": "government_policy.legal_admin.068",
+    "hyp": "The incomplete file is not returned without a written document indicating the deficiency."
+  },
+  {
+    "id": "government_policy.legal_admin.069",
+    "hyp": "The applicant is given the days written on the document to fill out the file that is not closed."
+  },
+  {
+    "id": "government_policy.legal_admin.070",
+    "hyp": "The decision to refuse indicates the reasons and the office may be required to review the decision."
+  },
+  {
+    "id": "government_policy.legal_admin.071",
+    "hyp": "The time limit for the application for review is counted from the date the applicant was notified of the decision."
+  },
+  {
+    "id": "government_policy.legal_admin.072",
+    "hyp": "The appeal to the court is filed within the period provided for by such a type of decision, and this review does not replace the appeal unless the law provides."
+  },
+  {
+    "id": "government_policy.legal_admin.073",
+    "hyp": "In front of the mediation committee, the parties personally or by the representative of their choice, and the committee wrote the decisions from which they came from."
+  },
+  {
+    "id": "government_policy.legal_admin.074",
+    "hyp": "A compromise is written in the language that parties understand, and each party is given a copy."
+  },
+  {
+    "id": "government_policy.legal_admin.075",
+    "hyp": "In case there is no consensus, the committee issues a written decision indicating the office where the complaint may be referred to the following."
+  },
+  {
+    "id": "government_policy.legal_admin.076",
+    "hyp": "The land referred to in this agreement is a place with a unique number of land that is written here, and the seller confirms that both parties visited and carried the plot."
+  },
+  {
+    "id": "government_policy.legal_admin.077",
+    "hyp": "The seller will go with the buyer to the land office within fourteen days for the transfer of the land to be registered."
+  },
+  {
+    "id": "government_policy.legal_admin.078",
+    "hyp": "The party referred to in this contract pays the registration fee."
+  },
+  {
+    "id": "government_policy.legal_admin.079",
+    "hyp": "The spouse who has the right to the land signs this contract, and the notary does not receive the sale without the signature."
+  },
+  {
+    "id": "government_policy.legal_admin.080",
+    "hyp": "The notary reads to the public before anyone signs, and each party may first ask for an explanation."
+  },
+  {
+    "id": "government_policy.legal_admin.081",
+    "hyp": "The minutes of the general assembly of the cooperative indicate the number of members present and if the quorum was enough for the resolution to be approved."
+  },
+  {
+    "id": "government_policy.legal_admin.082",
+    "hyp": "The decision is valid if it was on the agenda sent to the members, or if each member of the organization agrees to be added."
+  },
+  {
+    "id": "government_policy.legal_admin.083",
+    "hyp": "The president and the secretary sign the minutes, and the member may request that it be corrected in the next meeting."
+  },
+  {
+    "id": "government_policy.legal_admin.084",
+    "hyp": "A cooperative keeps a register of members, its funds and agreements within the period provided for by its laws."
+  },
+  {
+    "id": "government_policy.legal_admin.085",
+    "hyp": "A member who resigns is entitled to a share provided for by the law, after being removed from all the debts he or she was in the cooperative."
+  },
+  {
+    "id": "government_policy.legal_admin.086",
+    "hyp": "The company sets up an accountant and shows the annual numbers as provided for by the company's contract."
+  },
+  {
+    "id": "government_policy.legal_admin.087",
+    "hyp": "A partner who wishes to resign gives a notice provided for by the company's contract and does not take the product as a consideration for what he or she should be given."
+  },
+  {
+    "id": "government_policy.legal_admin.088",
+    "hyp": "The inventory of heritage features known assets and liabilities on the day of their operation, and the item that was not found can be added to the time it was found."
+  },
+  {
+    "id": "government_policy.legal_admin.089",
+    "hyp": "The heirs sign on the census or write down where they did not agree with the file that was not closed."
+  },
+  {
+    "id": "government_policy.legal_admin.090",
+    "hyp": "A legacy below the age of majority is represented by a person determined by the law, and the person will give him a report of the property that has reached the age of majority."
+  },
+  {
+    "id": "government_policy.legal_admin.091",
+    "hyp": "A child's education without parents is registered at the sector office in accordance with the requirements of the civil status."
+  },
+  {
+    "id": "government_policy.legal_admin.092",
+    "hyp": "The change of names in civil registers requires a court order or administrative decision."
+  },
+  {
+    "id": "government_policy.legal_admin.093",
+    "hyp": "The civil registrar gives a copy of the documents to the concerned person, or a person who brings a license to do so."
+  },
+  {
+    "id": "government_policy.legal_admin.094",
+    "hyp": "Employees do not read the information from the civil registers of a person who calls on the phone without showing who he or she is."
+  },
+  {
+    "id": "government_policy.legal_admin.095",
+    "hyp": "The employer who receives a medical certificate keeps it in the employee's file and does not discuss the sickness written by his or her colleagues who do not need it in their work."
+  },
+  {
+    "id": "government_policy.legal_admin.096",
+    "hyp": "The statement on this form shows the level of the information and why it is collected."
+  },
+  {
+    "id": "government_policy.legal_admin.097",
+    "hyp": "You can ask that level to correct the wrong information, and ask you when the file will be stored."
+  },
+  {
+    "id": "government_policy.legal_admin.098",
+    "hyp": "The file contains documents that identify people that are kept in a closed place, and copies that are no longer needed are destroyed instead of being thrown into the waste on the dirt."
+  },
+  {
+    "id": "government_policy.legal_admin.099",
+    "hyp": "The submission of the court record is dated, place, and names of the receiver."
+  },
+  {
+    "id": "government_policy.legal_admin.100",
+    "hyp": "If the person is not available, the person in charge of issuance of a document follows the procedures provided for by the court law and shows what was done."
+  },
+  {
+    "id": "government_policy.policy.001",
+    "hyp": "The national budget is submitted to the Parliament and announced so that the people can see how the state's resources are distributed."
+  },
+  {
+    "id": "government_policy.policy.002",
+    "hyp": "Taxes collected by the Internal Revenue Agency help provide public services such as schools, roads and health centers."
+  },
+  {
+    "id": "government_policy.policy.003",
+    "hyp": "A citizen can ask for information stored by a public sector, in the limits provided for by the information law."
+  },
+  {
+    "id": "government_policy.policy.004",
+    "hyp": "Public servants must introduce their assets as they are provided for and should not use public duties in their own interests."
+  },
+  {
+    "id": "government_policy.policy.005",
+    "hyp": "A person who discloses information on corruption without prejudice to a bad interest must be protected from being elected."
+  },
+  {
+    "id": "government_policy.policy.006",
+    "hyp": "The service provided at the gate is only accepted on a public level when the money is paid through the process announced on the service."
+  },
+  {
+    "id": "government_policy.policy.007",
+    "hyp": "The local administration consists of provinces, districts, sectors, cells and villages."
+  },
+  {
+    "id": "government_policy.policy.008",
+    "hyp": "The District Council approves the district development plan and oversees its implementation."
+  },
+  {
+    "id": "government_policy.policy.009",
+    "hyp": "People participate in the community, a public interest activity that is held every Saturday of the month."
+  },
+  {
+    "id": "government_policy.policy.010",
+    "hyp": "Goats are categorized into the categories of social support to meet the needs of the homes."
+  },
+  {
+    "id": "government_policy.policy.011",
+    "hyp": "Mutuelle de Santé is a community-based health insurance scheme used to pay medical care in public health centers and clinics."
+  },
+  {
+    "id": "government_policy.policy.012",
+    "hyp": "The transfer of land only completes the new land owner after it has been registered in the land registers."
+  },
+  {
+    "id": "government_policy.policy.013",
+    "hyp": "A large project must first be considered for the impact that can have on the land, water and the people of the area before it is accepted."
+  },
+  {
+    "id": "government_policy.policy.014",
+    "hyp": "Only single-use plastic bags are prohibited, and traders must cover goods in licensed equipment."
+  },
+  {
+    "id": "government_policy.policy.015",
+    "hyp": "Public laws and regulations are published in the Official Gazette."
+  },
+  {
+    "id": "government_policy.policy.016",
+    "hyp": "The Parliament first studied and discussed the bill before it was approved and published."
+  },
+  {
+    "id": "government_policy.policy.017",
+    "hyp": "The decentralization plan puts daily services at the district, sector and cell levels."
+  },
+  {
+    "id": "government_policy.policy.018",
+    "hyp": "Over-the-counter public procurement must be published, and the bid is open to bidders who meet the requirements."
+  },
+  {
+    "id": "government_policy.policy.019",
+    "hyp": "A bidder who is not satisfied with the decision taken on the market may file a complaint within a legal period."
+  },
+  {
+    "id": "government_policy.policy.020",
+    "hyp": "Social protection programs specialize in low-income households."
+  },
+  {
+    "id": "government_policy.policy.021",
+    "hyp": "In the Girinka program, a home that meets the requirements can be given to cows and should take care of them in accordance with the prescribed instructions."
+  },
+  {
+    "id": "government_policy.policy.022",
+    "hyp": "The national identity is provided by the National Institute, and it is needed to get a lot of public services."
+  },
+  {
+    "id": "government_policy.policy.023",
+    "hyp": "The marriage, marriage and death are recorded at the sector office within the period provided for by the law for each activity."
+  },
+  {
+    "id": "government_policy.policy.024",
+    "hyp": "National development strategies establish economic goals, create jobs and decentralize basic services."
+  },
+  {
+    "id": "government_policy.policy.025",
+    "hyp": "Women and men have equal rights in education, work and public health."
+  },
+  {
+    "id": "government_policy.policy.026",
+    "hyp": "The public sector must provide its services without discrimination based on origin, religion, sex or disability."
+  },
+  {
+    "id": "government_policy.policy.027",
+    "hyp": "Personal information collected by the public sector can only be used for the purpose collected."
+  },
+  {
+    "id": "government_policy.policy.028",
+    "hyp": "A complaint related to public service can be filed at the level of service or through the line announced on the gate."
+  },
+  {
+    "id": "government_policy.policy.029",
+    "hyp": "When leaders offer a flood alarm or landslides, the people should follow the instructions that ask them to move."
+  },
+  {
+    "id": "government_policy.policy.030",
+    "hyp": "Each entity has a budget to submit its annual plan on the date determined by the Ministry of Finance and Economic Planning."
+  },
+  {
+    "id": "government_policy.policy.031",
+    "hyp": "Poetry is a performance contract where the public sector shows the results and activities that will be achieved in the same year."
+  },
+  {
+    "id": "government_policy.policy.032",
+    "hyp": "The regulations come into force on the date of their planning or, if they do not plan, on the day of their publication in the Official Gazette."
+  },
+  {
+    "id": "government_policy.policy.033",
+    "hyp": "Each public entity publishes the service delivery regulations indicating each service, required documents, fees, and the end of the service."
+  },
+  {
+    "id": "government_policy.policy.034",
+    "hyp": "If the service is delayed in accordance with the period specified in the regulations, the applicant has the right to be given explanations and, where the regulations provide, file a complaint."
+  },
+  {
+    "id": "government_policy.policy.035",
+    "hyp": "Fees paid are fixed in published prices, and the receipt is issued for each payment."
+  },
+  {
+    "id": "government_policy.policy.036",
+    "hyp": "Employees do not require unauthorized funds to speed up the file, and the applicant informs it through the line provided for in those instructions."
+  },
+  {
+    "id": "government_policy.policy.037",
+    "hyp": "The joint service provider coordinates related services to ensure that such as registration of a newborn child is not required to go to many different offices."
+  },
+  {
+    "id": "government_policy.policy.038",
+    "hyp": "A person who cannot fill out an online form can be helped at the sector office."
+  },
+  {
+    "id": "government_policy.policy.039",
+    "hyp": "Help to fill out the online form at the sector office is free, and the employee does not keep the password of the citizen."
+  },
+  {
+    "id": "government_policy.policy.040",
+    "hyp": "All public documents are published in a manner that can be read by the ordinary phone."
+  },
+  {
+    "id": "government_policy.policy.041",
+    "hyp": "Once the law is published, it is defined in a simple statement, but that definition does not replace the text of the law in the Official Gazette."
+  },
+  {
+    "id": "government_policy.policy.042",
+    "hyp": "The meeting on a political project is announced ahead of time, and opinions are given not later than the deadline."
+  },
+  {
+    "id": "government_policy.policy.043",
+    "hyp": "The formal policy summarizes the key concepts that have been adopted."
+  },
+  {
+    "id": "government_policy.policy.044",
+    "hyp": "The annual plans show how the activities of the sector help to achieve the goals of the country's development."
+  },
+  {
+    "id": "government_policy.policy.045",
+    "hyp": "The performance contract is signed at the beginning of the year and evaluated at the end of the year based on the goals achieved, not only on the activities made."
+  },
+  {
+    "id": "government_policy.policy.046",
+    "hyp": "The level that does not meet the objectives of the organization indicates the reasons for the incident and refers to the corrective measures."
+  },
+  {
+    "id": "government_policy.policy.047",
+    "hyp": "The auditor General's report is published, and each level has been mentioned and shows how it will correct the findings."
+  },
+  {
+    "id": "government_policy.policy.048",
+    "hyp": "The meeting has been discussed since the previous year as a special one by the management of the office."
+  },
+  {
+    "id": "government_policy.policy.049",
+    "hyp": "Public funds are used for the purpose approved in the budget, and budget transfers between lines follow the instructions of the Ministry of Finance and Economic Planning."
+  },
+  {
+    "id": "government_policy.policy.050",
+    "hyp": "The chief budget manager is responsible for the management and audit of the financial system."
+  },
+  {
+    "id": "government_policy.policy.051",
+    "hyp": "Public procurement plans are announced to allow bidders to know what the procuring entity is planning to buy."
+  },
+  {
+    "id": "government_policy.policy.052",
+    "hyp": "The purchase is not only used in times that are allowed by public procurement laws, and the reason for it is recorded in the file."
+  },
+  {
+    "id": "government_policy.policy.053",
+    "hyp": "The bids are evaluated on the basis of the criteria in the tender document, and no new standards are added to the bidders after they are opened."
+  },
+  {
+    "id": "government_policy.policy.054",
+    "hyp": "A member of the blood related procurement committee or financial interests and the bidder withdraws from the evaluation of the tender."
+  },
+  {
+    "id": "government_policy.policy.055",
+    "hyp": "The government agreement is prohibited from corruption, and the fact that it has been violated can lead to the termination of the deal."
+  },
+  {
+    "id": "government_policy.policy.056",
+    "hyp": "For a large market, a tender company may be required to identify the true owners in accordance with the laws governing the tender."
+  },
+  {
+    "id": "government_policy.policy.057",
+    "hyp": "The taxes and taxes collected by the region are included in the district budget and notified to the Council."
+  },
+  {
+    "id": "government_policy.policy.058",
+    "hyp": "The funds collected at the cell or sector level are submitted and recorded in the financial instructions, and they are not kept in their hands for more than the time they agree with them."
+  },
+  {
+    "id": "government_policy.policy.059",
+    "hyp": "The council is given a quarterly report on how the budget was implemented and can ask the executive committee about its problems."
+  },
+  {
+    "id": "government_policy.policy.060",
+    "hyp": "The public may attend the meetings of the Council that have been announced to be open, and the minutes of the meetings are posted."
+  },
+  {
+    "id": "government_policy.policy.061",
+    "hyp": "The closed meeting is limited to issues that the law allows for imprisonment, such as the issue of ethics and discipline."
+  },
+  {
+    "id": "government_policy.policy.062",
+    "hyp": "The village leader writes a decision looking at the whole village, and the citizen can ask to look at the decision you have in line with the general responsibilities of the people."
+  },
+  {
+    "id": "government_policy.policy.063",
+    "hyp": "The beneficiaries of social support are read to the public or released so that the home was set up to file a complaint with the list that was not fully approved."
+  },
+  {
+    "id": "government_policy.policy.064",
+    "hyp": "The complaint is decided on the basis of the measurements announced on the program."
+  },
+  {
+    "id": "government_policy.policy.065",
+    "hyp": "The category of home life is new when its lifestyle changes, in accordance with the legal framework of the local authorities."
+  },
+  {
+    "id": "government_policy.policy.066",
+    "hyp": "A home is classified by the place where it can file a complaint if it gets that class wrong."
+  },
+  {
+    "id": "government_policy.policy.067",
+    "hyp": "The programs are based on the categories that use the latest approved phase."
+  },
+  {
+    "id": "government_policy.policy.068",
+    "hyp": "Persons with disabilities are accessed by public services through building and providing designated services, including access to the line when the regulations are provided."
+  },
+  {
+    "id": "government_policy.policy.069",
+    "hyp": "Where documents are available, information provided in a way that can be used by a blind or hearing impaired person, if the office was informed before."
+  },
+  {
+    "id": "government_policy.policy.070",
+    "hyp": "The definition of sign language in the general meeting is prepared when the organizers are informed in writing of the meeting."
+  },
+  {
+    "id": "government_policy.policy.071",
+    "hyp": "Sexual violence is considered to be a crime that is punishable by the law and requires immediate assistance, so the victim is informed in the investigation and medical sectors without the first request for reconciliation."
+  },
+  {
+    "id": "government_policy.policy.072",
+    "hyp": "A public servant who receives a similar complaint still writes and sends it to that day in the district."
+  },
+  {
+    "id": "government_policy.policy.073",
+    "hyp": "Services provided in this regard do not charge the victim of unauthorized funds."
+  },
+  {
+    "id": "government_policy.policy.074",
+    "hyp": "Criminal proceedings, including the submission of a file from the police in the public prosecution, are defined in a language that is understandable to the victim."
+  },
+  {
+    "id": "government_policy.policy.075",
+    "hyp": "The provisional detention remains under the law, and the family is informed of the person's detention."
+  },
+  {
+    "id": "government_policy.policy.076",
+    "hyp": "Legal assistance is provided to those who meet the requirements announced, and the application is issued at the office referred to in the legal aid notice."
+  },
+  {
+    "id": "government_policy.policy.077",
+    "hyp": "Decisions of courts for public interest are available in accordance with laws of the judiciary governing their publication."
+  },
+  {
+    "id": "government_policy.policy.078",
+    "hyp": "A compromise through a combination is encouraged in civil cases that allows it to be addressed in that way, and the conciliation is voluntary."
+  },
+  {
+    "id": "government_policy.policy.079",
+    "hyp": "A person suspended by the police may ask why he is suspended."
+  },
+  {
+    "id": "government_policy.policy.080",
+    "hyp": "The police's disciplinary action is filed in the disciplinary and professional department referred to in the police statement, and the filing of the complaint does not require money."
+  },
+  {
+    "id": "government_policy.policy.081",
+    "hyp": "The security council of the population may identify the problems of the place where they live, but it does not replace the investigation by the competent authorities for the crime."
+  },
+  {
+    "id": "government_policy.policy.082",
+    "hyp": "The environmental conservation license isimwa or issued on specific instructions if the evaluation proves that there are risks that cannot be adequately reduced."
+  },
+  {
+    "id": "government_policy.policy.083",
+    "hyp": "The population may provide opinion on the environmental impact assessment within the period stated in the notice."
+  },
+  {
+    "id": "government_policy.policy.084",
+    "hyp": "A protected swamp or forest shall not be granted to a person to include a house on the basis of an illegal primary agreement."
+  },
+  {
+    "id": "government_policy.policy.085",
+    "hyp": "Regional programs to tackle climate change include water pipes, planting trees and calming people away from popular floods."
+  },
+  {
+    "id": "government_policy.policy.086",
+    "hyp": "The new settlement is not allowed in the area identified by the disaster agency that it has caused serious risks, and the existing households are informed of the transfer plan."
+  },
+  {
+    "id": "government_policy.policy.087",
+    "hyp": "When the assistance is provided, it is explained in writing, including what the home will be given and what it is required to do."
+  },
+  {
+    "id": "government_policy.policy.088",
+    "hyp": "A farmer who is a partner or insurance money is informed of the requirements that he or she does not meet."
+  },
+  {
+    "id": "government_policy.policy.089",
+    "hyp": "Supplements are used as support provided through licensed retailers and in a system designated by the ministry, and a retailer above the prescribed price may be removed from the list."
+  },
+  {
+    "id": "government_policy.policy.090",
+    "hyp": "The advice is given by a public servant in charge of agriculture and livestock is free, and the employee does not sell the inputs he is responsible for explaining to the people."
+  },
+  {
+    "id": "government_policy.policy.091",
+    "hyp": "The plan to provide young people with jobs that announce those who are allowed to ask for, how they are selected, and the training or the money given to the participants."
+  },
+  {
+    "id": "government_policy.policy.092",
+    "hyp": "The training fees are paid on official days, and those who come to work are registered."
+  },
+  {
+    "id": "government_policy.policy.093",
+    "hyp": "Public service positions are published, and working on a temporary post that is more than the legal period of public service is permanently suspended or suspended."
+  },
+  {
+    "id": "government_policy.policy.094",
+    "hyp": "The promotion is based on the results of the job and the degree required by that position."
+  },
+  {
+    "id": "government_policy.policy.095",
+    "hyp": "The job outside the public service is announced when the law requires it, and the work that violates public service is not allowed."
+  },
+  {
+    "id": "government_policy.policy.096",
+    "hyp": "The work trip is first authorized, and the travel costs are required using receipts and prices provided for by financial regulations."
+  },
+  {
+    "id": "government_policy.policy.097",
+    "hyp": "Government vehicles and government oil products are intended for work, while individual travel is recorded and paid for the instructions."
+  },
+  {
+    "id": "government_policy.policy.098",
+    "hyp": "Decisions, contracts and financial documents are kept within the period provided for by the law governing the archives, and they are not destroyed because the office has been relocated."
+  },
+  {
+    "id": "government_policy.policy.099",
+    "hyp": "The request for information is returned within the period provided for by the law governing the provision of information, and when it is rejected, the article of the law is based on it."
+  },
+  {
+    "id": "government_policy.policy.100",
+    "hyp": "When the information is already published, the response indicates where the document can be found."
+  }
+]

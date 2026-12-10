@@ -55,39 +55,72 @@ python score.py score --hyp hypotheses/opus-mt-rw-en.json --name opus-mt-rw-en -
 
 ## Running the domain set
 
-Generation uses beam size 4. English→Kinyarwanda reads `en`. Kinyarwanda→English reads `kin`. The reference is never shown to the model. A run writes `hypotheses/<name>.jsonl` as it goes, so a stopped run continues from the last finished sentence, then writes `hypotheses/<name>.json` and a score under `results/domain/`.
+Generation uses beam size 4. English→Kinyarwanda reads `en`. Kinyarwanda→English reads `kin`. The reference is never shown to the model. A run writes `hypotheses/<name>.jsonl` as it goes, so a stopped run continues from the last finished sentence, then writes `hypotheses/<name>.json` and a score under `results/domain/`. After every run, `report.py` rebuilds [`results/SUMMARY.md`](results/SUMMARY.md).
+
+### The Mateza family, v3 to S6
+
+Seven models, each run in both directions (14 systems). All of them are private: you need a Hugging Face token that can read the `mateza` organisation (`hf auth login`, or `HF_TOKEN` in the environment).
+
+| Short name | Repo | Size | What it is |
+|---|---|---|---|
+| `mateza-opus-ft-v3` | [mateza/mateza-opus-ft-v3](https://huggingface.co/mateza/mateza-opus-ft-v3) | 75M per direction | OPUS-MT fine-tune, `en-rw/` and `rw-en/` |
+| `mateza-marian-61m` | [mateza/mateza-marian-en-rw](https://huggingface.co/mateza/mateza-marian-en-rw) | 61M | Tagged Marian, both directions |
+| `mateza-marian-big` | [mateza/mateza-marian-big-en-rw](https://huggingface.co/mateza/mateza-marian-big-en-rw) | 210M | Tagged Marian-big, stage 2 |
+| `mateza-marian-s3` | [mateza/mateza-marian-s3-big-en-rw](https://huggingface.co/mateza/mateza-marian-s3-big-en-rw) | 210M | Stage 3 |
+| `mateza-marian-s4` | [mateza/mateza-marian-s4-big-en-rw](https://huggingface.co/mateza/mateza-marian-s4-big-en-rw) | 210M | Stage 4 |
+| `mateza-marian-s5` | [mateza/mateza-marian-s5-big-en-rw](https://huggingface.co/mateza/mateza-marian-s5-big-en-rw) | 210M | Stage 5 |
+| `mateza-marian-s6` | [mateza/mateza-marian-s6-big-en-rw](https://huggingface.co/mateza/mateza-marian-s6-big-en-rw) | 210M | Stage 6, the served model |
+
+A system name is the short name plus the direction, for example `mateza-marian-s6-en-rw` or `mateza-marian-s6-rw-en`. `python translate.py --list` prints them all.
+
+The tagged models translate both ways with one set of weights. Two tags in front of the input pick the direction: `<src_en> <tgt_rw> … </s>` or `<src_rw> <tgt_en> … </s>`. `translate.py` adds them; the text itself is never changed. Every system here uses plain beam 4. The repos' own `translator.py` has a "best" mode (reranked candidates plus output checks) that the service uses. It is not what this table measures.
 
 ```bash
 pip install -r requirements-translate.txt
+hf auth login                                   # a token that can read the mateza organisation
 
-# public baselines, English → Kinyarwanda
+python translate.py --mateza --smoke 5          # 1. check: 5 sentences per domain, every model, both directions (a few minutes)
+python translate.py --mateza                    # 2. the full run: 14 systems x 1,200 sentences
+python translate.py mateza-marian-s6-en-rw      # or one system at a time
+python report.py --baseline mateza-marian-s5    # rebuild SUMMARY.md against another baseline
+```
+
+- **Device:** CUDA if there is one, then Apple Metal, then the CPU. `--device cpu` forces the CPU. On a 4-core CPU the full family takes about an hour; on a GPU it takes a few minutes.
+- **Disk:** the seven models are about 6 GB of downloads. Set `HF_HOME` to a disk with room if your home disk is small.
+- **The smoke check** writes to `out/smoke/` (ignored by git) and prints the first sentence of each system. It scores nothing.
+- **Re-running:** delete `hypotheses/<name>.jsonl` and `hypotheses/<name>.json` to translate a system again. Otherwise the finished sentences are reused.
+
+### Public baselines
+
+```bash
+# English → Kinyarwanda
 python translate.py opus-mt-en-rw
 python translate.py nllb-200-distilled-600M
 
-# the same baselines, Kinyarwanda → English
+# Kinyarwanda → English
 python translate.py opus-mt-rw-en
 python translate.py nllb-200-distilled-600M-rw-en
-
-# the published Mateza OPUS model, both directions
-python translate.py mateza-opus-ft-v3-en-rw
-python translate.py mateza-opus-ft-v3-rw-en
 ```
 
-On a Mac the default device is Metal. Pass `--device cpu` to force the CPU. `python translate.py --all` runs the two public English→Kinyarwanda models.
+`python translate.py --all` runs the two public English→Kinyarwanda models. [facebook/m2m100_418M](https://huggingface.co/facebook/m2m100_418M) has no Kinyarwanda language code, so it is not run. v1 and v2 of the OPUS fine-tune are not separate checkpoints, so v3 stands for them.
 
-v1 and v2 are earlier rounds of this fine-tune. Their weights are not a separate checkpoint, so the domain run uses [mateza/mateza-opus-ft-v3](https://huggingface.co/mateza/mateza-opus-ft-v3): a 75M Marian model in `en-rw/` and another in `rw-en/`, continued from Helsinki-NLP OPUS-MT. That repo needs a Hugging Face token that can read it. [facebook/m2m100_418M](https://huggingface.co/facebook/m2m100_418M) has no Kinyarwanda language code, so it is not run.
+### Tests
 
-These are not peer systems for the 61M served model, and they are not in this run: NLLB-200 at 1.3B or 3.3B, MADLAD-400, and any commercial API.
+```bash
+python -m unittest tests.test_score tests.test_translate   # test_translate needs requirements-translate.txt
+```
+
+These are not peer systems for the served model, and they are not in this run: NLLB-200 at 1.3B or 3.3B, MADLAD-400, and any commercial API.
 
 ## Models
 
 ### FLORES+ devtest, beam 4
 
-Published general-domain chrF++. The served 61M model is 0.38 below the 210M model and 3.92 above v3 on en→rw. Treat that second gap as the same setup only if 46.52 was the full 1,012 sentences with this signature and beam size.
+Published general-domain chrF++ from earlier rounds, kept for reference. The 61M model was the served model then; the served model is now stage 6 (`mateza-marian-s6`), which is not in this table. The 61M model is 0.38 below the 210M model and 3.92 above v3 on en→rw. Treat that second gap as the same setup only if 46.52 was the full 1,012 sentences with this signature and beam size.
 
 | Model | Size | What it is | en→rw | rw→en |
 |---|---|---|---:|---:|
-| mateza-marian-en-rw | 61M | Served model | 46.52 | |
+| mateza-marian-en-rw | 61M | Served model at the time | 46.52 | |
 | Mateza big Marian | 210M | Larger in-house Marian | 46.90 | |
 | [mateza/mateza-opus-ft-v3](https://huggingface.co/mateza/mateza-opus-ft-v3) | 75M per direction | Published Mateza OPUS fine-tune | 42.60 | 40.69 |
 | Mateza OPUS-FT v2 | 75M | Continued from v1 with education data and screened NLLB bitext | 40.59 | 39.13 |
@@ -99,12 +132,37 @@ The rw→en figure on the OPUS-MT row is [Helsinki-NLP/opus-mt-rw-en](https://hu
 
 ### Domain set, this folder, beam 4
 
-English→Kinyarwanda against `kin`. Empty cells are not scored yet.
+Scored with `translate.py` and `score.py` as above. [`results/SUMMARY.md`](results/SUMMARY.md) has the same numbers with a 95% paired-bootstrap interval against NLLB-200 600M. The Mateza runs were on a 4-core CPU; OPUS-MT and NLLB on Apple MPS.
+
+**English → Kinyarwanda, against `kin`**
 
 | Model | Health | Education | Finance | Government | All |
 |---|---:|---:|---:|---:|---:|
-| Helsinki-NLP/opus-mt-en-rw | 35.45 | 34.65 | 25.36 | 29.96 | 31.53 |
+| Helsinki-NLP OPUS-MT | 35.45 | 34.65 | 25.36 | 29.96 | 31.53 |
 | facebook/nllb-200-distilled-600M | 49.82 | 48.70 | 42.54 | 47.59 | 47.32 |
-| mateza/mateza-opus-ft-v3 | | | | | |
+| mateza-opus-ft-v3 (75M per direction) | 48.41 | 46.04 | 42.53 | 43.65 | 45.19 |
+| mateza-marian-61m (61M) | 54.64 | 51.57 | 48.35 | 50.75 | 51.40 |
+| mateza-marian-big (210M) | 55.84 | 52.59 | 48.76 | 51.30 | 52.19 |
+| mateza-marian-s3 (210M) | 56.72 | 53.26 | 49.41 | 52.38 | 53.02 |
+| mateza-marian-s4 (210M) | 56.99 | 53.72 | 49.83 | 52.34 | 53.28 |
+| mateza-marian-s5 (210M) | 57.73 | 54.33 | 50.73 | 52.97 | 54.00 |
+| **mateza-marian-s6 (210M), served** | 57.82 | 54.89 | 51.72 | 53.88 | 54.63 |
 
-OPUS-MT and NLLB were scored on Apple MPS. On this set, finance is the low end for both. For OPUS-MT it sits about ten points under health. Education sits with health, and government policy falls in between. NLLB is higher in every domain and still lowest on finance. That is a 600M multilingual model next to a 75M bilingual one, so the gap is not a size-matched verdict on the Mateza family. The family number is the v3 row, once that run is in.
+**Kinyarwanda → English, against `en`**
+
+| Model | Health | Education | Finance | Government | All |
+|---|---:|---:|---:|---:|---:|
+| Helsinki-NLP OPUS-MT | 36.73 | 35.95 | 31.46 | 32.33 | 34.15 |
+| facebook/nllb-200-distilled-600M | 54.23 | 49.49 | 49.59 | 48.22 | 50.30 |
+| mateza-opus-ft-v3 (75M per direction) | 44.24 | 42.52 | 40.60 | 39.57 | 41.69 |
+| mateza-marian-61m (61M) | 51.26 | 46.80 | 47.63 | 48.20 | 48.46 |
+| mateza-marian-big (210M) | 52.76 | 47.79 | 48.02 | 49.17 | 49.43 |
+| mateza-marian-s3 (210M) | 53.66 | 48.86 | 48.95 | 50.41 | 50.48 |
+| mateza-marian-s4 (210M) | 53.86 | 49.10 | 49.48 | 50.93 | 50.85 |
+| mateza-marian-s5 (210M) | 55.89 | 49.99 | 50.34 | 52.22 | 52.11 |
+| **mateza-marian-s6 (210M), served** | 55.20 | 50.64 | 51.00 | 52.18 | 52.25 |
+
+- **The family improves at every stage**, in both directions: en→rw goes from 45.19 (v3) to 54.63 (S6), rw→en from 41.69 to 52.25.
+- **Against NLLB-200 600M** (about three times the size of the 210M models): S6 is +7.3 en→rw and +2.0 rw→en, and both intervals exclude 0. v3 is below NLLB in both directions. The 61M model is above it en→rw and below it rw→en.
+- **Finance is the hardest domain in English → Kinyarwanda** for every system (S6: 51.72 on finance, 57.82 on health). In Kinyarwanda → English the domains sit closer together, and health is the easiest.
+- **S5 to S6** (`python report.py --baseline mateza-marian-s5`): en→rw +0.63 [+0.31, +0.95], a real gain; rw→en +0.14 [-0.16, +0.45], not a reliable difference. Within one domain, gaps of one or two points are not stable.
