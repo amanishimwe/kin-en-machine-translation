@@ -185,7 +185,7 @@ def translate_batch(tokenizer, model, texts: list[str], spec: dict, device: str)
             return_tensors="pt",
             padding=True,
             truncation=True,
-            max_length=128,
+            max_length=spec.get("max_source_length", 128),
         )
         encoded = {key: value.to(device) for key, value in encoded.items()}
         # num_beams matches the published setup. max length stays on the checkpoint

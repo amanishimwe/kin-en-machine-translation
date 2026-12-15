@@ -7,7 +7,13 @@ We look in both directions: English into Kinyarwanda (en→rw) and Kinyarwanda i
 1. **General domain.** chrF++ on the [FLORES+](https://huggingface.co/datasets/openlanguagedata/flores_plus) devtest set: 1,012 sentences, `eng_Latn` and `kin_Latn`. FLORES+ is the OLDI release of FLORES. It is a different test from FLORES-200, and chrF++ is a different number from spBLEU, and from the chrF figures on OPUS sets such as JW300 and Tatoeba.
 2. **The work the models are actually asked to do.** 1,200 parallel sentences in health, education, finance, and government policy, 300 in each.
 
-This folder scores the domain set, in both directions. The FLORES+ numbers further down are the published general-domain table, beam 4, same chrF++ signature. They are not domain scores. v3 chose its checkpoint on FLORES+ dev and reported devtest once, so devtest stays unused for tuning.
+This folder scores the domain set, in both directions. The FLORES+ numbers further down are general-domain chrF++, beam 4, same signature. They are not domain scores. OPUS-MT and NLLB-200 600M were re-decoded on the FLORES+ devtest in this folder; those scores are in `results/flores/`. The Mateza FLORES+ rows are the published table and were not re-decoded here. v3 chose its checkpoint on FLORES+ dev and reported devtest once, so devtest stays unused for tuning.
+
+A new Mateza FLORES+ devtest number is reported only when none of those 1,012 English sentences and none of the Kinyarwanda sentences appear in the training data. `overlap.py` compares the normalized sentence, so a change of case or punctuation still counts as a copy. Point it at the training bitext. This folder does not contain that bitext, so the published Mateza rows have not been re-checked against it. `flores.py` does check the devtest against the 1,200 domain sentences. That check found no shared sentence.
+
+```bash
+python overlap.py --train /path/to/bitext --flores out/flores/devtest.json
+```
 
 ## The 1,200 sentences
 
@@ -118,7 +124,9 @@ These are not peer systems for the served model, and they are not in this run: N
 
 ### FLORES+ devtest, beam 4
 
-Published general-domain chrF++ from earlier rounds, kept for reference. The 61M model was the served model then; the served model is now stage 6 (`mateza-marian-s6`), which is not in this table. The 61M model is 0.38 below the 210M model and 3.92 above v3 on en→rw. Treat that second gap as the same setup only if 46.52 was the full 1,012 sentences with this signature and beam size.
+General-domain chrF++, 1,012 sentences. OPUS-MT and NLLB-200 600M in the table below are a fresh decode from `python flores.py`, beam 4, Apple MPS, written to `results/flores/`. OPUS-MT landed on the published figures. NLLB-200 600M had no published cell; 43.92 en→rw and 51.44 rw→en are this decode. None of the 1,012 sentences appear in the domain set.
+
+The Mateza rows are the published figures from earlier rounds. They were not re-decoded here, and `overlap.py` has not been run on the training bitext. The served model is now stage 6 (`mateza-marian-s6`), which is not in this table. The 61M model was the served model then. It is 0.38 below the 210M model and 3.92 above v3 on en→rw. Treat that second gap as the same setup only if 46.52 was the full 1,012 sentences with this signature and beam size.
 
 | Model | Size | What it is | en→rw | rw→en |
 |---|---|---|---:|---:|
@@ -128,9 +136,9 @@ Published general-domain chrF++ from earlier rounds, kept for reference. The 61M
 | Mateza OPUS-FT v2 | 75M | Continued from v1 with education data and screened NLLB bitext | 40.59 | 39.13 |
 | Mateza OPUS-FT v1 | 75M | First fine-tune, on Digital Umuganda data | 36.83 | 36.41 |
 | [Helsinki-NLP/opus-mt-en-rw](https://huggingface.co/Helsinki-NLP/opus-mt-en-rw) | about 75M | Untouched OPUS-MT, the model v3 was fine-tuned from | 32.77 | 33.58 |
-| [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M) | 600M | Open multilingual system, about ten times the served model. Score it here before putting a number in this column. | | |
+| [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M) | 600M | Open multilingual system. Measured in this folder on the FLORES+ devtest. | 43.92 | 51.44 |
 
-The rw→en figure on the OPUS-MT row is [Helsinki-NLP/opus-mt-rw-en](https://huggingface.co/Helsinki-NLP/opus-mt-rw-en). Report NLLB beside the 61M result, not instead of OPUS-MT. Do not copy an NLLB spBLEU from the FLORES-200 paper into this table.
+The rw→en figure on the OPUS-MT row is [Helsinki-NLP/opus-mt-rw-en](https://huggingface.co/Helsinki-NLP/opus-mt-rw-en). Keep OPUS-MT in the table when NLLB is reported. Do not copy an NLLB spBLEU from the FLORES-200 paper into this table. The 61M and 210M cells are published figures. The NLLB cells are the decode in `results/flores/`.
 
 ### Domain set, this folder, beam 4
 

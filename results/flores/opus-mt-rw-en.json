@@ -1,0 +1,12 @@
+{
+  "name": "Helsinki-NLP/opus-mt-rw-en",
+  "system": "opus-mt-rw-en",
+  "test": "flores_plus devtest",
+  "n": 1012,
+  "reference": "en",
+  "metric": "chrF++",
+  "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+  "num_beams": 4,
+  "device": "mps",
+  "chrfpp": 33.57842154227334
+}
