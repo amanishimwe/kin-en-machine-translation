@@ -13,7 +13,12 @@ A new Mateza FLORES+ devtest number is reported only when none of those 1,012 En
 
 ```bash
 python overlap.py --train /path/to/bitext --flores out/flores/devtest.json
+python overlap.py --train /path/to/bitext --domain data/eval --near 0.6 --out results/overlap/<name>.json
 ```
+
+`overlap.py` reads plain text (one sentence per line, including Moses-style `.en`/`.rw`/`.kin` files), TSV, CSV, JSON and JSONL. TSV and CSV rows are split into columns, so a bitext row `english<TAB>kinyarwanda` counts as two sentences. Before 2026-12-19 it read each TSV/CSV line as one sentence and could not find a copy in that format, so a FLORES+ check run on a TSV bitext before then is not valid. See [AUDIT.md](AUDIT.md).
+
+**The domain set against the public training corpora.** The Mateza models were trained on Digital Umuganda Health, the Rwandan Gazette, the Digital Umuganda MT dataset and mbazaNLP Education, among others. Checked against all four (958,589 sentences, train, validation and test splits), 2 of the 1,200 domain sentences are exact copies and 7 more are near copies, all short legal, public-notice or public-health formulas. The list is in [`results/overlap/domain-vs-public-training.json`](results/overlap/domain-vs-public-training.json). Leaving those 9 sentences out moves no comparison against NLLB-200 by more than 0.11 chrF++ and no step between checkpoints by more than 0.15, and no interval changes from excluding 0 to including it or back ([`results/REFERENCE_BIAS.md`](results/REFERENCE_BIAS.md), section 3). The private training sources (Irembo and RRA web pairs, curated packs) were not checked.
 
 ## The 1,200 sentences
 
@@ -57,7 +62,7 @@ python score.py score --hyp hypotheses/opus-mt-en-rw.json --name opus-mt-en-rw
 python score.py score --hyp hypotheses/opus-mt-rw-en.json --name opus-mt-rw-en --reference en
 ```
 
-`python -m unittest tests.test_score` covers a partial domain, an unknown id, an eval file handed over as a hypothesis, and the reversed direction.
+`python -m unittest tests.test_score` covers a partial domain, an unknown id, an eval file handed over as a hypothesis, and the reversed direction. The full test list is under [Tests](#tests).
 
 ## Running the domain set
 
@@ -115,7 +120,8 @@ python translate.py nllb-200-distilled-600M-rw-en
 ### Tests
 
 ```bash
-python -m unittest tests.test_score tests.test_translate   # test_translate needs requirements-translate.txt
+python -m unittest tests.test_score tests.test_overlap tests.test_bias tests.test_verify_decode
+python -m unittest tests.test_translate          # needs requirements-translate.txt
 ```
 
 These are not peer systems for the served model, and they are not in this run: NLLB-200 at 1.3B or 3.3B, MADLAD-400, and any commercial API.
@@ -176,3 +182,20 @@ Scored with `translate.py` and `score.py` as above. [`results/SUMMARY.md`](resul
 - **Against NLLB-200 600M** (about three times the size of the 210M models): S6 is +7.3 en→rw and +2.0 rw→en, and both intervals exclude 0. v3 is below NLLB in both directions. The 61M model is above it en→rw and below it rw→en.
 - **Finance is the hardest domain in English → Kinyarwanda** for every system (S6: 51.72 on finance, 57.82 on health). In Kinyarwanda → English the domains sit closer together, and health is the easiest.
 - **S5 to S6** (`python report.py --baseline mateza-marian-s5`): en→rw +0.63 [+0.31, +0.95], a real gain; rw→en +0.14 [-0.16, +0.45], not a reliable difference. Within one domain, gaps of one or two points are not stable.
+
+### Read the English → Kinyarwanda lead with the reference bias
+
+The `kin` references were post-edited from Google Translate drafts, and the Mateza models write much like Google: S6 scores 66.59 chrF++ against the Google draft and 54.63 against the reference, and 30 of its outputs are identical to the draft. NLLB-200 600M scores 48.29 against the draft and matches it 0 times. Because the reference keeps some of Google's wording, part of the en→rw lead over NLLB comes from that likeness rather than from translation quality alone. `python bias.py` measures it; the full tables are in [`results/REFERENCE_BIAS.md`](results/REFERENCE_BIAS.md).
+
+| Sentences, by how far the curator moved the draft | n | S6 vs NLLB-200 600M, en→rw |
+|---|---:|---:|
+| All | 1,200 | +7.31 [+6.51, +8.16] |
+| Draft-to-reference sentence chrF++ below 60 | 748 | +5.62 [+4.77, +6.53] |
+| below 50 (heavily rewritten) | 475 | +3.58 [+2.54, +4.68] |
+| below 40 (most rewritten) | 202 | +1.30 [−0.08, +2.90] |
+
+The lead shrinks as the reference moves away from Google, and on the 202 most rewritten sentences the interval includes 0. Report the en→rw comparison with NLLB together with this table. Kinyarwanda → English is scored against the original English, which is not a draft, so S6's +1.96 [+1.24, +2.63] there is not affected by this bias.
+
+### Decode check
+
+`python verify_decode.py` re-translates 40 sentences (10 per domain, all twelve topics) with six systems and compares each with the committed file. On 2026-12-19, on a CPU, all 240 re-translations were identical to the committed hypotheses, including OPUS-MT and NLLB, which were first decoded on Apple MPS. The record is [`results/analysis/decode_check.json`](results/analysis/decode_check.json).

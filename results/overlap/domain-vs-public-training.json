@@ -1,0 +1,76 @@
+{
+  "test": "domain set",
+  "n": 1200,
+  "training_files": [
+    "kinyarwanda-english-machine-translation-dataset/kinyarwanda-english-corpus.tsv",
+    "kinyarwanda-english-machine-translation-dataset/kinyarwanda-english-corpus2.tsv",
+    "kinyarwanda-english-machine-translation-dataset/kinyarwanda-english-corpus3.tsv",
+    "NMT_Education_parallel_data_en_kin/education_test_data.tsv",
+    "NMT_Education_parallel_data_en_kin/education_train_data.tsv",
+    "NMT_Education_parallel_data_en_kin/education_val_data.tsv",
+    "NMT_Health_parallel_data_en_kin/health_test_data.tsv",
+    "NMT_Health_parallel_data_en_kin/health_train_data.tsv",
+    "NMT_Health_parallel_data_en_kin/health_validation_data.tsv",
+    "NMT_Rwandan-Gazette_parallel_data_en_kin/gazette_test.tsv",
+    "NMT_Rwandan-Gazette_parallel_data_en_kin/gazette_train.tsv",
+    "NMT_Rwandan-Gazette_parallel_data_en_kin/gazette_val.tsv"
+  ],
+  "training_sentences": 958589,
+  "exact": [
+    "government_policy.legal_admin.010",
+    "government_policy.legal_admin.011"
+  ],
+  "near_threshold": 0.6,
+  "near": [
+    {
+      "id": "government_policy.notices.026",
+      "side": "en",
+      "share": 1.0
+    },
+    {
+      "id": "government_policy.legal_admin.010",
+      "side": "en",
+      "share": 1.0
+    },
+    {
+      "id": "government_policy.legal_admin.010",
+      "side": "kin",
+      "share": 1.0
+    },
+    {
+      "id": "government_policy.legal_admin.011",
+      "side": "en",
+      "share": 1.0
+    },
+    {
+      "id": "government_policy.legal_admin.016",
+      "side": "en",
+      "share": 0.62
+    },
+    {
+      "id": "government_policy.legal_admin.021",
+      "side": "en",
+      "share": 0.6
+    },
+    {
+      "id": "government_policy.legal_admin.029",
+      "side": "kin",
+      "share": 0.67
+    },
+    {
+      "id": "government_policy.legal_admin.030",
+      "side": "en",
+      "share": 1.0
+    },
+    {
+      "id": "health.patient_info.026",
+      "side": "kin",
+      "share": 0.67
+    },
+    {
+      "id": "health.public_health.064",
+      "side": "kin",
+      "share": 0.71
+    }
+  ]
+}

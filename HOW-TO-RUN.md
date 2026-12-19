@@ -35,7 +35,7 @@ export HF_HOME=/path/with/space/hf     # Windows: set HF_HOME=D:\hf
 ```bash
 python score.py check                  # the 1,200 references are valid
 python score.py self-check             # the scorer gives 100 on the references themselves
-python -m unittest tests.test_score tests.test_translate
+python -m unittest tests.test_score tests.test_overlap tests.test_bias tests.test_verify_decode tests.test_translate
 python translate.py --list             # every system the script can run
 ```
 
@@ -110,6 +110,9 @@ Every finished system produces these files:
 | `hypotheses/<system>.meta.json` | model, beam size, device, torch version |
 | `results/domain/<system>.json` | chrF++ per domain and for all 1,200 sentences |
 | `results/SUMMARY.md` | every scored system in one table per direction |
+| `results/REFERENCE_BIAS.md` | closeness to the Google draft, scores on rewritten sentences, scores without training-overlap sentences (`python bias.py`) |
+| `results/overlap/*.json` | test sentences found in a training corpus (`python overlap.py ... --out`) |
+| `results/analysis/decode_check.json` | re-translated sample compared with the committed hypotheses (`python verify_decode.py`) |
 
 `SUMMARY.md` is rebuilt after every run. The last column is the change against a baseline (NLLB-600M by default), with a 95% interval. **If the interval includes 0, the difference is not reliable.** To compare against another system:
 
@@ -166,7 +169,7 @@ Then run `python -m unittest tests.test_translate` and the smoke check.
 - **Metric:** corpus chrF++, sacrebleu 2.6.0, word order 2, signature `nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0`.
 - **What is scored:** a domain needs all 300 of its sentences, and the full score needs all 1,200.
 - **References:** English→Kinyarwanda is scored against `kin`, Kinyarwanda→English against `en`. `kin_draft` (Google Translate) is never a reference and never a system.
-- **Reading the scores:** the references were post-edited from Google drafts, so systems that write like Google gain a few points. Comparisons between Mateza stages are not affected.
+- **Reading the scores:** the references were post-edited from Google drafts, so systems that write like Google gain points. Run `python bias.py` and report its edit-subset table next to any English→Kinyarwanda comparison with a non-Mateza system. Comparisons between Mateza stages are less exposed, because the stages from S3 on are about equally close to the draft (65–67 chrF++), but they are not immune.
 
 ## Troubleshooting
 
