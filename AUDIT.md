@@ -2,7 +2,7 @@
 
 This file records an independent check of the experiment behind the paper *Domain-Sensitive Evaluation of English–Kinyarwanda Machine Translation*: what was checked, how, what was found, what was fixed, and what is still open. Every result below can be re-run with the command next to it.
 
-**Scope.** Commit `7b45835` ("new chanages") on `main`: the 1,200-sentence domain set, the 18 committed hypothesis files (9 systems × 2 directions), their scores, `results/SUMMARY.md`, the FLORES+ re-decodes, and the scripts that produced them. The fixes are on the branch `fix/eval-audit`.
+**Scope.** Commit `7b45835` ("new chanages") on `main`: the 1,200-sentence domain set, the 18 committed hypothesis files (9 systems × 2 directions), their scores, `results/SUMMARY.md`, the FLORES+ re-decodes, and the scripts that produced them. The fixes are in commit `26e92b1` on `main`.
 
 **Short answer.** The numbers are right and reproducible. The committed translations are what the models produce. Two tools had bugs (`overlap.py`), now fixed. One finding changes how the English→Kinyarwanda result must be reported: the references favour systems that write like Google Translate, and the Mateza models do (section 4).
 
@@ -66,7 +66,7 @@ The `kin` references were post-edited from Google Translate drafts. The paper sa
 
 What it means for the paper: "stage 6 outperforms NLLB-200 600M into Kinyarwanda" holds on the full set and at the 50 cut-off, but its size (+7.31) is roughly halved on heavily rewritten sentences and not reliable on the most rewritten ones. It must be reported with that table. See `PAPER_REVISIONS.md` next to the paper.
 
-## 5. Bugs fixed on `fix/eval-audit`
+## 5. Bugs fixed in `26e92b1`
 
 | Bug | Effect | Fix | Test |
 |---|---|---|---|
@@ -76,9 +76,9 @@ What it means for the paper: "stage 6 outperforms NLLB-200 600M into Kinyarwanda
 | `overlap.py` read download-tool metadata | Files in `.cache/` (Hugging Face) were read as training text | Skip hidden folders | `test_hidden_folders_are_not_training_data` |
 | `overlap.py` could only check FLORES+ | The domain set itself could not be checked against training data | `--domain data/eval`, `--near SHARE`, `--out FILE` | `test_domain_set_can_be_checked`, `test_out_records_exact_and_near_copies` |
 
-Each test was written first and seen to fail before the fix. Any FLORES+ contamination check run with `overlap.py` on TSV or CSV data before this branch is not valid and must be re-run.
+Each test was written first and seen to fail before the fix. Any FLORES+ contamination check run with `overlap.py` on TSV or CSV data before commit `26e92b1` is not valid and must be re-run.
 
-## 6. Added on `fix/eval-audit`
+## 6. Added in `26e92b1`
 
 | File | What it is |
 |---|---|
